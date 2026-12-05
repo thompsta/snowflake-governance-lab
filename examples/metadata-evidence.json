@@ -1,0 +1,4 @@
+[
+  {"name": "LAB_MEMBER_DB.CORE.MEMBERS", "evidence": {"description": "Synthetic members", "business_owner": "sample-owner", "technical_steward": "sample-steward", "data_domain": "member"}},
+  {"name": "LAB_CLAIMS_DB.CORE.MEDICAL_CLAIMS", "evidence": {"description": "", "business_owner": "sample-owner", "data_domain": "claims"}}
+]

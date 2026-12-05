@@ -1,0 +1,9 @@
+standard:
+  id: META-STD-001
+  name: Metadata Completeness
+  version: 1.0.0
+  requirements:
+    - {id: description, field: description, operator: non_empty}
+    - {id: business_owner, field: business_owner, operator: non_empty}
+    - {id: technical_steward, field: technical_steward, operator: non_empty}
+    - {id: data_domain, field: data_domain, operator: non_empty}
