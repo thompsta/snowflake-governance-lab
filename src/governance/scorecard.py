@@ -17,9 +17,9 @@ def evaluate_asset(standard: Mapping[str, Any], asset: Mapping[str, Any]) -> dic
         field = rule["field"]
         if field not in evidence or evidence[field] is None:
             status = "UNKNOWN"
-        elif isinstance(evidence[field], str) and not evidence[field].strip():
-            status = "FAIL"
-        elif isinstance(evidence[field], (list, dict, tuple, set)) and not evidence[field]:
+        elif (isinstance(evidence[field], str) and not evidence[field].strip()) or (
+            isinstance(evidence[field], (list, dict, tuple, set)) and not evidence[field]
+        ):
             status = "FAIL"
         else:
             status = "PASS"
