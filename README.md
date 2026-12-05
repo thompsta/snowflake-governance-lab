@@ -1,6 +1,35 @@
 # Snowflake Enterprise Data Governance Lab
 
-SQL-first Snowflake Horizon Catalog training and governance-as-code reference implementation using synthetic healthcare data.
+Welcome! If you want to move beyond reading about data governance and actually build it, this lab is for you. Explore Snowflake Horizon Catalog and the security, metadata, quality and automation capabilities that underpin an enterprise governance program.
+
+This is a hands-on, SQL-first learning journey using fictional healthcare data across member, claims and provider domains. You will progressively build a reference implementation while learning why each control matters, how to validate it, and what it takes to operate it at enterprise scale.
+
+## Who this is for
+
+- Data engineers who want practical Snowflake governance and security experience.
+- Governance professionals who want to translate policies into technical controls.
+- Architects and technology leaders evaluating enterprise governance patterns.
+- Databricks practitioners looking to transfer their knowledge to Snowflake.
+
+Basic SQL and Git familiarity will help. Python is introduced where useful; you do not need to be a Snowflake expert.
+
+## What you will learn
+
+- Provision compute and data objects, manage credits and design least-privilege access.
+- Explore Horizon discovery, metadata, tags, classification, masking, row access and lineage.
+- Collect governance evidence and evaluate versioned standards with deterministic PASS/FAIL/UNKNOWN results.
+- Explore agent skills that explain evidence-backed scorecards and recommend remediation.
+- Apply change management, testing and operating-model thinking to an end-to-end governance capstone.
+
+## Learn at your own pace
+
+The [30-lesson roadmap](docs/learning_plan/30-day-roadmap.md) is a suggested sequence, not a deadline. Complete several lessons in one day or spend extra time exploring a topic. Each lesson follows **Learn → Build → Validate → Reflect → Submit PR**.
+
+Fork the repository if you want your own learning record. Create a branch for each lesson, work through the concepts, execute only the relevant reviewed scripts, capture notes and validation evidence, and submit a pull request. Use the [progress tracker](docs/learning_plan/learning-progress.md) to follow the reference implementation's progress or maintain your own.
+
+Approach each topic through three lenses: the engineer builds and tests, the architect evaluates security and scale, and the governance leader considers accountability, adoption and measurable outcomes.
+
+The repository includes scaffolding for later lessons. Its presence does not mean a capability has been deployed or validated. Follow the roadmap rather than executing everything at once.
 
 ## Quick start
 
@@ -13,12 +42,14 @@ SQL-first Snowflake Horizon Catalog training and governance-as-code reference im
 git clone https://github.com/thompsta/snowflake-governance-lab.git
 cd snowflake-governance-lab
 uv python install 3.12
-uv sync
+uv sync --locked
 uv run pytest
 uv run python -m governance.cli
 ```
 
-5. Read [setup and safety](docs/setup.md), review each SQL script, then execute using `snow sql -c governance-dev -f <file>` in your personal trial.
+5. Read [setup and safety](docs/setup.md) and begin with Lesson 01. Run only the SQL required for your current lesson, after reviewing it and confirming your account and role. Use `snow sql -c governance-dev -f <file>` or an interactive SQL session.
+
+The CLI connection and offline scorecard are separate: running the Python example evaluates synthetic fixtures, not your Snowflake account.
 
 ## Project structure
 
@@ -27,6 +58,6 @@ uv run python -m governance.cli
 - `src/governance/` — deterministic PASS/FAIL/UNKNOWN evaluator.
 - `skills/` — agent skill for evidence-backed interpretation, not determination.
 - `tests/` — offline tests; `.github/workflows/` — CI.
-- `docs/` — [30-day roadmap](docs/learning_plan/30-day-roadmap.md), [architecture](docs/architecture/overview.md), and [SQL-first ADR](docs/decisions/ADR-001-sql-first.md).
+- `docs/` — [30-lesson roadmap](docs/learning_plan/30-day-roadmap.md), [architecture](docs/architecture/overview.md), and [SQL-first ADR](docs/decisions/ADR-001-sql-first.md).
 
 **Safety:** Synthetic data only. No credentials or employer data. A tag does not itself enforce access controls. Missing evidence is UNKNOWN, not compliant. Trial credits and serverless costs must be monitored. This project is educational, not a production-ready governance framework.
