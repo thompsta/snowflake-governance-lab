@@ -1,3 +1,4 @@
+# Proposed development standard; manual evaluation only. Existing evaluator supports non_empty only.
 standard:
   id: COMPUTE-STD-001
   name: Warehouse Compute Governance
