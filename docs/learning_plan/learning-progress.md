@@ -5,8 +5,9 @@ This tracker records the reference implementation, not every learner's progress.
 | Lesson | Status | PR | Evidence / remaining checks |
 | --- | --- | --- | --- |
 | 01 — Environment and authentication | Substantially complete; local validation pending | [#1](https://github.com/thompsta/snowflake-governance-lab/pull/1) (merged) | OAuth connection confirmed in session notes; uv.lock committed; [merge CI passed](https://github.com/thompsta/snowflake-governance-lab/actions/runs/47544037049). Local uv sync, pytest, CLI example and VS Code setup not yet confirmed. |
-| 02 — Compute governance | Hands-on complete; PR review pending | Lesson 02 branch | [Learning notes](../learning_notes/day_02_wh_compute_gov.md); final assessment 10/10; drift and remediation observed by learner. CI, notification delivery and committed validation script execution not confirmed. |
-| 03–30 | Not started | — | See [roadmap](30-day-roadmap.md). |
+| 02 — Compute governance | Hands-on complete; merged | [#2](https://github.com/thompsta/snowflake-governance-lab/pull/2), [#3](https://github.com/thompsta/snowflake-governance-lab/pull/3) | [Learning notes](../learning_notes/day_02_wh_compute_gov.md); final assessment 10/10; drift and remediation observed by learner. CI, notification delivery and committed validation script execution not confirmed. |
+| 03 — Databases, schemas and ownership | Hands-on complete; PR review pending | Lesson 03 branch | [Learning notes](../learning_notes/day_03_databases_schemas_ownership.md); 21/21 tasks, final 18/20; partial architecture 7/12 PASS; committed scripts and CI not independently verified. |
+| 04–30 | Not started | — | See [roadmap](30-day-roadmap.md). |
 
 ## Lesson 01 closeout
 
