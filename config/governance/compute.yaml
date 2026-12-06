@@ -1,0 +1,55 @@
+# Proposed development standard; manual evaluation only. Existing evaluator supports non_empty only.
+standard:
+  id: COMPUTE-STD-001
+  name: Warehouse Compute Governance
+  version: 1.0.0
+  asset_type: warehouse
+  description: >
+    Defines minimum compute governance requirements
+    for dedicated development warehouses.
+
+  profile: development
+
+  requirements:
+    - id: COMPUTE-001
+      name: Documented purpose
+      field: comment
+      operator: non_empty
+
+    - id: COMPUTE-002
+      name: Approved warehouse size
+      field: size
+      operator: in
+      allowed_values:
+        - XSMALL
+        - SMALL
+
+    - id: COMPUTE-003
+      name: Automatic suspension
+      field: auto_suspend
+      operator: between
+      min: 1
+      max: 300
+
+    - id: COMPUTE-004
+      name: Automatic resume
+      field: auto_resume
+      operator: equals
+      value: true
+
+    - id: COMPUTE-005
+      name: Resource monitor assignment
+      field: resource_monitor
+      operator: non_empty
+
+    - id: COMPUTE-006
+      name: Query acceleration disabled
+      field: enable_query_acceleration
+      operator: equals
+      value: false
+
+    - id: COMPUTE-007
+      name: Single cluster configuration
+      field: max_cluster_count
+      operator: equals
+      value: 1

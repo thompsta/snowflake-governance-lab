@@ -1,11 +1,23 @@
-# 30-day Snowflake governance bootcamp
+# Snowflake governance lab — 30-lesson roadmap
 
-**December 5, 2026 – January 3, 2027**, with a January 4 review ahead of January 5. Each day ~45–60 minutes: platform concepts, Databricks comparison, hands-on lab, architect/manager perspective, knowledge check.
+This is a self-paced curriculum, not a calendar commitment. Budget roughly 45–60 minutes per lesson, but take longer for deep dives or complete multiple lessons in one day. Request the next lesson when ready. Understanding and validated outcomes matter more than elapsed time.
 
-| Day | Focus |
+## How to work through a lesson
+
+1. Learn the concepts and compare relevant Databricks patterns.
+2. Build or inspect the implementation in an isolated trial using SQL-first tooling.
+3. Validate behavior and record evidence; distinguish offline tests from live execution.
+4. Capture learning notes: objectives, concepts, implementation, platform comparisons, enterprise implications, discoveries, reflections, open questions and references.
+5. Complete a knowledge check and submit a lesson-specific pull request for review. Merge after review; record any deferred checks explicitly.
+
+Use a branch such as `lab/02-compute-governance`. Keep notes under `docs/learning-notes/` for new lessons; retain existing notes in their original location. Track progress in [learning-progress.md](learning-progress.md). Ask for the next lesson, resume, deep dive, capture notes or finalize the current lesson as needed.
+
+## Curriculum
+
+| Lesson | Focus |
 | ---: | --- |
 | 1 | Trial, Snowflake CLI, VS Code, uv |
-| 2 | Warehouses, credits, auto-suspend |
+| 2 | Warehouses, credits, auto-suspend/resume, resource monitors and compute governance |
 | 3 | Databases, schemas, ownership |
 | 4 | Account role hierarchy |
 | 5 | Database roles and grants |
