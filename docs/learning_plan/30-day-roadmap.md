@@ -10,7 +10,7 @@ This is a self-paced curriculum, not a calendar commitment. Budget roughly 45–
 4. Capture learning notes: objectives, concepts, implementation, platform comparisons, enterprise implications, discoveries, reflections, open questions and references.
 5. Complete a knowledge check and submit a lesson-specific pull request for review. Merge after review; record any deferred checks explicitly.
 
-Use a branch such as `lab/02-compute-governance`. Keep notes under `docs/learning-notes/` for new lessons; retain existing notes in their original location. Track progress in [learning-progress.md](learning-progress.md). Ask for the next lesson, resume, deep dive, capture notes or finalize the current lesson as needed.
+Use a branch such as `lab/02-compute-governance`. Keep all lesson notes under `docs/learning_notes/` using `day_XX_topic.md` filenames. Track progress in [learning-progress.md](learning-progress.md). Ask for the next lesson, resume, deep dive, capture notes or finalize the current lesson as needed.
 
 ## Curriculum
 
