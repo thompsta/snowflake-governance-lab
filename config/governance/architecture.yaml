@@ -1,0 +1,14 @@
+# Proposed policy; current Python evaluator does not support all operators.
+standard:
+  id: ARCH-STD-001
+  name: Data Asset Architecture
+  version: 1.0.0
+  profile: lab_business_database
+  requirements:
+    - {id: ARCH-001, asset_type: database, field: name, operator: matches, pattern: '^LAB_[A-Z0-9_]+_DB$'}
+    - {id: ARCH-002, asset_type: database, field: domain_id, operator: registered_domain}
+    - {id: ARCH-003, asset_type: database, field: comment, operator: non_empty}
+    - {id: ARCH-004, asset_type: schema, field: comment, operator: non_empty}
+    - {id: ARCH-005, asset_type: database, field: owner, operator: not_in, prohibited_values: [ACCOUNTADMIN]}
+    - {id: ARCH-006, asset_type: database, field: retention_time, operator: equals, value: 1}
+    - {id: ARCH-007, asset_type: table, field: schema_name, operator: in, allowed_values: [CORE]}
