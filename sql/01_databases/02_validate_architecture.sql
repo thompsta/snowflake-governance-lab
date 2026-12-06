@@ -1,6 +1,7 @@
 -- Partial scorecard; execute in one session. Missing inventory is not a pass.
 USE WAREHOUSE GOVERNANCE_LAB_WH;
 SHOW DATABASES LIKE 'LAB_%';
+
 SELECT "name" AS DATABASE_NAME,
 CASE WHEN REGEXP_LIKE("name", '^LAB_[A-Z0-9_]+_DB$') THEN 'PASS' ELSE 'FAIL' END AS ARCH_001_NAMING,
 CASE WHEN NULLIF(TRIM("comment"), '') IS NOT NULL THEN 'PASS' ELSE 'FAIL' END AS ARCH_003_DESCRIPTION,
@@ -9,5 +10,8 @@ CASE WHEN "retention_time" IS NULL THEN 'UNKNOWN' WHEN "retention_time" = 1 THEN
 FROM TABLE(RESULT_SCAN(LAST_QUERY_ID()))
 WHERE "name" IN ('LAB_MEMBER_DB','LAB_CLAIMS_DB','LAB_PROVIDER_DB')
 ORDER BY DATABASE_NAME;
+
 SHOW SCHEMAS IN DATABASE LAB_MEMBER_DB;
-SELECT "database_name","name","owner","comment","retention_time","options" FROM TABLE(RESULT_SCAN(LAST_QUERY_ID()));
+
+SELECT "database_name","name","owner","comment","retention_time","options" 
+FROM TABLE(RESULT_SCAN(LAST_QUERY_ID()));
