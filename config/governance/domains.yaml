@@ -1,0 +1,21 @@
+version: 1.0.0
+# Fictional assignments, not deployed.
+domains:
+  - id: member
+    business_owner: MEMBER Operations
+    technical_steward: MEMBER Data Engineering
+    assets:
+      - database: LAB_MEMBER_DB
+        environment: lab
+  - id: claims
+    business_owner: CLAIMS Operations
+    technical_steward: CLAIMS Data Engineering
+    assets:
+      - database: LAB_CLAIMS_DB
+        environment: lab
+  - id: provider
+    business_owner: PROVIDER Operations
+    technical_steward: PROVIDER Data Engineering
+    assets:
+      - database: LAB_PROVIDER_DB
+        environment: lab
