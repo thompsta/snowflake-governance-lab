@@ -1,0 +1,92 @@
+{
+  "source": "Sanitized learner output, 2026-12-06",
+  "role": "ACCOUNTADMIN",
+  "warehouse": "GOVERNANCE_LAB_WH",
+  "databases": [
+    {
+      "name": "LAB_MEMBER_DB",
+      "owner": "ACCOUNTADMIN",
+      "retention_days": 1,
+      "description_present": true
+    },
+    {
+      "name": "LAB_CLAIMS_DB",
+      "owner": "ACCOUNTADMIN",
+      "retention_days": 1,
+      "description_present": false
+    },
+    {
+      "name": "LAB_PROVIDER_DB",
+      "owner": "ACCOUNTADMIN",
+      "retention_days": 1,
+      "description_present": false
+    },
+    {
+      "name": "LAB_GOVERNANCE_DB",
+      "owner": "ACCOUNTADMIN",
+      "retention_days": 1,
+      "description_present": false
+    }
+  ],
+  "assets": [
+    {
+      "database": "LAB_MEMBER_DB",
+      "table": "MEMBERS",
+      "rows": 1,
+      "owner": "ACCOUNTADMIN",
+      "columns": 3,
+      "documented_before": 0,
+      "documented_after": 3,
+      "checks": [
+        "PASS",
+        "PASS",
+        "FAIL",
+        "PASS"
+      ]
+    },
+    {
+      "database": "LAB_CLAIMS_DB",
+      "table": "MEDICAL_CLAIMS",
+      "rows": 1,
+      "owner": "ACCOUNTADMIN",
+      "columns": 4,
+      "documented_before": 0,
+      "documented_after": 0,
+      "checks": [
+        "PASS",
+        "FAIL",
+        "FAIL",
+        "PASS"
+      ]
+    },
+    {
+      "database": "LAB_PROVIDER_DB",
+      "table": "PROVIDERS",
+      "rows": 1,
+      "owner": "ACCOUNTADMIN",
+      "columns": 3,
+      "documented_before": 0,
+      "documented_after": 0,
+      "checks": [
+        "PASS",
+        "FAIL",
+        "FAIL",
+        "PASS"
+      ]
+    }
+  ],
+  "check_order": [
+    "ARCH-001",
+    "ARCH-003",
+    "ARCH-005",
+    "ARCH-006"
+  ],
+  "summary": {
+    "pass": 7,
+    "fail": 5,
+    "unknown": 0,
+    "selected_checks": 12,
+    "column_coverage_before": 0,
+    "column_coverage_after": 0.3
+  }
+}
