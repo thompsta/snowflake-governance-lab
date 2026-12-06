@@ -1,0 +1,32 @@
+{
+  "description": "Sanitized selected fields from learner SHOW output, 2026-12-06; remediation reported, not separately captured.",
+  "baseline": {
+    "name": "GOVERNANCE_LAB_WH",
+    "size": "X-Small",
+    "auto_suspend": 60,
+    "auto_resume": "true",
+    "comment": "Dedicated compute for enterprise data\n    governance learning, metadata inspection, and\n    compliance evidence collection.",
+    "resource_monitor": "GOVERNANCE_LAB_RM",
+    "enable_query_acceleration": "false",
+    "max_cluster_count": 1,
+    "generation": "2",
+    "owner": "ACCOUNTADMIN"
+  },
+  "drift": {
+    "auto_suspend": 600
+  },
+  "remediation": {
+    "auto_suspend": 60,
+    "source": "learner confirmation"
+  },
+  "monitor": {
+    "name": "GOVERNANCE_LAB_RM",
+    "credit_quota": "5.00",
+    "used_credits": "0.00",
+    "frequency": "MONTHLY",
+    "level": "WAREHOUSE",
+    "notify_at": "50%,80%",
+    "suspend_at": "100%",
+    "notify_users": ""
+  }
+}
