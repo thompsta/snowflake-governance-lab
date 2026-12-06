@@ -5,7 +5,7 @@ This tracker records the reference implementation, not every learner's progress.
 | Lesson | Status | PR | Evidence / remaining checks |
 | --- | --- | --- | --- |
 | 01 — Environment and authentication | Substantially complete; local validation pending | [#1](https://github.com/thompsta/snowflake-governance-lab/pull/1) (merged) | OAuth connection confirmed in session notes; uv.lock committed; [merge CI passed](https://github.com/thompsta/snowflake-governance-lab/actions/runs/47544037049). Local uv sync, pytest, CLI example and VS Code setup not yet confirmed. |
-| 02 — Compute governance | In progress (branch opened) | Pending | Warehouse behavior, credit controls and live validation pending. |
+| 02 — Compute governance | Hands-on complete; PR review pending | Lesson 02 branch | [Learning notes](../learning-notes/02-compute-governance.md); final assessment 10/10; drift and remediation observed by learner. CI, notification delivery and committed validation script execution not confirmed. |
 | 03–30 | Not started | — | See [roadmap](30-day-roadmap.md). |
 
 ## Lesson 01 closeout
