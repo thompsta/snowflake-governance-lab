@@ -1,0 +1,21 @@
+standard_id: RBAC-STD-001
+version: 1.0.0
+status: draft
+controls:
+  - id: RBAC-001
+    applies_to: access_read_roles
+    allowed_privileges: [USAGE, SELECT]
+  - id: RBAC-002
+    applies_to: functional_roles
+    prohibited_direct_grants: [TABLE]
+  - id: RBAC-003
+    applies_to: access_read_roles
+    allow_object_grant_option: false
+evaluation:
+  outcomes: [PASS, FAIL, UNKNOWN]
+  require_complete_evidence: true
+  require_fresh_evidence: true
+  resolve_inherited_privileges: true
+evidence:
+  primary: [ACCOUNT_USAGE.GRANTS_TO_ROLES, ACCOUNT_USAGE.GRANTS_TO_USERS]
+  fallback: [SHOW GRANTS]
