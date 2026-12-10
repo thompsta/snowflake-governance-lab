@@ -8,7 +8,8 @@ This tracker records the reference implementation, not every learner's progress.
 | 02 — Compute governance | Hands-on complete; merged | [#2](https://github.com/thompsta/snowflake-governance-lab/pull/2), [#3](https://github.com/thompsta/snowflake-governance-lab/pull/3) | [Learning notes](../learning_notes/day_02_wh_compute_gov.md); final assessment 10/10; drift and remediation observed by learner. CI, notification delivery and committed validation script execution not confirmed. |
 | 03 — Databases, schemas and ownership | Hands-on complete; PR review pending | Lesson 03 branch | [Learning notes](../learning_notes/day_03_databases_schemas_ownership.md); 21/21 tasks, final 18/20; partial architecture 7/12 PASS; committed scripts and CI not independently verified. |
 | 04 — Account role hierarchy | Hands-on complete; PR review pending | Session 04 branch | [Learning notes](../learning_notes/day_04_account_role_hierarchy.md); 8/8 behavioral PASS, 8/8 inspection tasks, assessment 23.5/30; three exception queries empty, evidence completeness unconfirmed. |
-| 05–30 | Not started | — | See [roadmap](30-day-roadmap.md). |
+| 05 — Database roles and grants | Hands-on complete; PR review pending | Session 05 branch | [Learning notes](../learning_notes/day_05_database_roles_and_grants.md); 34/34 exercises, 23/23 reported security tests, final 10/10, cumulative 45/50; formal compliance evidence unverified. |
+| 06–30 | Not started | — | See [roadmap](30-day-roadmap.md). |
 
 ## Lesson 01 closeout
 

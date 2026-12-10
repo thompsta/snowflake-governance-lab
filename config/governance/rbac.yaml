@@ -1,5 +1,5 @@
 standard_id: RBAC-STD-001
-version: 1.0.0
+version: 1.1.0
 status: draft
 controls:
   - id: RBAC-001
@@ -11,11 +11,23 @@ controls:
   - id: RBAC-003
     applies_to: access_read_roles
     allow_object_grant_option: false
+  - id: RBAC-004
+    applies_to: access_account_roles
+    prohibited_direct_grants: [TABLE]
+  - id: RBAC-005
+    applies_to: database_read_roles
+    prohibited_direct_privileges: [INSERT, UPDATE, DELETE, TRUNCATE]
+  - id: RBAC-006
+    applies_to: analyst_functional_roles
+    prohibited_inherited_privileges: [INSERT, UPDATE, DELETE, TRUNCATE]
+    scope: primary_role_closure
 evaluation:
   outcomes: [PASS, FAIL, UNKNOWN]
   require_complete_evidence: true
   require_fresh_evidence: true
   resolve_inherited_privileges: true
+  require_complete_role_traversal: true
+  preserve_inheritance_paths: true
 evidence:
   primary: [ACCOUNT_USAGE.GRANTS_TO_ROLES, ACCOUNT_USAGE.GRANTS_TO_USERS]
   fallback: [SHOW GRANTS]
