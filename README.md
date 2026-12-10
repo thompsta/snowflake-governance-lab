@@ -13,6 +13,10 @@ This is a hands-on, SQL-first learning journey using fictional healthcare data a
 
 Basic SQL and Git familiarity will help. Python is introduced where useful; you do not need to be a Snowflake expert.
 
+## Native-first governance
+
+Leverage native Snowflake capabilities wherever they adequately satisfy enterprise governance control objectives. Introduce custom infrastructure only when a demonstrated functional, scalability, operational, or regulatory gap justifies the additional complexity. Prefer native RBAC, policies, Horizon and Account Usage before custom entitlement or audit stores.
+
 ## What you will learn
 
 - Provision compute and data objects, manage credits and design least-privilege access.
