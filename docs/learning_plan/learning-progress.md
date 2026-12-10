@@ -10,8 +10,9 @@ This tracker records the reference implementation, not every learner's progress.
 | 04 — Account role hierarchy | Hands-on complete; PR review pending | Session 04 branch | [Learning notes](../learning_notes/day_04_account_role_hierarchy.md); 8/8 behavioral PASS, 8/8 inspection tasks, assessment 23.5/30; three exception queries empty, evidence completeness unconfirmed. |
 | 05 — Database roles and grants | Hands-on complete; PR review pending | Session 05 branch | [Learning notes](../learning_notes/day_05_database_roles_and_grants.md); 34/34 exercises, 23/23 reported security tests, final 10/10, cumulative 45/50; formal compliance evidence unverified. |
 | 06 — Managed access and RBAC validation | Hands-on and assessment complete; merged | [#9](https://github.com/thompsta/snowflake-governance-lab/pull/9) | [Learning notes](../learning_notes/day_06_managed_access.md); learner reported 6/6 managed access tests, future grant behavior, RBAC-004–008 and drift remediation passed; assessment 9.5/10. Pipe operator worked; implicit and captured query IDs failed, explicit ID worked. Root cause unconfirmed; committed scripts and live evidence not independently verified. |
-| 07 — CoCo setup and fundamentals | Next lesson | — | Begin on request. |
-| 08–30 | Not started | — | See [V6 roadmap](30-day-roadmap.md). |
+| 07 — CoCo setup and fundamentals | Blocked — external dependency | Session 07 bookmark PR | [Learning notes](../learning_notes/day_07_cortex_code.md); CLI installed, account enablement and AWS_US observed; CLI and Snowsight authorization fail. Trial entitlement unverified; security validation, cleanup and assessment pending. |
+| 08 — Direct row access and plan entitlements | Next lesson | — | Independent of CoCo; begin on request. |
+| 09–30 | Not started | — | See [V6 roadmap](30-day-roadmap.md). |
 
 ## Lesson 01 closeout
 
