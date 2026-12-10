@@ -16,14 +16,16 @@ Basic SQL and Git familiarity will help. Python is introduced where useful; you 
 ## What you will learn
 
 - Provision compute and data objects, manage credits and design least-privilege access.
-- Explore Horizon discovery, metadata, tags, classification, masking, row access and lineage.
+- Explore Horizon discovery, lineage, AI-generated metadata, automated classification profiles and automatic tagging.
+- Build affiliation entitlements, context-aware masking, direct row access and tag-driven ABAC; verify preview capabilities and use GA alternatives where necessary.
+- Validate effective protection and prevent consumer access to unvalidated assets.
 - Collect governance evidence and evaluate versioned standards with deterministic PASS/FAIL/UNKNOWN results.
 - Explore agent skills that explain evidence-backed scorecards and recommend remediation.
 - Apply change management, testing and operating-model thinking to an end-to-end governance capstone.
 
 ## Learn at your own pace
 
-The [30-lesson roadmap](docs/learning_plan/30-day-roadmap.md) is a suggested sequence, not a deadline. Complete several lessons in one day or spend extra time exploring a topic. Each lesson follows **Learn → Build → Validate → Reflect → Submit PR**.
+The V6 [30-lesson roadmap](docs/learning_plan/30-day-roadmap.md) is a suggested sequence, not a deadline. Complete several lessons in one day or spend extra time exploring a topic. Each lesson follows **Learn → Build → Validate → Reflect → Submit PR**.
 
 Fork the repository if you want your own learning record. Create a branch for each lesson, work through the concepts, execute only the relevant reviewed scripts, capture notes and validation evidence, and submit a pull request. Use the [progress tracker](docs/learning_plan/learning-progress.md) to follow the reference implementation's progress or maintain your own.
 
