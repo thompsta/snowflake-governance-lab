@@ -18,6 +18,10 @@ Automated enterprise data governance is the primary focus. Healthcare affiliatio
 
 Preserve completed lessons 01–06 and lesson 07. Target 60 minutes per lesson: 10 minutes concepts, 25 implementation, 10 validation, 5 assessment, 10 notes and PR. Use three final questions (conceptual multiple choice, applied multiple choice/select-all, architecture judgment); avoid routine intermediate reporting. Prefer pipe operators for immediate SHOW-result evaluation where applicable. One primary objective and deliverable per lesson. Optional deep dives do not expand the core curriculum. SQL-first; no Terraform. Use CoCo where available, with SQL-based alternatives and explicit evidence gaps when features or privileges are unavailable.
 
+## Native-first architecture (applies to lessons 08–30)
+
+Leverage native Snowflake capabilities wherever they adequately satisfy enterprise governance control objectives. Introduce custom infrastructure only when a demonstrated functional, scalability, operational, or regulatory gap justifies the additional complexity. Evaluate native coverage, latency, retention, privileges, cost and operational burden before extensions. Use SHOW and Information Schema for immediate checks; Account Usage for historical evidence. Custom history, SCD2, ledgers, procedures and persisted scorecards are conditional on documented gaps, not mandatory infrastructure. Keep deterministic evaluation of unmet control objectives lightweight; prefer native monitoring and reporting. Record evidence gaps as UNKNOWN.
+
 ## Curriculum
 
 | Lesson | Focus |
@@ -29,7 +33,7 @@ Preserve completed lessons 01–06 and lesson 07. Target 60 minutes per lesson: 
 | 5 | Database roles and grants |
 | 6 | Managed access and RBAC validation (including future grants) |
 | 7 | CoCo setup and fundamentals — Configure interface, permissions and safe SQL assistance; SQL fallback. |
-| 8 | Direct row access and plan entitlements — Central role-to-plan mapping, default deny, inheritance, secondary roles, revocation and negative tests. |
+| 8 | Direct row access and plan entitlements — Native entitlement roles and context-aware policies first; mapping-table comparison, common isolation tests, Account Usage audit and gap analysis. |
 | 9 | Dynamic masking and unmasking entitlements — Direct masking, generic versus domain-specific unmask roles, PHI/PII, separation of privileges. |
 | 10 | Advanced context-aware access policies — Compare CURRENT_ROLE, INVOKER_ROLE, IS_ROLE_IN_SESSION, IS_GRANTED_TO_INVOKER_ROLE and database-role equivalents where applicable; AND/OR paths, views and inherited roles. |
 | 11 | Enterprise tag taxonomy and propagation — Classification, business context and enforcement tags; inheritance, propagation, conflicts and ownership. |
@@ -42,11 +46,11 @@ Preserve completed lessons 01–06 and lesson 07. Target 60 minutes per lesson: 
 | 18 | Automatic tagging and policy activation — Classification-to-tag mapping, automatic/manual/inherited/propagated tags, conflicts, masking activation, trusted affiliation metadata and exposure-window tests. |
 | 19 | Custom classifiers, bulk enrichment and accuracy validation — Synthetic healthcare identifiers, false positives/negatives, bulk AI metadata, steward corrections and coverage scorecard. |
 | 20 | System Data Metric Functions — Implement system metrics. |
-| 21 | Custom Data Metric Functions — Implement custom metrics. |
+| 21 | Custom Data Metric Functions — Evaluate native metrics first; implement a custom metric only for an unmet quality objective. |
 | 22 | DMF scheduling, expectations and monitoring — Include entitlement and PLAN_ID quality checks. |
 | 23 | Affiliation contracts and security publishing gates — Versioned standards; block consumer access until signatures, tags, effective policies and negative tests pass; FAIL/UNKNOWN block. |
-| 24 | Deterministic RBAC, RAP and ABAC compliance engine — PASS/FAIL/UNKNOWN; effective access, policy coverage, overrides and entitlement drift. |
-| 25 | Automated governance and effective policy coverage scorecard — Persist evidence, provenance, coverage and exceptions. |
+| 24 | Native RBAC, RAP and ABAC evidence and targeted deterministic checks — PASS/FAIL/UNKNOWN; effective access, policy coverage, overrides and entitlement drift. |
+| 25 | Automated governance and effective policy coverage scorecard — Use native evidence and reporting first; persist only where retention, provenance or control requirements justify it. |
 | 26 | Built-in and custom CoCo governance skills — Evidence-backed interpretation and recommendations; human review. |
 | 27 | SQL automation and CoCo steward assistant — SQL change management, CI, stewardship workflow, review and activity reporting. |
 | 28 | Capstone: onboard a new affiliation partner — Canonical conformance, contracts, roles, entitlements and automated discovery. |
