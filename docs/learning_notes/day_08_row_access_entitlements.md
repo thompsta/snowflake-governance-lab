@@ -1,6 +1,6 @@
 # Session 08 — Native-first row access and plan entitlements
 
-Status: in progress; branch initially identical to main; live progress unknown. Preserve original objects and inspect with 00_inventory.sql. No live execution by assistant.
+Status: hands-on and assessment complete; learner-reported behavioral PASS; historical evidence partially UNKNOWN due to latency. No independent live execution.
 
 ## One-hour core
 10 concepts: object roles vs entitlement roles vs functional roles; default deny.
@@ -24,7 +24,7 @@ For each approach, tag queries LAB08_NATIVE or LAB08_MAPPING, disable cached res
 - Native inheritance: actuary inherits entitlement roles without direct user grants; inspect SHOW GRANTS. Mapping inheritance: grant A/B analyst roles to actuary, deactivate direct actuary mappings, both plans remain; restore mappings and revoke temporary inheritance.
 - Mapping revoke: deactivate A analyst mapping, expect zero with NONE; restore.
 - Consumer mapping read/write denied; no object SELECT means query denied even with entitlement (test only via isolated role or controlled revoke/restore).
-- Restore baseline and verify policy association and role grants. No results claimed yet.
+- Restore baseline and verify policy association and role grants. Learner reported completion without remaining behavioral exceptions. Object-access denial with entitlement alone was not separately reported.
 
 ## Native audit
 Run 03_audit.sql. SHOW and Information Schema are immediate operational checks; Account Usage is delayed historical evidence. Typical documented maximum latencies: grants 2h, query history 45min, access history 3h, policy references 2h; check current docs. Query/access history retention 365 days. Grant history tracks grant/revoke intervals, not every repeated grant statement; GRANTED_BY is authorizing role, not necessarily human actor. Correlate query history for actor and statement, access history for objects/policies; neither proves exact returned row identities or business approval. Policy references is association metadata, not complete historical policy body/version history. Missing/late evidence UNKNOWN, not PASS. Audit access should be scoped via native Snowflake database roles in production.
@@ -32,7 +32,7 @@ Run 03_audit.sql. SHOW and Information Schema are immediate operational checks; 
 ## Tradeoffs
 Native: role count grows with plan/dimension; grants and inheritance are native, policy CASE grows with plan count; no mapping lookup, benchmark rather than assume speed. Mapping: flexible data-driven onboarding and many-to-many relationships, still needs role lifecycle, lookup cost and mapping integrity, approvals and change evidence. Native grant history more direct; mapping DML query/access history may not capture before/after values. Neither guarantees business approval, exact row disclosure or retention beyond native limits. Only extend if documented control requires missing evidence (e.g. longer retention or row-level before/after); no SCD2, ledger or entitlement procedures implemented.
 
-## Assessment (pending)
+## Assessment (10/10)
 1. Which baseline best separates object access from affiliation entitlement: A table per role; B shared object role + native entitlement roles + RAP; C mapping table always; D primary role alone?
 2. Select all: A SHOW for immediate checks; B Account Usage can lag; C GRANTED_BY always human actor; D inherited/secondary roles affect visibility; E empty delayed evidence proves compliance.
 3. In 1–2 sentences, explain Plan C onboarding and what demonstrated gap would justify custom infrastructure.
@@ -42,3 +42,23 @@ https://docs.snowflake.com/en/sql-reference/functions/is_role_in_session
 https://docs.snowflake.com/en/sql-reference/functions/is_database_role_in_session
 https://docs.snowflake.com/en/sql-reference/account-usage
 https://docs.snowflake.com/en/user-guide/security-row-intro
+
+## Closeout — 2026-12-10
+Assessment: B; A/B/D; Plan C functional and entitlement roles, extend RAP, positive/negative tests; mapping may reduce policy changes and accelerate onboarding depending on affiliation strategy. Score 10/10 (3/3, 3/3, 4/4). Quantify onboarding frequency and change risk before adopting mapping infrastructure.
+
+Learner resolved missing entitlement role by creating it. Later native entitlement FALSE was resolved; exact cause not confirmed (illustrative REVOKE may have been executed). Label illustrative SQL clearly. Native and mapping tests reported successful; native policy and original grants/mappings restored per exercise. Account Usage partially pending: UNKNOWN, not PASS. No independent execution, raw evidence capture or performance benchmark.
+
+## Enterprise Governance Principles
+| Principle | Implementation |
+|---|---|
+| Least privilege and separation of duties | Object roles, entitlement roles, policy owner and mapping administrator |
+| Scope-aligned authorization | Account versus database roles |
+| Default deny | Unknown and NULL plans excluded |
+| Secure publication and change | Attach before grants; atomic policy swap |
+| Operating effectiveness | Positive/negative tests, inheritance, secondary roles and revocation |
+| Authorization integrity | Restrict mapping read/write |
+| Historical accountability | Native grant, query and access history |
+| Evidence freshness | Immediate inspection vs delayed Account Usage; UNKNOWN when insufficient |
+| Native-first governance | Extend only for demonstrated gaps |
+
+Repeat this principles section in future lessons.
