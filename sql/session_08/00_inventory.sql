@@ -1,3 +1,5 @@
+-- Session 08: inspect existing objects before changing security.
+
 USE ROLE ACCOUNTADMIN;
 
 USE SECONDARY ROLES NONE;
