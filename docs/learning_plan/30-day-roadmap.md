@@ -1,4 +1,4 @@
-# Snowflake governance lab — 30-lesson roadmap (V6)
+# Snowflake governance lab — 30-lesson roadmap (V7)
 
 This is a self-paced curriculum, not a calendar commitment. Budget roughly 45–60 minutes per lesson, but take longer for deep dives or complete multiple lessons in one day. Request the next lesson when ready. Understanding and validated outcomes matter more than elapsed time.
 
@@ -36,9 +36,9 @@ Leverage native Snowflake capabilities wherever they adequately satisfy enterpri
 | 8 | Direct row access and plan entitlements — Native entitlement roles and context-aware policies first; mapping-table comparison, common isolation tests, Account Usage audit and gap analysis. |
 | 9 | Dynamic masking and unmasking entitlements — Direct masking, generic versus domain-specific unmask roles, PHI/PII, separation of privileges. |
 | 10 | Advanced context-aware access policies — Compare CURRENT_ROLE, INVOKER_ROLE, IS_ROLE_IN_SESSION, IS_GRANTED_TO_INVOKER_ROLE and database-role equivalents where applicable; AND/OR paths, views and inherited roles. |
-| 11 | Enterprise tag taxonomy and propagation — Classification, business context and enforcement tags; inheritance, propagation, conflicts and ownership. |
-| 12 | Tag-based masking — Type-specific policies, automatic activation, direct-policy precedence and effective coverage. |
-| 13 | Native tag-based row access — Verify feature availability and syntax; signatures, aliases, schema inheritance, new tables and missing/incompatible signature tests; direct-policy fallback. |
+| 11 | Enterprise tag taxonomy and lifecycle management — Descriptive versus enforcement tags; ownership, allowed values, inheritance, propagation, conflicts, dependency inventory and retirement. |
+| 12 | Collision-resistant tag-based masking — Authoritative enforcement tags, type coverage, direct overrides, deliberate collision tests, safe migration and effective masking validation. |
+| 13 | Metadata-driven row access and enforcement assurance — Verify native tag-based row access availability and syntax; signatures, aliases, inheritance, new assets, direct-policy fallback, lifecycle impact and combined security regression. |
 | 14 | Composable ABAC and enforcement validation — Verify restrictive/permissive composition and direct overrides; synthetic negative tests and preventive publication design. |
 | 15 | Horizon Catalog, discovery and lineage — Inventory, discovery, lineage and governance visibility. |
 | 16 | Metadata standards and AI-generated descriptions — Generate and review table/column descriptions against standards. |
@@ -56,6 +56,10 @@ Leverage native Snowflake capabilities wherever they adequately satisfy enterpri
 | 28 | Capstone: onboard a new affiliation partner — Canonical conformance, contracts, roles, entitlements and automated discovery. |
 | 29 | Capstone: cross-plan isolation, sharing and security testing — Negative tests, masking, row access, lineage and sharing including non-Snowflake partner considerations. |
 | 30 | Capstone: enterprise architecture and executive readout — Evidence-backed scorecard, operating model, ownership and remediation. |
+
+## Mandatory tag enforcement architecture (lessons 11–13)
+
+Follow the [tag enforcement and lifecycle curriculum](tag-enforcement-lifecycle.md). Separate descriptive metadata from authoritative enforcement assignments; demonstrate collision behavior and safe lifecycle transitions with synthetic fixtures. Require native policy comments describing architectural intent. Treat unverified protection as UNKNOWN and block publication until required security checks pass.
 
 ## Mandatory cumulative automation exercise
 
