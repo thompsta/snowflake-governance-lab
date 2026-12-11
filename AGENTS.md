@@ -11,3 +11,5 @@ Read [architecture principles](docs/architecture/principles.md), [V8 roadmap](do
 - Use synthetic data, least privilege and positive/negative security tests. FAIL or UNKNOWN required protection blocks publication.
 - Use three final assessment questions immediately above a copyable submission; avoid routine intermediate reporting. Record exceptions and deferred evidence.
 - Each lesson PR includes implementation, validation and learning notes; review architecture alignment at closeout. Never claim live execution without evidence.
+
+- Apply expand–migrate–contract to security-sensitive governance changes; prefer set-based native compliance views and separate POLICIES, COMPLIANCE and REPORTING responsibilities. See docs/architecture/native-compliance-framework.md.

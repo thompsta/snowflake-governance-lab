@@ -39,3 +39,6 @@ FROM governance_inventory.cloned_assets_v;
 ```
 
 Project remaining contract fields when implementing. Validate known pass/fail/unknown fixtures, duplicate keys, stale evidence and exception scope. Do not include sensitive values in findings. Agents consume results read-only by default; reporting and agents share the same semantics.
+
+## Session 11 extension
+Use one run ID per execution; distinguish asset identity from tag association identity (TAG_ID). Snapshot findings must not be represented as live assurance; unknown evidence freshness blocks immediate publication. Report assignment coverage separately from effective asset coverage.
