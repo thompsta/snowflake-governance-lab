@@ -1,0 +1,13 @@
+# Governance lab agent instructions
+
+Read [architecture principles](docs/architecture/principles.md), [V8 roadmap](docs/learning_plan/30-day-roadmap.md), [progress tracker](docs/learning_plan/learning-progress.md) and [results contract](docs/architecture/compliance-results-contract.md) before changing lessons.
+
+- Preserve completed lessons 01–10 and their evidence; do not infer completion from merged PRs.
+- Keep 30 self-paced SQL-first lessons, 60-minute core (10 concepts / 25 build / 10 validation / 5 assessment / 10 closeout). Optional deep dives are separate.
+- Prefer native Snowflake features, then thin SQL views and deterministic checks. No Terraform; external infrastructure requires an explicit decision record.
+- Verify feature status, edition, privileges, latency, cost and limitations against official documentation before live exercises.
+- Agents explain authoritative results and propose reviewed changes; never invent evidence, override status or bypass authorization.
+- Standardize evidence and reporting; evaluate native interfaces before custom applications.
+- Use synthetic data, least privilege and positive/negative security tests. FAIL or UNKNOWN required protection blocks publication.
+- Use three final assessment questions immediately above a copyable submission; avoid routine intermediate reporting. Record exceptions and deferred evidence.
+- Each lesson PR includes implementation, validation and learning notes; review architecture alignment at closeout. Never claim live execution without evidence.
