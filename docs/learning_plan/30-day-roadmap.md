@@ -76,3 +76,6 @@ Use a synthetic newly affiliated claims dataset already mapped to a simplified c
 Full ETL, production IAM, multi-account sharing deployments, clean rooms, autonomous remediation and custom applications are optional extensions, not core deliverables. Validate feature availability, cost and privileges before live execution.
 
 The engineer builds, the architect evaluates scale/security, and the manager identifies ownership and metrics.
+
+## Session 11 framework extension
+Session 11 introduces set-based tag compliance and reporting. Session 12 tests deprecated and unrecognized tag values; session 13 extends row access evaluation; session 24 adds clone controls; session 25 consolidates results; session 30 integrates the three-schema framework. See [architecture](../architecture/native-compliance-framework.md). Preserve core timing; account-wide extension is optional pending live validation.
