@@ -13,3 +13,6 @@ Clone pilot: agree ownership, purpose and expiration requirements; identify cand
 Evaluate Horizon/Snowsight for discovery and reporting; use native worksheet queries as minimum fallback. Do not assume arbitrary dashboards or agent integration are supported. If CoCo is unavailable, preserve skill instructions and demonstrate manual SQL-backed workflow, mark live agent validation deferred. No external application required.
 
 Acceptance: versioned requirements, reproducible SQL checks, shared result contract, evidence freshness and scope, security regression, standardized scorecard, reviewed stewardship recommendations and documented native capability gaps. Reuse prior lessons; optional extensions are not required. Each core lesson remains approximately one hour.
+
+## Native compliance framework
+Integrate the POLICIES, COMPLIANCE and REPORTING layers described in [native compliance framework](native-compliance-framework.md). Demonstrate expand–migrate–contract and shared run identity.
