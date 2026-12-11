@@ -73,3 +73,6 @@ Use SHOW and Information Schema for immediate checks and Account Usage for histo
 ## Boundaries
 
 No production DDL or custom enforcement service is authorized by this proposal. Exact Snowflake lifecycle behavior, policy composition and feature availability must be validated during implementation. Session 10 implementation remains separate; later sessions retain their existing numbering.
+
+## Security-sensitive taxonomy changes
+Require the expand–migrate–contract sequence in [Session 11 notes](../../learning_notes/day_11_tag_taxonomy.md), including impact inventory, backward-compatible policy, migration verification, rollback and positive/negative regression tests. Removing allowed values does not retroactively remove assignments.
