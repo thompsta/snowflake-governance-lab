@@ -1,0 +1,26 @@
+# Governance architecture principles
+
+| ID | Principle | Required practice |
+|---|---|---|
+| ARCH-001 | Native first | Evaluate built-in Snowflake capabilities before extensions. |
+| ARCH-002 | SQL first | Prefer views, functions, policies and tasks; no Terraform. |
+| ARCH-003 | Deterministic by design | Objective assertions are reproducible SQL or native measurements. |
+| ARCH-004 | Evidence driven | Capture source, scope, freshness and limitations. |
+| ARCH-005 | Policy as code | Version requirements separately from implementation. |
+| ARCH-006 | Agent enabled | Skills interpret authoritative results and assist reviewed stewardship. |
+| ARCH-007 | Standardized reporting | Shared result contract and metric semantics. |
+| ARCH-008 | Native experience | Evaluate Horizon and Snowsight before custom UI. |
+| ARCH-009 | Minimal infrastructure | Document gaps, alternatives, cost and ownership before extensions. |
+| ARCH-010 | Security by design | Least privilege, separation of duties and behavioral tests. |
+
+## Decision hierarchy
+
+1. Built-in native controls, monitoring and reporting.
+2. Thin SQL views over native metadata and deterministic checks; native tasks only when needed.
+3. Agent skills for interpretation, recommendations and approved workflows, not objective control evaluation.
+4. Snowflake-hosted application only for a demonstrated interface gap; Streamlit still requires custom code.
+5. External services only by documented exception.
+
+Assess feature availability (GA/preview), edition, permissions, coverage, latency, retention, cost and operational ownership. Persist evidence only for justified audit, reproducibility or retention needs. Avoid duplicate catalogs and custom orchestration. Use immediate SHOW/Information Schema where appropriate and Account Usage for historical evidence. Missing evidence is UNKNOWN.
+
+At PR closeout identify applicable principle IDs, evidence and exceptions; no extra learner checkpoint required.
