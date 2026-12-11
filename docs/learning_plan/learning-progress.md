@@ -13,7 +13,8 @@ This tracker records the reference implementation, not every learner's progress.
 | 07 — CoCo setup and fundamentals | Blocked — external dependency | Session 07 bookmark PR | [Learning notes](../learning_notes/day_07_cortex_code.md); CLI installed, account enablement and AWS_US observed; CLI and Snowsight authorization fail. Trial entitlement unverified; security validation, cleanup and assessment pending. |
 | 08 — Direct row access and plan entitlements | Hands-on and assessment complete; PR review pending | Session 08 branch | [Learning notes](../learning_notes/day_08_row_access_entitlements.md); 10/10; learner-reported native and mapping behavioral PASS; historical evidence partially UNKNOWN due to latency; native baseline restored; scripts not independently executed. |
 | 09 — Dynamic masking | Hands-on and assessment complete; PR review pending | Session 09 branch | [Learning notes](../learning_notes/day_09_dynamic_masking.md); 10/10; A1–A5 learner-marked PASS; revocation, cross-domain and audit evidence not separately confirmed. |
-| 10–30 | Not started | — | See [V7 roadmap](30-day-roadmap.md). |
+| 10 — Context-aware masking | Learning and assessment complete; cleanup pending | Session 10 branch | [Learning notes](../learning_notes/day_10_context_aware_policies.md); 9/10; Plan B NONE/ALL matrices observed; owner direct entitlement revocation confirmed; consumer denial unconfirmed; Account Usage pending; scripts not independently executed. |
+| 11–30 | Not started | — | See [V7 roadmap](30-day-roadmap.md). |
 
 ## Lesson 01 closeout
 
