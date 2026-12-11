@@ -14,6 +14,16 @@ What changed and why? Include architectural decisions and alternatives.
 
 Record commands, observed results and deferred or not-applicable checks. Never include secrets or real healthcare data.
 
+## Architecture alignment (definition of done)
+
+- [ ] Applicable [principles](../docs/architecture/principles.md) identified; native alternatives and limitations documented.
+- [ ] Deterministic checks and shared results contract used where applicable; evidence gaps recorded as UNKNOWN.
+- [ ] Positive/negative security tests and publication gate verified where applicable.
+- [ ] Agent workflows preserve authoritative results and approval boundaries; native reporting evaluated where relevant.
+- [ ] Custom infrastructure or persistence justified, or not applicable.
+
+Complete during normal PR closeout; record N/A or deferred checks with reasons rather than claiming unverified success.
+
 ## Learning notes
 
 Link notes covering concepts, implementation, platform comparisons, enterprise implications, discoveries, reflections, open questions and references.
