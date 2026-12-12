@@ -1,4 +1,4 @@
-# Snowflake governance lab — 30-lesson roadmap (V8)
+# Snowflake governance lab — 30-lesson roadmap (V9)
 
 This is a self-paced curriculum, not a calendar commitment. Budget roughly 45–60 minutes per lesson, but take longer for deep dives or complete multiple lessons in one day. Request the next lesson when ready. Understanding and validated outcomes matter more than elapsed time.
 
@@ -16,13 +16,13 @@ Use a branch such as `lab/02-compute-governance`. Keep all lesson notes under `d
 
 Automated enterprise data governance is the primary focus. Healthcare affiliation is the business context: assume an established fictional canonical model into which engineering maps incoming partner data, regardless of source technology. Use synthetic data only.
 
-Preserve lessons 01–10 and their recorded evidence, including the deferred CoCo exercise. Target 60 minutes per lesson: 10 minutes concepts, 25 implementation, 10 validation, 5 assessment, 10 notes and PR. Use three final questions (conceptual multiple choice, applied multiple choice/select-all, architecture judgment); avoid routine intermediate reporting. Prefer pipe operators for immediate SHOW-result evaluation where applicable. One primary objective and deliverable per lesson. Optional deep dives do not expand the core curriculum. SQL-first; no Terraform. Use CoCo where available, with SQL-based alternatives and explicit evidence gaps when features or privileges are unavailable.
+Preserve lessons 01–11 and their recorded evidence, including the deferred CoCo exercise. Target 60 minutes per lesson: 10 minutes concepts, 25 implementation, 10 validation, 5 assessment, 10 notes and PR. Use three final questions (conceptual multiple choice, applied multiple choice/select-all, architecture judgment); avoid routine intermediate reporting. Prefer pipe operators for immediate SHOW-result evaluation where applicable. One primary objective and deliverable per lesson. Optional deep dives do not expand the core curriculum. SQL-first; no Terraform. Use CoCo where available, with SQL-based alternatives and explicit evidence gaps when features or privileges are unavailable.
 
 ## Native-first architecture (applies to lessons 08–30)
 
 Leverage native Snowflake capabilities wherever they adequately satisfy enterprise governance control objectives. Introduce custom infrastructure only when a demonstrated functional, scalability, operational, or regulatory gap justifies the additional complexity. Evaluate native coverage, latency, retention, privileges, cost and operational burden before extensions. Use SHOW and Information Schema for immediate checks; Account Usage for historical evidence. Custom history, SCD2, ledgers, procedures and persisted scorecards are conditional on documented gaps, not mandatory infrastructure. Keep deterministic evaluation of unmet control objectives lightweight; prefer native monitoring and reporting. Record evidence gaps as UNKNOWN.
 
-From lesson 11, apply the [architecture principles](../architecture/principles.md) and [results contract](../architecture/compliance-results-contract.md). SQL is the preferred live evaluation plane; Python remains an offline fixture. Evaluate native reporting before custom UI. Agents consume authoritative results and assist reviewed workflows. No additional mandatory checkpoints.
+From lesson 11, apply the [architecture principles](../architecture/principles.md) and [results contract](../architecture/compliance-results-contract.md). SQL is the preferred live evaluation plane; the existing Python evaluator remains an offline fixture; optional live Python exercises are permitted in P1–P4. Evaluate native reporting before custom UI. Agents consume authoritative results and assist reviewed workflows. No additional mandatory checkpoints.
 
 ## Curriculum
 
@@ -58,6 +58,10 @@ From lesson 11, apply the [architecture principles](../architecture/principles.m
 | 28 | Capstone: onboard a new affiliation partner — Canonical conformance, contracts, roles, entitlements and automated discovery. |
 | 29 | Capstone: cross-plan isolation, sharing and security testing — Negative tests, masking, row access, lineage and sharing including non-Snowflake partner considerations. |
 | 30 | Capstone: enterprise architecture and executive readout — Consolidated evidence-backed scorecard, clone pilot, native reporting, agent skill workflow, operating model and remediation. |
+
+## Optional Python extension track (30+4)
+
+Follow [P1–P4](python-extensions.md) after sessions 23, 25, 27 and 29 respectively. Each adds one hour and a separate PR. Preserve the 30 core sessions and all mandatory capstone criteria; the expanded path totals 34 hours. Python supplements native SQL and enforcement, never replaces them.
 
 ## Mandatory tag enforcement architecture (lessons 11–13)
 

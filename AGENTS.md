@@ -1,9 +1,9 @@
 # Governance lab agent instructions
 
-Read [architecture principles](docs/architecture/principles.md), [V8 roadmap](docs/learning_plan/30-day-roadmap.md), [progress tracker](docs/learning_plan/learning-progress.md) and [results contract](docs/architecture/compliance-results-contract.md) before changing lessons.
+Read [architecture principles](docs/architecture/principles.md), [V9 roadmap](docs/learning_plan/30-day-roadmap.md), [progress tracker](docs/learning_plan/learning-progress.md) and [results contract](docs/architecture/compliance-results-contract.md) before changing lessons.
 
-- Preserve completed lessons 01–10 and their evidence; do not infer completion from merged PRs.
-- Keep 30 self-paced SQL-first lessons, 60-minute core (10 concepts / 25 build / 10 validation / 5 assessment / 10 closeout). Optional deep dives are separate.
+- Preserve completed lessons 01–11 and their evidence; do not infer completion from merged PRs.
+- Keep 30 self-paced SQL-first lessons, 60-minute core (10 concepts / 25 build / 10 validation / 5 assessment / 10 closeout). Optional deep dives are separate. Follow the [P1–P4 extension track](docs/learning_plan/python-extensions.md) at its specified insertion points when the learner opts in; keep separate progress and PRs. SQL remains the default live evaluation plane; Python is optional and justified by a documented benefit.
 - Prefer native Snowflake features, then thin SQL views and deterministic checks. No Terraform; external infrastructure requires an explicit decision record.
 - Verify feature status, edition, privileges, latency, cost and limitations against official documentation before live exercises.
 - Agents explain authoritative results and propose reviewed changes; never invent evidence, override status or bypass authorization.
