@@ -29,6 +29,7 @@ WHERE
 
 -- RBAC-005
 -- RBAC-006: scoped inherited modification grants, excludes PUBLIC and secondary roles.
+
 WITH RECURSIVE edges AS (
     SELECT
         DISTINCT GRANTEE_NAME parent_role,

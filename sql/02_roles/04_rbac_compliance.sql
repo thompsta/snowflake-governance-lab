@@ -1,4 +1,5 @@
 -- Direct-grant exception queries only. Empty results are not proof of PASS.
+
 USE ROLE ACCOUNTADMIN;
 
 USE SECONDARY ROLES NONE;

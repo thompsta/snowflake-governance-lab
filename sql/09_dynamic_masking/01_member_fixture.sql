@@ -1,8 +1,11 @@
 -- Run interactively; stop if future grants expose the fixture.
+
 USE ROLE ACCOUNTADMIN;
+
 CREATE SCHEMA IF NOT EXISTS LAB_MEMBER_DB.MASKING_LAB WITH MANAGED ACCESS;
 SHOW FUTURE GRANTS IN SCHEMA LAB_MEMBER_DB.MASKING_LAB;
 -- Review database and schema future grants before continuing.
+
 CREATE TABLE LAB_MEMBER_DB.MASKING_LAB.MEMBERS (
     MEMBER_ID NUMBER,
     PLAN_ID VARCHAR,

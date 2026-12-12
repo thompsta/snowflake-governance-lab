@@ -1,6 +1,7 @@
 USE ROLE ACCOUNTADMIN;
 SHOW MASKING POLICIES IN SCHEMA LAB_GOVERNANCE_DB.POLICIES
     ->>
+
 SELECT "name", "database_name", "schema_name", "owner"
 FROM $1;
 

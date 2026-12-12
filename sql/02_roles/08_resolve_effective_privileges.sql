@@ -5,6 +5,7 @@ USE SECONDARY ROLES NONE;
 USE WAREHOUSE GOVERNANCE_LAB_WH;
 
 -- Account Usage may lag; compare SHOW evidence. Scoped role closure, not full session authorization.
+
 WITH RECURSIVE edges AS (
     SELECT
         DISTINCT GRANTEE_NAME parent_role,

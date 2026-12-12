@@ -1,4 +1,5 @@
 -- Run once in an isolated lab; requires fresh FG_TEST tables for precedence test.
+
 USE ROLE ACCOUNTADMIN;
 
 USE SECONDARY ROLES NONE;
@@ -32,6 +33,7 @@ SHOW GRANTS ON TABLE LAB_CLAIMS_DB.MANAGED_LAB.FG_TEST;
 SHOW GRANTS ON TABLE LAB_CLAIMS_DB.DEFAULT_LAB.FG_TEST;
 
 -- Verify existing CLAIMS_TEST did not receive a retroactive grant.
+
 USE ROLE LAB_MA_ACCESS_ADMIN;
 
 GRANT

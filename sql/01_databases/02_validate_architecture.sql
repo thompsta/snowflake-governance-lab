@@ -13,5 +13,5 @@ ORDER BY DATABASE_NAME;
 
 SHOW SCHEMAS IN DATABASE LAB_MEMBER_DB;
 
-SELECT "database_name","name","owner","comment","retention_time","options" 
+SELECT "database_name","name","owner","comment","retention_time","options"
 FROM TABLE(RESULT_SCAN(LAST_QUERY_ID()));
