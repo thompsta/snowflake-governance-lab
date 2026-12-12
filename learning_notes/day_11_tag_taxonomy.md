@@ -23,3 +23,6 @@ Require rollback instructions, impact analysis, reviewed PR and pre/post evidenc
 
 ## Framework
 See [logical architecture](../docs/architecture/native-compliance-framework.md). Prefer native metadata joins, one run ID per execution, and distinct assignment versus effective asset coverage. No external infrastructure required for this pilot.
+
+## Optional extension — daily compliance execution
+See [07_daily_compliance_execution.sql](../sql/11_enterprise_tag_taxonomy/07_daily_compliance_execution.sql). Deploy after validating the account-wide evaluation view. The SQL procedure generates a shared run ID, records execution state, persists findings transactionally, and rethrows failures after logging them. The task uses the existing warehouse at 5 AM Pacific and is created suspended; manually test before resuming. Latest successful results and trend views preserve history, including zero-row runs. Native Task History provides operational evidence. A successful run is not a compliance PASS. Account Usage freshness and inventory completeness remain limitations. This optional example is not live-tested; Session 25 remains the full multi-control execution framework.
