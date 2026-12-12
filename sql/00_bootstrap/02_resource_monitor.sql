@@ -1,4 +1,5 @@
 -- Personal trial only. Review existing monitor quota and thresholds before assignment.
+
 USE ROLE ACCOUNTADMIN;
 
 SHOW RESOURCE MONITORS;
