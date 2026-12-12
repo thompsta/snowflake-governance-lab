@@ -13,3 +13,5 @@ Read [architecture principles](docs/architecture/principles.md), [V8 roadmap](do
 - Each lesson PR includes implementation, validation and learning notes; review architecture alignment at closeout. Never claim live execution without evidence.
 
 - Apply expand–migrate–contract to security-sensitive governance changes; prefer set-based native compliance views and separate POLICIES, COMPLIANCE and REPORTING responsibilities. See docs/architecture/native-compliance-framework.md.
+
+- Name new SQL lesson directories `NN_descriptive_topic` (snake_case); preserve initial bootstrap directories. Format SQL for readability without changing behavior and update path references when moving files.
