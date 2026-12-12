@@ -82,7 +82,7 @@ Unity Catalog column mask functions and account group membership are rough analo
 
 ## Scripts and references
 
-Scripts under sql/session_09/ cover inventory, fixture, entitlements, policy attachment, validation and audit. No independent execution or CI confirmation at closeout.
+Scripts under sql/09_dynamic_masking/ cover inventory, fixture, entitlements, policy attachment, validation and audit. No independent execution or CI confirmation at closeout.
 
 - https://docs.snowflake.com/en/user-guide/security-column-intro
 - https://docs.snowflake.com/en/sql-reference/sql/create-masking-policy

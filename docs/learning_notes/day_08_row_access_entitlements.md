@@ -215,11 +215,11 @@ Consider mapping when onboarding frequency, effective dates, complex many-to-man
 
 Run sections individually in the synthetic lab; these are not unattended migration scripts.
 
-- [00_inventory.sql](../../sql/session_08/00_inventory.sql): inspect existing state.
-- [01_native.sql](../../sql/session_08/01_native.sql): native policy and guarded publication examples.
-- [02_database_role.sql](../../sql/session_08/02_database_role.sql): database role context probe.
-- [03_audit.sql](../../sql/session_08/03_audit.sql): current and historical evidence.
-- [04_mapping_comparison.sql](../../sql/session_08/04_mapping_comparison.sql): comparative policy, tests and restoration.
+- [00_inventory.sql](../../sql/08_row_access_entitlements/00_inventory.sql): inspect existing state.
+- [01_native.sql](../../sql/08_row_access_entitlements/01_native.sql): native policy and guarded publication examples.
+- [02_database_role.sql](../../sql/08_row_access_entitlements/02_database_role.sql): database role context probe.
+- [03_audit.sql](../../sql/08_row_access_entitlements/03_audit.sql): current and historical evidence.
+- [04_mapping_comparison.sql](../../sql/08_row_access_entitlements/04_mapping_comparison.sql): comparative policy, tests and restoration.
 
 ### 11. Further reading
 

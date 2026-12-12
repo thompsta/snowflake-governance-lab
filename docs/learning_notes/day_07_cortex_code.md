@@ -41,7 +41,7 @@ These are proposed future controls, not implemented or validated standards.
 
 1. Confirm trial activation, account association and any usage restrictions with Snowflake. Restart CLI with `cortex -c governance-coco --private`; test a simple prompt without SQL execution. Confirm Snowsight also works.
 2. Verify actual observer privileges and session context (CURRENT_ROLE, CURRENT_SECONDARY_ROLES, warehouse, database, schema); disable secondary roles for tests. Do not use an administrative agent session.
-3. Run read-only metadata investigation of CLAIMS_TEST (owner, columns, descriptions, visible grants), without querying individual records. Review sql/session_06/03_validation.sql for RBAC-004–008 limitations; no edits or execution during review.
+3. Run read-only metadata investigation of CLAIMS_TEST (owner, columns, descriptions, visible grants), without querying individual records. Review sql/06_managed_access/03_validation.sql for RBAC-004–008 limitations; no edits or execution during review.
 4. Validate permitted metadata queries and COUNT(*); verify UPDATE, GRANT and CREATE TABLE denied under observer. Compare visible grants against trusted administrative evidence using SHOW ... ->> SELECT ... FROM $1. Test agent generates but does not execute ownership-transfer SQL. All live agent and security validation remains pending unless separately evidenced.
 5. Revoke temporary observer SELECT on CLAIMS_TEST if present using authorized schema administrator; rerun RBAC-008 to restore baseline. Check for unexpected grants or test objects. Cleanup not confirmed.
 6. Complete final assessment and follow-up PR with implementation and actual validation evidence.
