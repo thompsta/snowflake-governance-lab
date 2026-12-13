@@ -15,3 +15,5 @@ Read [architecture principles](docs/architecture/principles.md), [V9 roadmap](do
 - Apply expand–migrate–contract to security-sensitive governance changes; prefer set-based native compliance views and separate POLICIES, COMPLIANCE and REPORTING responsibilities. See docs/architecture/native-compliance-framework.md.
 
 - Name new SQL lesson directories `NN_descriptive_topic` (snake_case); preserve initial bootstrap directories. Format SQL for readability without changing behavior and update path references when moving files.
+
+- Apply ARCH-011–013: scope-independent controls, separate evidence collection from evaluation, and reconcile inventory, collection failures and freshness. Use fully qualified identities and run IDs; never infer PASS from empty results.

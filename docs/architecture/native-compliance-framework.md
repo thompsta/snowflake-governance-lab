@@ -15,3 +15,6 @@ One run ID per execution; asset identity and tag association identity are distin
 See [Session 11 notes](../../learning_notes/day_11_tag_taxonomy.md) for mandatory expand–migrate–contract lifecycle and regression requirements. Session 12 must test deprecated and unrecognized values with positive and negative access tests.
 
 Official references: https://docs.snowflake.com/en/sql-reference/account-usage/tags ; https://docs.snowflake.com/en/sql-reference/account-usage/tag_references ; https://docs.snowflake.com/en/sql-reference/functions/tag_references_with_lineage .
+
+## Session 12 extension
+Use semantic-aware enforcement profiles and reusable type-specific policies/UDFs. Separate native evidence collection from set-based evaluation; scope by database/schema/explicit assets and retain fully qualified column identity. The lab collector uses dynamic literal SQL for effective tags, with per-table failure logging and run-scoped inventory. Prefer native bulk evidence where adequate. Reconcile expected scope, including invisible or failed assets, before reporting or publication. Snapshot profile compliance is not proof of effective masking. See [Session 12 notes](../learning_notes/day_12_tag_based_masking.md).

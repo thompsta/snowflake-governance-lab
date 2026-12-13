@@ -12,6 +12,9 @@
 | ARCH-008 | Native experience | Evaluate Horizon and Snowsight before custom UI. |
 | ARCH-009 | Minimal infrastructure | Document gaps, alternatives, cost and ownership before extensions. |
 | ARCH-010 | Security by design | Least privilege, separation of duties and behavioral tests. |
+| ARCH-011 | Scope-independent evaluation | Reuse control logic across database, schema and explicit asset scopes. |
+| ARCH-012 | Separate collection and evaluation | Collect native evidence once; evaluate with deterministic set-based SQL. |
+| ARCH-013 | Evidence completeness | Reconcile expected inventory, failures, duplicate keys and freshness; missing evidence is UNKNOWN. |
 
 ## Decision hierarchy
 

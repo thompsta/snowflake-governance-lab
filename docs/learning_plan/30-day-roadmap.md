@@ -39,7 +39,7 @@ From lesson 11, apply the [architecture principles](../architecture/principles.m
 | 9 | Dynamic masking and unmasking entitlements — Direct masking, generic versus domain-specific unmask roles, PHI/PII, separation of privileges. |
 | 10 | Advanced context-aware access policies — Compare CURRENT_ROLE, INVOKER_ROLE, IS_ROLE_IN_SESSION, IS_GRANTED_TO_INVOKER_ROLE and database-role equivalents where applicable; AND/OR paths, views and inherited roles. |
 | 11 | Enterprise tag taxonomy and lifecycle management — Descriptive versus enforcement tags; ownership, allowed values, inheritance, propagation, conflicts, dependency inventory and retirement; define synthetic lifecycle metadata for the later clone pilot. |
-| 12 | Collision-resistant tag-based masking — Authoritative enforcement tags, type coverage, direct overrides, deliberate collision tests, safe migration and effective masking validation. |
+| 12 | Collision-resistant tag-based masking — Authoritative enforcement tags, type coverage, direct overrides, deliberate collision tests, safe migration, semantic-aware SQL UDFs, reusable scoped evidence collection and effective masking validation. |
 | 13 | Metadata-driven row access and enforcement assurance — Verify native tag-based row access availability and syntax; signatures, aliases, inheritance, new assets, direct-policy fallback, lifecycle impact and combined security regression. |
 | 14 | Composable ABAC and enforcement validation — Verify restrictive/permissive composition and direct overrides; synthetic negative tests and preventive publication design. |
 | 15 | Horizon Catalog, discovery and lineage — Inventory, discovery, lineage and governance visibility; compare native metadata freshness and coverage. |
@@ -83,3 +83,6 @@ The engineer builds, the architect evaluates scale/security, and the manager ide
 
 ## Session 11 framework extension
 Session 11 introduces set-based tag compliance and reporting. Session 12 tests deprecated and unrecognized tag values; session 13 extends row access evaluation; session 24 adds clone controls; session 25 consolidates results; session 30 integrates the three-schema framework. See [architecture](../architecture/native-compliance-framework.md). Preserve core timing; account-wide extension is optional pending live validation.
+
+## Session 12 framework extension
+Apply ARCH-011–013 to remaining lessons. Reuse fully qualified run-scoped evidence and set-based evaluators; separate collection failures from stewardship findings. Sessions 17–19 reuse semantic-to-enforcement mappings; session 23 reconciles scope and freshness before publication. Preserve core timing and optional Python track.
