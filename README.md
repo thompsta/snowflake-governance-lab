@@ -17,7 +17,7 @@ Basic SQL and Git familiarity will help. Python is introduced where useful; you 
 
 Leverage native Snowflake capabilities wherever they adequately satisfy enterprise governance control objectives. Introduce custom infrastructure only when a demonstrated functional, scalability, operational, or regulatory gap justifies the additional complexity. Prefer native RBAC, policies, Horizon and Account Usage before custom entitlement or audit stores.
 
-See [architecture principles](docs/architecture/principles.md), [compliance results contract](docs/architecture/compliance-results-contract.md) and [capstone acceptance criteria](docs/architecture/capstone.md). Snowflake SQL is the preferred live evaluation plane; the existing Python evaluator remains an offline learning fixture.
+See [architecture principles](docs/architecture/principles.md), [compliance results contract](docs/architecture/compliance-results-contract.md) and [capstone acceptance criteria](docs/architecture/capstone.md). Snowflake SQL is the preferred live evaluation plane; the existing Python evaluator remains an offline learning fixture; optional live Python extensions are documented separately.
 
 ## What you will learn
 
@@ -31,7 +31,7 @@ See [architecture principles](docs/architecture/principles.md), [compliance resu
 
 ## Learn at your own pace
 
-The V8 [30-lesson roadmap](docs/learning_plan/30-day-roadmap.md) is a suggested sequence, not a deadline. Complete several lessons in one day or spend extra time exploring a topic. Each lesson follows **Learn → Build → Validate → Reflect → Submit PR**.
+The V9 [30-lesson roadmap](docs/learning_plan/30-day-roadmap.md) is a suggested sequence, not a deadline. Four optional [Python extension sessions](docs/learning_plan/python-extensions.md) bring the expanded path to 34 hours without changing core completion. Complete several lessons in one day or spend extra time exploring a topic. Each lesson follows **Learn → Build → Validate → Reflect → Submit PR**.
 
 Fork the repository if you want your own learning record. Create a branch for each lesson, work through the concepts, execute only the relevant reviewed scripts, capture notes and validation evidence, and submit a pull request. Use the [progress tracker](docs/learning_plan/learning-progress.md) to follow the reference implementation's progress or maintain your own.
 
