@@ -76,3 +76,6 @@ No production DDL or custom enforcement service is authorized by this proposal. 
 
 ## Security-sensitive taxonomy changes
 Require the expand–migrate–contract sequence in [Session 11 notes](../../learning_notes/day_11_tag_taxonomy.md), including impact inventory, backward-compatible policy, migration verification, rollback and positive/negative regression tests. Removing allowed values does not retroactively remove assignments.
+
+## Session 12 semantic-aware extension
+Use approved semantic profiles, deterministic SQL UDFs, type-specific policies and restrictive fallbacks. Test malformed inputs, incompatible profiles, direct overrides and missing type coverage. Collect effective tags for schema or explicit table scopes with fully qualified identities; separate collection and set-based evaluation. Track failures and reconcile expected inventory. Tokenization is a separate approved security design, not naive hashing. See [Session 12 notes](../learning_notes/day_12_tag_based_masking.md).
