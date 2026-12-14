@@ -44,7 +44,7 @@ From lesson 11, apply the [architecture principles](../architecture/principles.m
 | 14 | Composable ABAC and enforcement validation — Verify restrictive/permissive composition and direct overrides; synthetic negative tests and preventive publication design. |
 | 15 | Horizon Catalog, discovery and lineage — Inventory, discovery, lineage and governance visibility; compare native metadata freshness and coverage. |
 | 16 | Metadata standards and AI-generated descriptions — Generate and review table/column descriptions against standards; deterministic completeness checks. |
-| 17 | Automated sensitive data classification — Native semantic/privacy categories, classification profiles, new/existing tables, scheduling, coverage and cost. |
+| 17 | Automated sensitive data classification — Conventional and AI-mode native classification, semantic/privacy categories, profiles, new/existing assets, scheduling, comparative accuracy, coverage, cost and enforcement readiness. See mandatory Session 17 objectives below. |
 | 18 | Automatic tagging and policy activation — Classification-to-tag mapping, automatic/manual/inherited/propagated tags, conflicts, masking activation, trusted affiliation metadata and exposure-window tests. |
 | 19 | Custom classifiers, bulk enrichment and accuracy validation — Synthetic healthcare identifiers, false positives/negatives, bulk AI metadata, steward corrections and standardized coverage scorecard. |
 | 20 | System Data Metric Functions — Implement system metrics. |
@@ -86,3 +86,26 @@ Session 11 introduces set-based tag compliance and reporting. Session 12 tests d
 
 ## Session 12 framework extension
 Apply ARCH-011–013 to remaining lessons. Reuse fully qualified run-scoped evidence and set-based evaluators; separate collection failures from stewardship findings. Sessions 17–19 reuse semantic-to-enforcement mappings; session 23 reconciles scope and freshness before publication. Preserve core timing and optional Python track.
+
+
+## Mandatory Session 17 learning objectives — conventional and AI-mode classification
+
+- Explain native semantic and privacy categories, classification profiles, scheduling, and discovery of new and existing assets.
+- Verify current AI-mode maturity, supported models/regions, edition, privileges, data handling and pricing against [official sensitive data classification documentation](https://docs.snowflake.com/en/user-guide/classify-intro) before execution. Record unavailable capabilities as UNKNOWN; use conventional native classification as the fallback, not as evidence that AI mode passed.
+- Configure and execute conventional and AI-mode classification using documented native SQL interfaces and least privilege; compare results on the same synthetic healthcare fixture, including ambiguous column names, member identifiers, names, synthetic SSNs, dates of birth and nonsensitive controls.
+- Compare results against explicit expected semantic/privacy labels; measure coverage, precision, recall, false positives and false negatives (especially missed sensitive columns). Record sample size, mode, profile, run ID and fully qualified asset identity; distinguish unsupported or failed collection from actual classification misses.
+- Compare incremental credits and runtime using available native usage evidence; document attribution limitations and latency rather than inventing costs.
+- Prepare reviewed classification-to-semantic/enforcement mappings for Session 18. Keep probabilistic classification separate from authorization: trusted contracts establish affiliation/PLAN_ID, and deterministic policies and security tests establish effective protection. No autonomous reduction of protection or consumer publication based on classifier output alone.
+- Reuse ARCH-011–013 and the shared results contract; preserve native evidence and evaluate deterministically. FAIL or UNKNOWN required protection blocks publication.
+
+### Session 17 core (60 minutes)
+
+| Minutes | Activity |
+| ---: | --- |
+| 10 | Concepts, feature availability, categories, profiles and AI versus conventional mode |
+| 25 | Build a small labeled synthetic fixture; run both modes and inspect profile scheduling for new/existing assets |
+| 10 | Compare accuracy, coverage and available usage evidence; identify review candidates and prepare mapping handoff |
+| 5 | Three-question final assessment: concepts, applied interpretation, enterprise architecture judgment |
+| 10 | Capture implementation, validation and learning notes; open lesson PR |
+
+Primary deliverable: one reproducible, SQL-first comparative classification benchmark with expected labels, observed results, documented gaps and reviewed mapping candidates. Keep consumer access restricted. If asynchronous classification or usage evidence is pending, record UNKNOWN and defer collection rather than exceeding core time or claiming success. Session 18 implements and validates automatic tagging and effective enforcement; Session 19 expands custom classifiers, bulk accuracy benchmarking and steward corrections. Optional deep dive: larger samples, repeatability across runs, cost attribution and tuning. No extra core sessions.
