@@ -16,7 +16,8 @@ This tracker records the reference implementation, not every learner's progress.
 | 10 — Context-aware masking | Learning and assessment complete; cleanup pending | Session 10 branch | [Learning notes](../learning_notes/day_10_context_aware_policies.md); 9/10; Plan B NONE/ALL matrices observed; owner direct entitlement revocation confirmed; consumer denial unconfirmed; Account Usage pending; scripts not independently executed. |
 | 11 — Enterprise tag taxonomy | Hands-on and assessment complete; PR review pending | [#16](https://github.com/thompsta/snowflake-governance-lab/pull/16) | [Notes](../learning_notes/day_11_tag_taxonomy.md); 9/10; learner reported core complete; account-wide extension pending live validation. |
 | 12 — Semantic-aware tag-based masking | Learning and assessment complete; PR review pending | Session 12 branch | [Notes](../learning_notes/day_12_tag_based_masking.md); 9/10; no learner-reported exceptions; dynamic SQL adaptation supplied; generalized collector and committed scripts pending live validation. |
-| 13–30 | Not started | — | See [V9 roadmap](30-day-roadmap.md). |
+| 13 — Metadata-driven row access | Learning and assessment complete; PR review pending | Session 13 branch | [Notes](../learning_notes/day_13_metadata_driven_row_access.md); 8/10; no learner-reported exceptions; individual live evidence and committed scripts unverified. |
+| 14–30 | Not started | — | See [V9 roadmap](30-day-roadmap.md). |
 
 ## Lesson 01 closeout
 
