@@ -30,24 +30,43 @@ flowchart TD
 
 OWN-001 steward, OWN-002 approver, OWN-003 support, OWN-004 security/compliance where applicable, OWN-005 approved identity/override, OWN-006 configured method. Session 15 example combines method checks with first three; standalone remaining controls deferred. Native inheritance per purpose; use GET_CONTACTS optional contact name filter for approved identity, not email comparison. Learner identified GET_CONTACTS output EMAIL, not EMAIL_DISTRIBUTION_LIST (DDL parameter). Corrected Session 15 SQL and notes. 06 checks effective contacts and adds support at schema level only after reviewing existing assignment. Missing stewardship escalates to Governance Council for domain alignment; no automatic ownership assignment. Successful complete collection with absent required contact FAIL; failed/invisible collection UNKNOWN. Configured contact is not delivery or authorization proof.
 
-## Certification proposal
+## Native-first decision: asset trust versus current compliance
 
-Use direct table-level METADATA_CERTIFICATION tag with PENDING_REVIEW, CERTIFIED, REVIEW_REQUIRED. No inherited/propagated certification accepted; tag is indicator not proof. 08 optional design creates tag and pending state, simulated evidence cases CURRENT PASS, CHANGED FAIL, NO_APPROVAL FAIL, MISSING_EVIDENCE UNKNOWN, PENDING FAIL. No actual approval issued. Proposed META-005 current steward certification, subject to registry review. Store minimal approved asset lifecycle identity, canonical fingerprint of reviewed table/column definitions, schema and contract version, steward identity, timestamp, expiry and approval reference only where audit gap justifies persistence. Canonical ordered serialization and hash must distinguish nulls and identifiers; validate current identity and fingerprint before publication. New columns or changed descriptions invalidate prior review; never accept inherited tag or stale fingerprint. Separate tag assignment privileges from review evidence; authorized workflow applies approved updates and tag, no broad APPLY TAG to stewards by default. Reconcile concurrency; no atomic DDL/approval claim.
+The learner questioned maintenance of a custom METADATA_CERTIFICATION tag. Decision: supersede that proposal; no custom tag or approval ledger in the MVP. Native SNOWFLAKE.TAGS.CERTIFICATION_STATUS supports DRAFT, TO BE REVIEWED, IN REVIEW, CERTIFIED, REJECTED, DEPRECATED. It represents asset endorsement, not proof of current metadata quality or security. Automatic revocation on change is unverified. Inspect native availability and assignment provenance; never infer approval from inherited status. 08 now uses read-only discovery and simulated independent compliance. If a custom tag was already created locally, review dependencies and remove only with explicit approval.
+
+## Column comment propagation (optional preview exercise)
+
+Open preview, account parameter FEATURE_COMMENT_PROPAGATION defaults DISABLED. Obtain platform approval before changing account settings. Native BY_NAME lineage propagates unchanged projections, aliases and lossless casts into views, secure/materialized views and dynamic tables; standard tables can source but not receive. CTAS and transformed expressions do not qualify. Manual comments take precedence and become branch sources. Asynchronous best effort, up to ten minutes; requires lineage recorded October 2026 or later. Never recreate production views merely to refresh lineage without impact review. Disabling stops future propagation, not existing copies. Use SYSTEM$GET_COLUMN_COMMENT_PROPAGATION_SOURCE and Snowsight provenance; NULL ambiguous, verify visibility and VIEW LINEAGE. 10 provides isolated synthetic tests; pending/unavailable evidence UNKNOWN. Compare source updates, manual override, transformation and CTAS negative cases. No account setting changed by this PR.
+
+## Business Ontology (optional phased open preview)
+
+Native glossary and governed concept graph: terms, entities, metrics, dimensions, policies, synonyms, relationships and physical representations. Approved concepts preferred by Cortex; drafts and deprecated concepts not served. Semantic Views remain executable metrics; ontology defines meaning; Cortex Sense infers context. Domain READ for consumers, SUGGEST for proposers, MODIFY for approvers, OWNERSHIP for administration. Snowsight Catalog > Business Ontology supports browsing/basic authoring; CoCo context-builder supports full stewardship; import requires Cortex Sense. Verify availability and actual skill name in account. Example synthetic MEMBER domain: Member entity, Member Identifier term (plan-scoped), Health Plan entity, Eligibility entity; map to approved canonical columns and tables, not merely similar names. Draft, review, approve, bind and test access separation; verify actual mappings and approved status. Bindings can remain apparently valid after target rename/drop; reconcile against native inventory and lifecycle identity. No assumption of automatic comment synchronization. Avoid duplicate glossary; fallback reviewed Git definitions only when native unavailable. Compare native scope, cross-platform integration, workflow, cost and maturity before replacing existing catalog.
+
+Proposed controls (registry review required): META-005 approved required concepts, META-006 critical element mappings, META-007 valid representation targets, META-008 propagated description conformance, META-009 conflicting definitions flagged for review. Missing/invisible/failed collection UNKNOWN; observed missing required approved concept or stale binding FAIL. Semantic conflicts require steward judgment, not automatic equivalence. Asset endorsement remains separate. Session 25 evaluates coverage and mappings; 26 native authoring and certification skills; 27 approved definition reuse; 30 affiliation demo. No new core session.
 
 ```mermaid
-flowchart LR
- P[Pending review] -->|Authorized approval plus evidence| C[Certified]
- C -->|Schema or metadata change| R[Review required]
- R -->|New approval| C
+flowchart TD
+ O[Approved Business Ontology concepts] --> M[Reviewed asset mappings]
+ M --> C[Canonical column comments]
+ C --> P[Native as-is comment propagation]
+ P --> E[Deterministic evaluator]
+ M --> E
+ T[Native asset endorsement] --> R[Scorecard]
+ E --> R
+ R --> S[Steward Assistant]
 ```
 
 ## NGF and Steward Assistant
 
-Scheduled native inventory plus pipeline invocation discovers new and unevaluated assets. Prioritize restricted new assets and risk-ranked backlog; batch by domain, cap AI calls and measure credits/runtime, avoid regenerating all 5000 tables daily. Reuse approved definitions before AI. Route by effective steward; missing contacts to Council. Steward Assistant reads authoritative findings, suggests definitions and reviewed SQL, summarizes activity and coverage; never independently certifies or reduces protection. Existing Snowsight/Git review first, persistent queue only if justified. Track table/column completeness, semantic approval coverage, fresh certification coverage, steward coverage, unknowns, time to review and cost per accepted proposal. Baseline before targets. Session 23 gate applicable requirements, 25 consolidate run-scoped results, 26–27 steward skills, 30 demo. AI unavailability does not block deterministic controls. ARCH-001–013; no external infrastructure, no additional core sessions.
+Scheduled native inventory plus pipeline invocation discovers new and unevaluated assets. Prioritize restricted new assets and risk-ranked backlog; batch by domain, cap AI calls and measure credits/runtime, avoid regenerating all 5000 tables daily. Reuse approved definitions before AI. Route by effective steward; missing contacts to Council. Steward Assistant reads authoritative findings, suggests definitions and reviewed SQL, summarizes activity and coverage; never independently certifies or reduces protection. Existing Snowsight/Git review first, persistent queue only if justified. Track table/column completeness, semantic approval coverage, native asset endorsement coverage and approved concept mapping coverage, steward coverage, unknowns, time to review and cost per accepted proposal. Baseline before targets. Session 23 gate applicable requirements, 25 consolidate run-scoped results, 26–27 steward skills, 30 demo. AI unavailability does not block deterministic controls. ARCH-001–013; no external infrastructure, no additional core sessions.
 
 Databricks comparison: native contacts reduce need for custom ownership tags; SQL comments and catalog metadata remain comparable concepts, but feature and privilege semantics differ.
 
 ## References
+- https://docs.snowflake.com/en/user-guide/comment-propagation
+- https://docs.snowflake.com/en/user-guide/snowflake-horizon/business-ontology
+- https://docs.snowflake.com/en/user-guide/object-tagging/snowflake-provided-tags
+- https://docs.snowflake.com/en/user-guide/cortex-code/bundled-skills
 - https://docs.snowflake.com/en/user-guide/sql-cortex-descriptions
 - https://docs.snowflake.com/en/sql-reference/stored-procedures/ai_generate_table_desc
 - https://docs.snowflake.com/en/user-guide/ui-snowsight-cortex-descriptions
