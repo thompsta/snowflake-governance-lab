@@ -70,3 +70,7 @@ The CLI connection and offline scorecard are separate: running the Python exampl
 - `docs/` — [33-lesson roadmap](docs/learning_plan/30-day-roadmap.md), [architecture](docs/architecture/overview.md), and [SQL-first ADR](docs/decisions/ADR-001-sql-first.md).
 
 **Safety:** Synthetic data only. No credentials or employer data. A tag does not itself enforce access controls. Missing evidence is UNKNOWN, not compliant. Trial credits and serverless costs must be monitored. This project is educational, not a production-ready governance framework.
+
+## Enterprise governance operating model
+
+The [enterprise governance operating model](docs/architecture/enterprise-governance-operating-model.md) maps technical lessons to four capability portfolios, shared engineering, federated accountability, decision rights, workflows and measurable outcomes. It is an illustrative reference design, not a claim of production readiness.
