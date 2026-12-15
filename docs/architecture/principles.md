@@ -16,6 +16,11 @@
 | ARCH-012 | Separate collection and evaluation | Collect native evidence once; evaluate with deterministic set-based SQL. |
 | ARCH-013 | Evidence completeness | Reconcile expected inventory, failures, duplicate keys and freshness; missing evidence is UNKNOWN. |
 
+| ARCH-014 | Agent least privilege | Native session restrictions complement RBAC; restrict indirect execution and role paths. |
+| ARCH-015 | Context-aware authorization | Human entitlements do not automatically authorize delegated agent access to sensitive values. |
+| ARCH-016 | Reusable agent protection | Centralize approved policy logic and validate function context before reuse. |
+| ARCH-017 | Agent assurance | Verify identity, effective privileges, data visibility and audit evidence before approval. |
+
 ## Decision hierarchy
 
 1. Built-in native controls, monitoring and reporting.
