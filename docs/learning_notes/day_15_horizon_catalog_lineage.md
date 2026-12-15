@@ -57,7 +57,7 @@ flowchart TD
  S --> X[MEMBER_SNAPSHOT steward override]
 ```
 
-07 creates synthetic contacts in dedicated CONTACTS schema. Database assignment affects all descendants: inspect existing contacts and only proceed with approved lab scope; otherwise use schema-level assignment. Do not set synthetic account-wide notification contact. 08 checks effective inheritance, overrides snapshot steward, unsets it and updates communication method centrally then restores it. GET_CONTACTS returns purpose, level, email_distribution_list, URL, user; multiple users can produce multiple rows. Its documented level values list database/schema/table; verify account inheritance representation live. Optional third contact-name argument can filter a known contact; CONTACTS and CONTACT_REFERENCES provide delayed association evidence. Do not infer approved identity from matching email alone.
+07 creates synthetic contacts in dedicated CONTACTS schema. Database assignment affects all descendants: inspect existing contacts and only proceed with approved lab scope; otherwise use schema-level assignment. Do not set synthetic account-wide notification contact. 08 checks effective inheritance, overrides snapshot steward, unsets it and updates communication method centrally then restores it. GET_CONTACTS returns purpose, level, EMAIL, URL, user; multiple users can produce multiple rows. Its documented level values list database/schema/table; verify account inheritance representation live. Optional third contact-name argument can filter a known contact; CONTACTS and CONTACT_REFERENCES provide delayed association evidence. Do not infer approved identity from matching email alone.
 
 ```mermaid
 flowchart TD
@@ -113,3 +113,5 @@ Databricks comparison: native Snowflake contacts replace custom hierarchical con
 - https://docs.snowflake.com/en/sql-reference/sql/alter-contact
 
 Expected outcomes are not observed evidence. No independent Snowflake execution, feature availability or CI verification. Prototype deployment remains Sessions 23–25.
+
+Session 16 learner correction: GET_CONTACTS returns EMAIL; CREATE/ALTER CONTACT retain EMAIL_DISTRIBUTION_LIST.
