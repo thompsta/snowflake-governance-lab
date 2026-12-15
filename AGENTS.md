@@ -1,9 +1,9 @@
 # Governance lab agent instructions
 
-Read [architecture principles](docs/architecture/principles.md), [V9 roadmap](docs/learning_plan/30-day-roadmap.md), [progress tracker](docs/learning_plan/learning-progress.md) and [results contract](docs/architecture/compliance-results-contract.md) before changing lessons.
+Read [architecture principles](docs/architecture/principles.md), [V10 roadmap](docs/learning_plan/30-day-roadmap.md), [progress tracker](docs/learning_plan/learning-progress.md) and [results contract](docs/architecture/compliance-results-contract.md) before changing lessons.
 
 - Preserve completed lessons 01–11 and their evidence; do not infer completion from merged PRs.
-- Keep 30 self-paced SQL-first lessons, 60-minute core (10 concepts / 25 build / 10 validation / 5 assessment / 10 closeout). Optional deep dives are separate. Follow the [P1–P4 extension track](docs/learning_plan/python-extensions.md) at its specified insertion points when the learner opts in; keep separate progress and PRs. SQL remains the default live evaluation plane; Python is optional and justified by a documented benefit.
+- Keep 33 self-paced SQL-first lessons, 60-minute core (10 concepts / 25 build / 10 validation / 5 assessment / 10 closeout). Optional deep dives are separate. Follow the [P1–P4 extension track](docs/learning_plan/python-extensions.md) at its specified insertion points when the learner opts in; keep separate progress and PRs. SQL remains the default live evaluation plane; Python is optional and justified by a documented benefit.
 - Prefer native Snowflake features, then thin SQL views and deterministic checks. No Terraform; external infrastructure requires an explicit decision record.
 - Verify feature status, edition, privileges, latency, cost and limitations against official documentation before live exercises.
 - Agents explain authoritative results and propose reviewed changes; never invent evidence, override status or bypass authorization.
@@ -23,3 +23,5 @@ Read [architecture principles](docs/architecture/principles.md), [V9 roadmap](do
 - From Session 15, prefer native CONTACT objects and purpose-specific inheritance for accountability; separate CONTACTS administration from POLICIES. Reuse native asset inventory, lineage and policy references; retain unresolved evidence. Session 16 defines contact standards, 23 gates applicable required accountability, 25 integrates collection/reporting and 30 demonstrates inheritance. Preserve core timing.
 
 - From Session 16, distinguish metadata completeness, semantic accuracy and steward certification. Never infer nonsensitivity from absent policies. Prefer approved domain definitions and metadata-only AI candidates; preserve manual fallback. Prefer native asset endorsement over custom certification tags; never substitute endorsement for current compliance. Evaluate native Business Ontology and comment propagation before custom infrastructure. Agents cannot self-certify or approve glossary concepts. Keep core timing.
+
+- Follow V10 execution order: 1–19 → 31 → 32 → 20–26 → 33 → 27–30, retaining original lesson IDs and Python insertion points. Sessions 31–33 are mandatory domain/ontology/context lessons. Prefer native domain objects and glossary workflows before custom registries; validate domain-tag alignment, representation lifecycle and context permissions independently of data access. Verify preview availability; unavailable live evidence remains UNKNOWN. Preserve completed lessons and one-hour core timing.

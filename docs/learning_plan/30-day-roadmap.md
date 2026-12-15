@@ -1,4 +1,4 @@
-# Snowflake governance lab — 30-lesson roadmap (V9)
+# Snowflake governance lab — 33-lesson roadmap (V10)
 
 This is a self-paced curriculum, not a calendar commitment. Budget roughly 45–60 minutes per lesson, but take longer for deep dives or complete multiple lessons in one day. Request the next lesson when ready. Understanding and validated outcomes matter more than elapsed time.
 
@@ -18,7 +18,7 @@ Automated enterprise data governance is the primary focus. Healthcare affiliatio
 
 Preserve lessons 01–11 and their recorded evidence, including the deferred CoCo exercise. Target 60 minutes per lesson: 10 minutes concepts, 25 implementation, 10 validation, 5 assessment, 10 notes and PR. Use three final questions (conceptual multiple choice, applied multiple choice/select-all, architecture judgment); avoid routine intermediate reporting. Prefer pipe operators for immediate SHOW-result evaluation where applicable. One primary objective and deliverable per lesson. Optional deep dives do not expand the core curriculum. SQL-first; no Terraform. Use CoCo where available, with SQL-based alternatives and explicit evidence gaps when features or privileges are unavailable.
 
-## Native-first architecture (applies to lessons 08–30)
+## Native-first architecture (applies to lessons 08–33)
 
 Leverage native Snowflake capabilities wherever they adequately satisfy enterprise governance control objectives. Introduce custom infrastructure only when a demonstrated functional, scalability, operational, or regulatory gap justifies the additional complexity. Evaluate native coverage, latency, retention, privileges, cost and operational burden before extensions. Use SHOW and Information Schema for immediate checks; Account Usage for historical evidence. Custom history, SCD2, ledgers, procedures and persisted scorecards are conditional on documented gaps, not mandatory infrastructure. Keep deterministic evaluation of unmet control objectives lightweight; prefer native monitoring and reporting. Record evidence gaps as UNKNOWN.
 
@@ -59,9 +59,39 @@ From lesson 11, apply the [architecture principles](../architecture/principles.m
 | 29 | Capstone: cross-plan isolation, sharing and security testing — Negative tests, masking, row access, lineage and sharing including non-Snowflake partner considerations. |
 | 30 | Capstone: enterprise architecture and executive readout — Consolidated evidence-backed scorecard, clone pilot, native reporting, agent skill workflow, operating model and remediation. |
 
-## Optional Python extension track (30+4)
+| 31 | Native ontology domains and delegated governance — Domain hierarchy, ownership, role grants, contacts and domain-tag reconciliation. |
+| 32 | Business ontology and glossary lifecycle — Governed concepts, relationships, representations, steward approval and semantic alignment. |
+| 33 | Cortex Sense and ontology-driven governance — Governed context, agent suggestions, authorization tests and integrated capstone extension. |
 
-Follow [P1–P4](python-extensions.md) after sessions 23, 25, 27 and 29 respectively. Each adds one hour and a separate PR. Preserve the 30 core sessions and all mandatory capstone criteria; the expanded path totals 34 hours. Python supplements native SQL and enforcement, never replaces them.
+**Execution order:** 1–19 → 31 → 32 → 20–26 → 33 → 27–30. Preserve existing IDs and optional Python insertion points. Sessions 31–33 are mandatory core lessons, not post-capstone electives.
+
+## Mandatory domain and ontology learning objectives
+
+### 31 — Native ontology domains and delegated governance
+- Verify preview/GA status, account availability, documented SQL/UI interfaces, privileges, costs and limitations using [Business Ontology](https://docs.snowflake.com/en/user-guide/snowflake-horizon/business-ontology) and [access control](https://docs.snowflake.com/en/user-guide/snowflake-horizon/business-ontology-access-control).
+- Model Member, Claims and Provider domains and subdomains independent of physical storage; compare native ontology domains, database/schema ownership, contacts and BUSINESS_DOMAIN tags.
+- Exercise documented domain creation and delegated READ/SUGGEST/MODIFY/OWNERSHIP privileges where supported; test allowed/denied operations, inheritance and ownership transfer rather than assuming semantics.
+- Evaluate native domain inventory and grants as authoritative registry candidates; reconcile physical asset assignments, orphaned domains and ambiguous ownership using native evidence where available. Do not assume automatic tag synchronization or policy enforcement.
+- Deliverable: domain hierarchy, RBAC matrix, evidence-backed reconciliation and registry decision.
+
+### 32 — Business ontology and glossary lifecycle
+- Author synthetic healthcare terms, entities, metrics, dimensions and policies where supported; model relationships, synonyms, definitions and lifecycle.
+- Bind approved concepts to supported tables, columns and semantic views; verify representation scope, stale/orphaned bindings and cross-domain reuse.
+- Exercise draft/suggestion, steward review, approval, change and retirement using separate roles; compare native approval with Git-based standards and native asset endorsement.
+- Deliverable: small governed ontology and representation inventory with deterministic coverage checks and steward workflow. Ontology policy concepts are not executable security policies.
+
+### 33 — Cortex Sense and ontology-driven governance
+- Verify [Cortex Sense integration](https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-sense/business-ontology), account/region/model support, context permissions, data handling and costs.
+- Link approved ontology definitions to a synthetic context; evaluate AI-generated suggestions, competing definitions, provenance and review; use CoCo/context-builder only where documented and available.
+- Test domain READ versus context USAGE independently, including unauthorized cross-partner concept exposure and underlying row/column access. Never infer data authorization from ontology membership.
+- Reuse shared compliance contract for domain grants, representation coverage, tag alignment and context exposure; agents propose changes, stewards approve, deterministic tests determine compliance.
+- Deliverable: governed context demonstration, security matrix, documented gaps and capstone handoff.
+
+Each new lesson retains 10 min concepts / 25 build / 10 validation / 5 assessment / 10 closeout, one primary deliverable and three final questions. Use native SQL where supported and native UI where necessary. If preview features are unavailable, use a documented conceptual fixture and mark live evidence UNKNOWN; no custom catalog is required. Required security FAIL/UNKNOWN blocks publication. Keep deeper benchmarks optional.
+
+## Optional Python extension track (33+4)
+
+Follow [P1–P4](python-extensions.md) after sessions 23, 25, 27 and 29 respectively. Each adds one hour and a separate PR. Preserve the 33 core sessions and all mandatory capstone criteria; the expanded path totals 37 hours. Python supplements native SQL and enforcement, never replaces them.
 
 ## Mandatory tag enforcement architecture (lessons 11–13)
 
@@ -73,7 +103,7 @@ Create a synthetic MEMBER_ELIGIBILITY table with member ID, name, SSN, date of b
 
 ## Capstone
 
-Follow [capstone acceptance criteria](../architecture/capstone.md). Reuse incremental deliverables rather than rebuilding them in the final three lessons.
+Follow [capstone acceptance criteria](../architecture/capstone.md). Reuse incremental deliverables rather than rebuilding them in the capstone lessons 28–30.
 
 Use a synthetic newly affiliated claims dataset already mapped to a simplified canonical model. Discover assets, classify sensitive columns, apply approved tags, propose metadata, inspect protection controls, attach quality metrics, and generate an evidence-backed compliance scorecard and stewardship recommendations. AI-generated definitions and remediation require human review; deterministic controls determine compliance. Missing evidence remains UNKNOWN.
 
@@ -112,11 +142,11 @@ Primary deliverable: one reproducible, SQL-first comparative classification benc
 
 ## Native governance framework MVP milestone
 
-Follow the [prototype README](../../prototype/README.md) as the cumulative delivery and review contract. Session 23 implements the restricted publication gate; Session 24 consolidates evidence; Session 25 deploys and reviews the demonstrable SQL-first MVP with native tasks, shared results and reporting. Sessions 14–22 supply reusable controls; Sessions 26–30 extend and demonstrate the same framework. Preserve completed lessons, the 30-session core and optional Python track. Keep deeper deployment exercises optional rather than expanding mandatory session time. Record live evidence and limitations before claiming completion.
+Follow the [prototype README](../../prototype/README.md) as the cumulative delivery and review contract. Session 23 implements the restricted publication gate; Session 24 consolidates evidence; Session 25 deploys and reviews the demonstrable SQL-first MVP with native tasks, shared results and reporting. Sessions 14–22 supply reusable controls; Sessions 26–30 extend and demonstrate the same framework. Preserve completed lessons, the 33-session core and optional Python track. Keep deeper deployment exercises optional rather than expanding mandatory session time. Record live evidence and limitations before claiming completion.
 
 ## Session 15 extension — native contacts and discovery
 
 Reuse ASSET_INVENTORY_V, native bidirectional lineage and policy references for targeted reevaluation; reconcile scope and incomplete evidence. Prefer native CONTACT objects and purpose-specific inheritance over custom contact tags. Add CONTACTS schema to the existing governance database. Session 16 defines effective contact standards and reconciles proposed OWN IDs; Session 23 gates applicable required accountability; Session 25 implements scoped contact evaluation and stewardship routing; Session 30 demonstrates inherited contacts on new assets. Keep optional contacts deep dive separate from 60-minute core. See [Session 15 notes](../learning_notes/day_15_horizon_catalog_lineage.md).
 
 ## Session 16 extension
-Reuse deterministic metadata evaluators and approved domain definitions; metadata-only AI candidates optional, never infer nonsensitivity from missing policies. Route review by effective contacts and missing ownership to Governance Council. Prefer native asset endorsement, not custom metadata certification. Optional Session 16 preview extension: column comment propagation and provenance, Business Ontology glossary fundamentals. Session 25 evaluates approved concept coverage, representation validity and propagation evidence; Session 26 evaluates native certification skills and ontology authoring/domain RBAC; Session 27 reuses approved definitions and steward-reviewed suggestions; Session 30 demonstrates canonical concepts across affiliations. Verify preview availability, privileges, cost and limitations; unavailable evidence UNKNOWN. No new mandatory session.
+Reuse deterministic metadata evaluators and approved domain definitions; metadata-only AI candidates optional, never infer nonsensitivity from missing policies. Route review by effective contacts and missing ownership to Governance Council. Prefer native asset endorsement, not custom metadata certification. Optional Session 16 preview extension: column comment propagation and provenance; Business Ontology fundamentals are now mandatory in Sessions 31–32. Session 25 evaluates approved concept coverage, representation validity and propagation evidence; Session 26 evaluates native certification skills and reuses ontology authoring/domain RBAC from Sessions 31–32; Session 27 reuses approved definitions and steward-reviewed suggestions; Session 30 demonstrates canonical concepts across affiliations. Verify preview availability, privileges, cost and limitations; unavailable evidence UNKNOWN. Dedicated Sessions 31–33 cover ontology and context without compressing the existing lessons.

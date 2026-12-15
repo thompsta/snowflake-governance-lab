@@ -16,3 +16,6 @@ Acceptance: versioned requirements, reproducible SQL checks, shared result contr
 
 ## Native compliance framework
 Integrate the POLICIES, COMPLIANCE and REPORTING layers described in [native compliance framework](native-compliance-framework.md). Demonstrate expand–migrate–contract and shared run identity.
+
+## Domain and ontology integration
+Reuse mandatory Sessions 31–33 in the existing capstone: demonstrate native domain ownership and delegated grants, approved concepts and valid representations across canonical assets, domain-tag reconciliation and governed Cortex Sense context where available. Include independent negative tests for concept/context exposure and physical data access. Report preview limitations and UNKNOWN evidence explicitly; conceptual fallback does not prove live behavior. No additional capstone session or custom catalog is required.
