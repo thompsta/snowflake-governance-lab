@@ -19,3 +19,5 @@ Read [architecture principles](docs/architecture/principles.md), [V9 roadmap](do
 - Apply ARCH-011–013: scope-independent controls, separate evidence collection from evaluation, and reconcile inventory, collection failures and freshness. Use fully qualified identities and run IDs; never infer PASS from empty results.
 
 - Treat [the native governance framework prototype](prototype/README.md) as the cumulative delivery contract: Session 23 publication gate, Session 24 evidence, Session 25 deployable MVP and review, Session 30 business demonstration. Maintain its business-friendly README and demo runbook; preserve completed sessions and native-first constraints. Do not mark prototype acceptance criteria complete without evidence.
+
+- From Session 15, prefer native CONTACT objects and purpose-specific inheritance for accountability; separate CONTACTS administration from POLICIES. Reuse native asset inventory, lineage and policy references; retain unresolved evidence. Session 16 defines contact standards, 23 gates applicable required accountability, 25 integrates collection/reporting and 30 demonstrates inheritance. Preserve core timing.
