@@ -5,6 +5,7 @@ Proposed incremental architecture in LAB_GOVERNANCE_DB:
 | Schema | Responsibility | Views or objects |
 |---|---|---|
 | POLICIES | Native configuration and enforcement | Tags, masking policies, row access policies |
+| CONTACTS | Native accountability | Reusable CONTACT objects and inherited purpose associations |
 | COMPLIANCE | Deterministic evaluation | TAG_TAXONOMY_V, TAG_METADATA_COVERAGE_V, TAG_ALLOWED_VALUES_V; future MASKING_COVERAGE_V, ROW_ACCESS_COMPLIANCE_V, RBAC_COMPLIANCE_V, CLONE_LIFECYCLE_V, COMPLIANCE_RESULTS_V |
 | REPORTING | Audience-specific aggregation | TAG_SCORECARD_V, REMEDIATION_BACKLOG_V; future CONTROL_SCORECARD_V, DOMAIN_SCORECARD_V, ENTERPRISE_SCORECARD_V |
 
@@ -21,4 +22,8 @@ Use semantic-aware enforcement profiles and reusable type-specific policies/UDFs
 
 ## Deployable MVP
 
-The [prototype README](../../prototype/README.md) defines the cumulative architecture, business case, demo and acceptance criteria. Reuse the existing three schemas and results contract. Session 23 introduces controlled publication, Session 24 consolidates evidence, Session 25 deploys and reviews the MVP. Persist only justified run/results metadata; keep native evidence authoritative. Missing, stale or duplicate required evidence blocks publication. Separate evaluator and publisher privileges and govern concurrent changes.
+The [prototype README](../../prototype/README.md) defines the cumulative architecture, business case, demo and acceptance criteria. Reuse the existing governance schemas and results contract. Session 23 introduces controlled publication, Session 24 consolidates evidence, Session 25 deploys and reviews the MVP. Persist only justified run/results metadata; keep native evidence authoritative. Missing, stale or duplicate required evidence blocks publication. Separate evaluator and publisher privileges and govern concurrent changes.
+
+## Session 15 extension
+
+Use ASSET_INVENTORY_V for current discovery, native lineage and policy references for change impact, and GET_CONTACTS for effective accountability. Separate native contact administration from policy administration. Reconcile collection scope, visibility, empty results, freshness and lifecycle identity. Contact association does not authorize access. Prefer native inheritance; use custom metadata only for unmet requirements. See [Session 15 notes](../learning_notes/day_15_horizon_catalog_lineage.md).
