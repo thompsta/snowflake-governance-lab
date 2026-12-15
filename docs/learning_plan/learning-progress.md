@@ -18,7 +18,8 @@ This tracker records the reference implementation, not every learner's progress.
 | 12 — Semantic-aware tag-based masking | Learning and assessment complete; PR review pending | Session 12 branch | [Notes](../learning_notes/day_12_tag_based_masking.md); 9/10; no learner-reported exceptions; dynamic SQL adaptation supplied; generalized collector and committed scripts pending live validation. |
 | 13 — Metadata-driven row access | Learning and assessment complete; PR review pending | Session 13 branch | [Notes](../learning_notes/day_13_metadata_driven_row_access.md); 8/10; no learner-reported exceptions; individual live evidence and committed scripts unverified. |
 | 14 — Composable ABAC | Learning and assessment complete; PR review pending | Session 14 branch | [Notes](../learning_notes/day_14_composable_abac.md); 10/10; no learner-reported exceptions; individual live evidence and committed scripts unverified. Prototype deployment deferred to Sessions 23–25. |
-| 15–30 | Not started | — | See [V9 roadmap](30-day-roadmap.md). |
+| 15 — Horizon Catalog, discovery, lineage and contacts | Learning and assessment complete; PR review pending | Session 15 branch | [Notes](../learning_notes/day_15_horizon_catalog_lineage.md); 9/10; no learner-reported exceptions; individual live evidence and committed scripts unverified. |
+| 16–30 | Not started | — | See [V9 roadmap](30-day-roadmap.md). |
 
 ## Lesson 01 closeout
 
