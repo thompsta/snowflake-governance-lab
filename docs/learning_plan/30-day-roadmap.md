@@ -109,3 +109,7 @@ Apply ARCH-011–013 to remaining lessons. Reuse fully qualified run-scoped evid
 | 10 | Capture implementation, validation and learning notes; open lesson PR |
 
 Primary deliverable: one reproducible, SQL-first comparative classification benchmark with expected labels, observed results, documented gaps and reviewed mapping candidates. Keep consumer access restricted. If asynchronous classification or usage evidence is pending, record UNKNOWN and defer collection rather than exceeding core time or claiming success. Session 18 implements and validates automatic tagging and effective enforcement; Session 19 expands custom classifiers, bulk accuracy benchmarking and steward corrections. Optional deep dive: larger samples, repeatability across runs, cost attribution and tuning. No extra core sessions.
+
+## Native governance framework MVP milestone
+
+Follow the [prototype README](../../prototype/README.md) as the cumulative delivery and review contract. Session 23 implements the restricted publication gate; Session 24 consolidates evidence; Session 25 deploys and reviews the demonstrable SQL-first MVP with native tasks, shared results and reporting. Sessions 14–22 supply reusable controls; Sessions 26–30 extend and demonstrate the same framework. Preserve completed lessons, the 30-session core and optional Python track. Keep deeper deployment exercises optional rather than expanding mandatory session time. Record live evidence and limitations before claiming completion.
