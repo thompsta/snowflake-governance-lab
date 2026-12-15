@@ -29,11 +29,12 @@ flowchart TD
   E --> K[Snowsight reporting and steward skills]
 ```
 
-Use LAB_GOVERNANCE_DB and its existing three-schema architecture, not a parallel framework.
+Use LAB_GOVERNANCE_DB and its existing governance architecture, not a parallel framework.
 
 | Schema | Responsibility |
 |---|---|
 | POLICIES | Tags, classification profiles, masking and row access policies |
+| CONTACTS | Native reusable stewardship, approval, support and security contacts |
 | COMPLIANCE | Control definitions, scoped native evidence, set-based evaluators, SP_EVALUATE_ASSETS, SP_PUBLISH_ASSET and tasks |
 | REPORTING | Shared results contract, readiness, scorecard and remediation views |
 
@@ -76,3 +77,7 @@ The prototype is not a production authorization system. Production rollout requi
 ## Pitch
 
 NGF is a lightweight governance control plane inside Snowflake. It turns enterprise standards into repeatable checks, uses native policies to protect data, and gives engineering a clear path to publish trusted assets. Leaders gain evidence of coverage and remediation priorities without funding another standalone governance platform.
+
+## Session 15 discovery and accountability extension
+
+Reuse native ASSET_INVENTORY_V and scheduled reconciliation to discover new or unevaluated assets. Combine policy references and bidirectional column lineage for impact scope; retain unresolved edges and collection outcomes. Use native effective contacts for accountability and remediation routing; avoid custom inheritance logic. Demonstrate inherited contacts on newly ingested assets, approved direct overrides and missing/failed contact evidence. Session 16 defines requirements, 23 gates applicable required contacts, 25 integrates scoped collection and results, 30 demonstrates inherited accountability. No additional external service. Contact assignment is not access authorization. See [Session 15 notes](../docs/learning_notes/day_15_horizon_catalog_lineage.md).

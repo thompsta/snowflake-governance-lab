@@ -82,7 +82,7 @@ Full ETL, production IAM, multi-account sharing deployments, clean rooms, autono
 The engineer builds, the architect evaluates scale/security, and the manager identifies ownership and metrics.
 
 ## Session 11 framework extension
-Session 11 introduces set-based tag compliance and reporting. Session 12 tests deprecated and unrecognized tag values; session 13 extends row access evaluation; session 24 adds clone controls; session 25 consolidates results; session 30 integrates the three-schema framework. See [architecture](../architecture/native-compliance-framework.md). Preserve core timing; account-wide extension is optional pending live validation.
+Session 11 introduces set-based tag compliance and reporting. Session 12 tests deprecated and unrecognized tag values; session 13 extends row access evaluation; session 24 adds clone controls; session 25 consolidates results; session 30 integrates the governance framework. See [architecture](../architecture/native-compliance-framework.md). Preserve core timing; account-wide extension is optional pending live validation.
 
 ## Session 12 framework extension
 Apply ARCH-011–013 to remaining lessons. Reuse fully qualified run-scoped evidence and set-based evaluators; separate collection failures from stewardship findings. Sessions 17–19 reuse semantic-to-enforcement mappings; session 23 reconciles scope and freshness before publication. Preserve core timing and optional Python track.
@@ -113,3 +113,7 @@ Primary deliverable: one reproducible, SQL-first comparative classification benc
 ## Native governance framework MVP milestone
 
 Follow the [prototype README](../../prototype/README.md) as the cumulative delivery and review contract. Session 23 implements the restricted publication gate; Session 24 consolidates evidence; Session 25 deploys and reviews the demonstrable SQL-first MVP with native tasks, shared results and reporting. Sessions 14–22 supply reusable controls; Sessions 26–30 extend and demonstrate the same framework. Preserve completed lessons, the 30-session core and optional Python track. Keep deeper deployment exercises optional rather than expanding mandatory session time. Record live evidence and limitations before claiming completion.
+
+## Session 15 extension — native contacts and discovery
+
+Reuse ASSET_INVENTORY_V, native bidirectional lineage and policy references for targeted reevaluation; reconcile scope and incomplete evidence. Prefer native CONTACT objects and purpose-specific inheritance over custom contact tags. Add CONTACTS schema to the existing governance database. Session 16 defines effective contact standards and reconciles proposed OWN IDs; Session 23 gates applicable required accountability; Session 25 implements scoped contact evaluation and stewardship routing; Session 30 demonstrates inherited contacts on new assets. Keep optional contacts deep dive separate from 60-minute core. See [Session 15 notes](../learning_notes/day_15_horizon_catalog_lineage.md).
