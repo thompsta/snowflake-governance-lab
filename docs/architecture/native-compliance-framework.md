@@ -18,3 +18,7 @@ Official references: https://docs.snowflake.com/en/sql-reference/account-usage/t
 
 ## Session 12 extension
 Use semantic-aware enforcement profiles and reusable type-specific policies/UDFs. Separate native evidence collection from set-based evaluation; scope by database/schema/explicit assets and retain fully qualified column identity. The lab collector uses dynamic literal SQL for effective tags, with per-table failure logging and run-scoped inventory. Prefer native bulk evidence where adequate. Reconcile expected scope, including invisible or failed assets, before reporting or publication. Snapshot profile compliance is not proof of effective masking. See [Session 12 notes](../learning_notes/day_12_tag_based_masking.md).
+
+## Deployable MVP
+
+The [prototype README](../../prototype/README.md) defines the cumulative architecture, business case, demo and acceptance criteria. Reuse the existing three schemas and results contract. Session 23 introduces controlled publication, Session 24 consolidates evidence, Session 25 deploys and reviews the MVP. Persist only justified run/results metadata; keep native evidence authoritative. Missing, stale or duplicate required evidence blocks publication. Separate evaluator and publisher privileges and govern concurrent changes.

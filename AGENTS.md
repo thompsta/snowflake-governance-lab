@@ -17,3 +17,5 @@ Read [architecture principles](docs/architecture/principles.md), [V9 roadmap](do
 - Name new SQL lesson directories `NN_descriptive_topic` (snake_case); preserve initial bootstrap directories. Format SQL for readability without changing behavior and update path references when moving files.
 
 - Apply ARCH-011–013: scope-independent controls, separate evidence collection from evaluation, and reconcile inventory, collection failures and freshness. Use fully qualified identities and run IDs; never infer PASS from empty results.
+
+- Treat [the native governance framework prototype](prototype/README.md) as the cumulative delivery contract: Session 23 publication gate, Session 24 evidence, Session 25 deployable MVP and review, Session 30 business demonstration. Maintain its business-friendly README and demo runbook; preserve completed sessions and native-first constraints. Do not mark prototype acceptance criteria complete without evidence.
