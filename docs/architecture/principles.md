@@ -32,3 +32,12 @@
 Assess feature availability (GA/preview), edition, permissions, coverage, latency, retention, cost and operational ownership. Persist evidence only for justified audit, reproducibility or retention needs. Avoid duplicate catalogs and custom orchestration. Use immediate SHOW/Information Schema where appropriate and Account Usage for historical evidence. Missing evidence is UNKNOWN.
 
 At PR closeout identify applicable principle IDs, evidence and exceptions; no extra learner checkpoint required.
+
+## Classification lifecycle and scale
+
+| ID | Principle | Required practice |
+|---|---|---|
+| ARCH-018 | Provenance-aware governance reconciliation | Compare desired configuration, actual assignments, approved overrides and effective protection; expand–migrate–contract; never silently weaken security. |
+| ARCH-019 | Scope-first governance automation | Prefer native database/schema associations and set-based evidence; iterate only for targeted remediation or documented gaps. |
+
+Centralize reusable mechanisms per environment with distributed accountability and separated administration. Validate cross-database dependencies. Native classification is discovery, not authorization. Required security FAIL/UNKNOWN blocks publication.
