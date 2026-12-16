@@ -30,3 +30,5 @@ Use ASSET_INVENTORY_V for current discovery, native lineage and policy reference
 
 ## Session 16 extension
 COLUMN_INVENTORY_V, TABLE_METADATA_COMPLIANCE_V, COLUMN_METADATA_COMPLIANCE_V and METADATA_SCORECARD_V provide visible-row checks. Reconcile expected scope before assurance. Separate completeness, semantic accuracy and approval. Native contacts route review; optional Cortex generation never determines sensitivity or authorization. Prefer native asset endorsement separate from calculated compliance; no custom certification tag or ledger in MVP. Evaluate native Business Ontology for approved definitions and mappings, and comment propagation for as-is lineage. Reconcile stale bindings, propagation provenance and evidence gaps; do not assume automatic revocation or comment synchronization. See [Session 16 notes](../learning_notes/day_16_metadata_standards.md).
+
+Integrate AGT-001–009 from [agent security](agent-security.md) into the existing native evidence and evaluation planes at Sessions 24–25. Session 23 gates applicable agent-enabled publication; Session 27 consumes reviewed remediation with least privilege. No separate agent compliance engine.
