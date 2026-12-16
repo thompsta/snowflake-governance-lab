@@ -1,4 +1,4 @@
-# Snowflake governance lab — 33-lesson roadmap (V10)
+# Snowflake governance lab — 35-lesson roadmap (V11)
 
 This is a self-paced curriculum, not a calendar commitment. Budget roughly 45–60 minutes per lesson, but take longer for deep dives or complete multiple lessons in one day. Request the next lesson when ready. Understanding and validated outcomes matter more than elapsed time.
 
@@ -18,7 +18,7 @@ Automated enterprise data governance is the primary focus. Healthcare affiliatio
 
 Preserve lessons 01–11 and their recorded evidence, including the deferred CoCo exercise. Target 60 minutes per lesson: 10 minutes concepts, 25 implementation, 10 validation, 5 assessment, 10 notes and PR. Use three final questions (conceptual multiple choice, applied multiple choice/select-all, architecture judgment); avoid routine intermediate reporting. Prefer pipe operators for immediate SHOW-result evaluation where applicable. One primary objective and deliverable per lesson. Optional deep dives do not expand the core curriculum. SQL-first; no Terraform. Use CoCo where available, with SQL-based alternatives and explicit evidence gaps when features or privileges are unavailable.
 
-## Native-first architecture (applies to lessons 08–33)
+## Native-first architecture (applies to lessons 08–35)
 
 Leverage native Snowflake capabilities wherever they adequately satisfy enterprise governance control objectives. Introduce custom infrastructure only when a demonstrated functional, scalability, operational, or regulatory gap justifies the additional complexity. Evaluate native coverage, latency, retention, privileges, cost and operational burden before extensions. Use SHOW and Information Schema for immediate checks; Account Usage for historical evidence. Custom history, SCD2, ledgers, procedures and persisted scorecards are conditional on documented gaps, not mandatory infrastructure. Keep deterministic evaluation of unmet control objectives lightweight; prefer native monitoring and reporting. Record evidence gaps as UNKNOWN.
 
@@ -62,8 +62,10 @@ From lesson 11, apply the [architecture principles](../architecture/principles.m
 | 31 | Native ontology domains and delegated governance — Domain hierarchy, ownership, role grants, contacts and domain-tag reconciliation. |
 | 32 | Business ontology and glossary lifecycle — Governed concepts, relationships, representations, steward approval and semantic alignment. |
 | 33 | Cortex Sense and ontology-driven governance — Governed context, agent suggestions, authorization tests and integrated capstone extension. |
+| 34 | Agent identity, RBAC and Restricted Session Scope — native privilege ceilings and delegated identity tests. |
+| 35 | Agent-aware data protection and assurance — reusable masking, isolation and evidence. |
 
-**Execution order:** 1–19 → 31 → 32 → 20–26 → 33 → 27–30. Preserve existing IDs and optional Python insertion points. Sessions 31–33 are mandatory core lessons, not post-capstone electives.
+**Execution order:** 1–19 → 31 → 32 → 20–22 → 34 → 35 → 23–26 → 33 → 27–30. Preserve existing IDs and optional Python insertion points. Sessions 31–33 are mandatory core lessons, not post-capstone electives.
 
 ## Mandatory domain and ontology learning objectives
 
@@ -89,9 +91,9 @@ From lesson 11, apply the [architecture principles](../architecture/principles.m
 
 Each new lesson retains 10 min concepts / 25 build / 10 validation / 5 assessment / 10 closeout, one primary deliverable and three final questions. Use native SQL where supported and native UI where necessary. If preview features are unavailable, use a documented conceptual fixture and mark live evidence UNKNOWN; no custom catalog is required. Required security FAIL/UNKNOWN blocks publication. Keep deeper benchmarks optional.
 
-## Optional Python extension track (33+4)
+## Optional Python extension track (35+4)
 
-Follow [P1–P4](python-extensions.md) after sessions 23, 25, 27 and 29 respectively. Each adds one hour and a separate PR. Preserve the 33 core sessions and all mandatory capstone criteria; the expanded path totals 37 hours. Python supplements native SQL and enforcement, never replaces them.
+Follow [P1–P4](python-extensions.md) after sessions 23, 25, 27 and 29 respectively. Each adds one hour and a separate PR. Preserve the 35 core sessions and all mandatory capstone criteria; the expanded path totals 39 hours. Python supplements native SQL and enforcement, never replaces them.
 
 ## Mandatory tag enforcement architecture (lessons 11–13)
 
@@ -142,7 +144,7 @@ Primary deliverable: one reproducible, SQL-first comparative classification benc
 
 ## Native governance framework MVP milestone
 
-Follow the [prototype README](../../prototype/README.md) as the cumulative delivery and review contract. Session 23 implements the restricted publication gate; Session 24 consolidates evidence; Session 25 deploys and reviews the demonstrable SQL-first MVP with native tasks, shared results and reporting. Sessions 14–22 supply reusable controls; Sessions 26–30 extend and demonstrate the same framework. Preserve completed lessons, the 33-session core and optional Python track. Keep deeper deployment exercises optional rather than expanding mandatory session time. Record live evidence and limitations before claiming completion.
+Follow the [prototype README](../../prototype/README.md) as the cumulative delivery and review contract. Session 23 implements the restricted publication gate; Session 24 consolidates evidence; Session 25 deploys and reviews the demonstrable SQL-first MVP with native tasks, shared results and reporting. Sessions 14–22 supply reusable controls; Sessions 26–30 extend and demonstrate the same framework. Preserve completed lessons, the 35-session core and optional Python track. Keep deeper deployment exercises optional rather than expanding mandatory session time. Record live evidence and limitations before claiming completion.
 
 ## Session 15 extension — native contacts and discovery
 
@@ -150,3 +152,7 @@ Reuse ASSET_INVENTORY_V, native bidirectional lineage and policy references for 
 
 ## Session 16 extension
 Reuse deterministic metadata evaluators and approved domain definitions; metadata-only AI candidates optional, never infer nonsensitivity from missing policies. Route review by effective contacts and missing ownership to Governance Council. Prefer native asset endorsement, not custom metadata certification. Optional Session 16 preview extension: column comment propagation and provenance; Business Ontology fundamentals are now mandatory in Sessions 31–32. Session 25 evaluates approved concept coverage, representation validity and propagation evidence; Session 26 evaluates native certification skills and reuses ontology authoring/domain RBAC from Sessions 31–32; Session 27 reuses approved definitions and steward-reviewed suggestions; Session 30 demonstrates canonical concepts across affiliations. Verify preview availability, privileges, cost and limitations; unavailable evidence UNKNOWN. Dedicated Sessions 31–33 cover ontology and context without compressing the existing lessons.
+
+## Mandatory agent security sessions (V11)
+
+Follow [agent security architecture](../architecture/agent-security.md) for detailed fixtures, controls and acceptance criteria. Both sessions retain 10/25/10/5/10 minute core timing and three final assessment questions. Session 34 establishes identity and session restrictions; Session 35 establishes context-aware protection and assurance. Run after 22 and before 23. Session 23 gates applicable agent protections; 24 collects evidence; 25 integrates AGT controls; 33 tests context versus data permissions; 27 limits remediation tools; 30 demonstrates human/agent isolation. No additional checkpoints. Unsupported features or unavailable agent activation remain UNKNOWN, never simulated PASS.

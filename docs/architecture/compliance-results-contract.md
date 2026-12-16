@@ -45,3 +45,6 @@ Use one run ID per execution; distinguish asset identity from tag association id
 
 ## Session 12 extension
 Use fully qualified database/schema/table/column identity and run-scoped joins. Keep collection outcomes independent from control outcomes. Reconcile requested assets against collected inventory and logs, including zero-row scopes; missing or failed evidence is UNKNOWN, not PASS. Profile assignment, type coverage, effective policy and behavioral tests are separate controls. Snapshot freshness must be evaluated at publication time.
+
+## Agent assurance extension
+Use existing fields with scoped identity/session-policy/asset/control identifiers; retain sanitized query IDs, observed activation context, effective role context, expected operation and outcome in evidence references. Distinguish configuration presence from behavioral enforcement. Reconcile expected test matrix and audit latency; unsupported agent activation or missing evidence is UNKNOWN. Never store raw PHI or sensitive prompts in findings. Required agent security controls gate applicable agent-enabled publication.

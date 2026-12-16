@@ -20,10 +20,12 @@ This tracker records the reference implementation, not every learner's progress.
 | 14 — Composable ABAC | Learning and assessment complete; PR review pending | Session 14 branch | [Notes](../learning_notes/day_14_composable_abac.md); 10/10; no learner-reported exceptions; individual live evidence and committed scripts unverified. Prototype deployment deferred to Sessions 23–25. |
 | 15 — Horizon Catalog, discovery, lineage and contacts | Learning and assessment complete; PR review pending | Session 15 branch | [Notes](../learning_notes/day_15_horizon_catalog_lineage.md); 9/10; no learner-reported exceptions; individual live evidence and committed scripts unverified. |
 | 16 — Metadata standards and AI descriptions | Learning and assessment complete; PR review pending | Session 16 branch | [Notes](../learning_notes/day_16_metadata_standards.md); 8.5/10; Cortex unavailable, AI generation/accuracy/cost UNKNOWN; learner corrected GET_CONTACTS EMAIL; live scripts unverified. |
-| 17–30 | Not started | — | See [V10 roadmap](30-day-roadmap.md). | 
+| 17–30 | Not started | — | See [V11 roadmap](30-day-roadmap.md). | 
 | 31 — Native ontology domains | Not started | — | After 19; domain hierarchy and RBAC. |
 | 32 — Business ontology lifecycle | Not started | — | After 31; concepts, bindings and steward review. |
 | 33 — Cortex Sense and ontology | Not started | — | After 26; context security and capstone handoff. |
+| 34 — Agent identity, RBAC and RSS | Not started | — | After 22; test-user session restrictions. |
+| 35 — Agent-aware protection and assurance | Not started | — | After 34; before publication gate. |
 
 ## Lesson 01 closeout
 

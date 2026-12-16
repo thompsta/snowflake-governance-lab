@@ -36,6 +36,7 @@ IDs are stable portfolio identifiers, not control IDs. Lesson references indicat
 | SEC-06 | Affiliation isolation and sharing | Trusted plan scope, partner access, negative tests | 23,28,29 |
 | SEC-07 | Access lifecycle | Approval, provisioning, recertification, revocation | 4–6,29; production IAM integration gap |
 | SEC-08 | Privacy engineering | PHI/PII handling, approved protection and de-identification patterns | 9,12,17–19; formal privacy assessment gap |
+| SEC-09 | Agent identity and access governance | Agent identity, RBAC, RSS, context-aware masking and row isolation, tool authorization, audit and assurance | 34,35,23,25,27,30,33 |
 | COMP-01 | Standards and controls | Versioned requirements and deterministic evaluators | 23–25 |
 | COMP-02 | Continuous monitoring | Drift, coverage, scope and freshness reconciliation | 24,25 |
 | COMP-03 | Evidence and audit | Native evidence, run IDs, historical results where justified | 24,25 |
@@ -158,4 +159,6 @@ Example META-04: metadata lead owns classification, security lead backs up; nati
 
 Days 1–30: inventory services, map actual responsibilities, assess maturity and existing commitments. Days 31–60: agree decision rights, assign leads/backups, pilot clone lifecycle and prioritize gaps. Days 61–90: publish evidence-backed scorecard, establish cadence and quarterly objectives, demonstrate reusable controls.
 
-At lesson closeout, identify relevant capability IDs and operational implications in existing notes (no extra checkpoint). Session 25 maps MVP controls to capability owners and metrics; Session 30 demonstrates affiliation onboarding, protection, quality, evidence, stewardship and remediation handoffs with a capability scorecard. Mark each capability demonstrated, partially demonstrated, deferred or organizational-only, with evidence links; never claim live execution without evidence. Preserve the V10 33 core sessions and optional Python track. Sessions 31–33 extend META-02/META-03 and ENG-02 through domain, ontology and context governance; follow the V10 execution order.
+At lesson closeout, identify relevant capability IDs and operational implications in existing notes (no extra checkpoint). Session 25 maps MVP controls to capability owners and metrics; Session 30 demonstrates affiliation onboarding, protection, quality, evidence, stewardship and remediation handoffs with a capability scorecard. Mark each capability demonstrated, partially demonstrated, deferred or organizational-only, with evidence links; never claim live execution without evidence. Preserve the V11 35 core sessions and optional Python track. Sessions 31–33 extend META-02/META-03 and ENG-02 through domain, ontology and context governance; follow the V11 execution order.
+
+SEC-09 is owned by Security & Privacy with Governance Engineering implementing reusable native controls; IAM/platform and cybersecurity approve identity and execution boundaries. See [agent security](agent-security.md) for AGT-001–009 and evidence requirements.

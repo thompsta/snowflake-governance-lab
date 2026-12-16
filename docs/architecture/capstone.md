@@ -19,3 +19,5 @@ Integrate the POLICIES, COMPLIANCE and REPORTING layers described in [native com
 
 ## Domain and ontology integration
 Reuse mandatory Sessions 31–33 in the existing capstone: demonstrate native domain ownership and delegated grants, approved concepts and valid representations across canonical assets, domain-tag reconciliation and governed Cortex Sense context where available. Include independent negative tests for concept/context exposure and physical data access. Report preview limitations and UNKNOWN evidence explicitly; conceptual fallback does not prove live behavior. No additional capstone session or custom catalog is required.
+
+Demonstrate SEC-09 using recognized delegated agent and human contexts plus dedicated identity where available: positive and negative read/write, raw/masked values, cross-affiliation isolation, restricted tool execution and audit evidence. Required AGT FAIL/UNKNOWN blocks applicable agent-enabled publication; do not claim conceptual fixtures prove live behavior. Reuse Sessions 34–35.
