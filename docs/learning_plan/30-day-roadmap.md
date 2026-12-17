@@ -172,3 +172,7 @@ Official reference: [Business Ontology search in a Cortex Agent](https://docs.sn
 ## Session 18 architecture extension (ARCH-018–019)
 
 Preserve V11 order and 35 core lessons. Session 19 tests classifier accuracy, manual conflict and reclassification after mapping changes. Session 23 gates cohort publication from restricted staging (no premature future grants). Session 24 collects effective profile associations, classification freshness, native errors and tag provenance with inventory reconciliation. Session 25 integrates AUTO controls and coverage scorecards. Session 26 assists steward conflict review without autonomous security changes. Session 27 performs provenance-aware expand–migrate–contract and rollback reconciliation. Session 28 demonstrates broad-scope affiliation onboarding and trusted plan entitlements. Session 30 demonstrates native discovery through approved publication, including numeric masking, conflict remediation and behavioral isolation. No additional mandatory checkpoints; live evidence missing remains UNKNOWN.
+
+## Optional dbt and AI governance extension
+
+[D1–D4](dbt-extensions.md) adds four one-hour sessions covering dbt intent, local Cortex Code skills, thin deployment macros and secure publication. The 35 core lessons and Python extension order are unchanged. See the [reference architecture](../architecture/dbt-ai-governance.md).
