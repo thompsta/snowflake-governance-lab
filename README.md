@@ -76,3 +76,7 @@ The CLI connection and offline scorecard are separate: running the Python exampl
 The [enterprise governance operating model](docs/architecture/enterprise-governance-operating-model.md) maps technical lessons to four capability portfolios, shared engineering, federated accountability, decision rights, workflows and measurable outcomes. It is an illustrative reference design, not a claim of production readiness.
 
 Agent security architecture: [Agent identity, session restrictions and data protection](docs/architecture/agent-security.md).
+
+## Optional dbt + AI governance track
+
+Four additional one-hour [D1–D4 sessions](docs/learning_plan/dbt-extensions.md) extend the 35 core lessons and four optional Python sessions (43 hours if all tracks are taken). See the [dbt + AI governance reference architecture](docs/architecture/dbt-ai-governance.md) for local Cortex Code skills, approved metadata, thin macros, native enforcement and secure publication.
