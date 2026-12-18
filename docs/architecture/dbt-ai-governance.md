@@ -106,3 +106,7 @@ Start with one synthetic claims model, three skills (metadata enrichment, classi
 - [Lab extension](../learning_plan/dbt-extensions.md)
 
 Feature details and examples require verification during implementation; this PR records design, not live evidence.
+
+## Native data quality integration (Session 20)
+
+See [native-first enterprise quality](native-data-quality.md). Define enterprise applicability and thresholds in versioned approved policy; allow domain-owned DMF declarations or dbt tests. Thin reviewed integration resolves logical keys to native bindings, compares actual schedules/expectations and applies only approved changes, never overriding another writer. Validate equivalent test grain, null semantics, target identity and fresh observed evidence; dbt artifacts are not proof of native attachment or continuous monitoring. Use native scheduled results, cost monitoring and shared v1 contract for operations; required FAIL/UNKNOWN blocks publication. Dependency-aware schedule changes and restoration are required; no broad grants or custom execution engine. Proposed extension, not tested adapter support.
