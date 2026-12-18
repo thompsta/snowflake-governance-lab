@@ -70,6 +70,8 @@ From lesson 11, apply the [architecture principles](../architecture/principles.m
 
 **Execution order:** 1–19 → 31 → 32 → 20–22 → 34 → 35 → 36 → 37 → 38 → 39 → 23–26 → 33 → 27–30. Preserve existing IDs and optional Python insertion points. Sessions 31–39 are mandatory core lessons, not post-capstone electives.
 
+**Current availability exception (2026-12-18):** Sessions 31–32 are bookmarked because the learner reports Business Ontology unavailable in the trial. Continue with 20–22 and the remaining V12 order; resume 31–32 when native access is available, before live ontology-dependent exercises. Preserve mandatory IDs, assessment requirements and UNKNOWN evidence; see [Session 31 conceptual notes](../learning_notes/day_31_ontology_domains.md).
+
 ## Mandatory domain and ontology learning objectives
 
 ### 31 — Native ontology domains and delegated governance
