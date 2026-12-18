@@ -75,6 +75,18 @@ ON_CONFLICT changes do not retroactively rewrite past propagated values. Order c
 | Exclude scheduled classification | SNOWFLAKE.CORE.SKIP_SENSITIVE_DATA_CLASSIFICATION='TRUE' plus enabled profile exclusion (review/expiry) |
 | Pause future propagation | SNOWFLAKE.TAGS.SKIP_TAG_PROPAGATION='' (does not remove existing values); reviewed resume |
 
+## Multiple tags in one policy
+
+| Need | Recommended mechanism |
+| --- | --- |
+| Activate mask | One stable inherited policy-bearing tag with compatible policy per type |
+| Semantic mask choice | Separate classifier-owned scalar tag, read via SYSTEM$GET_TAG_ON_CURRENT_COLUMN |
+| Approved restrictive exception | Separate steward tag, read in same policy; no policy attachment |
+| Multi-value membership | SYSTEM$TAG_VALUE_CONTAINS_ON_CURRENT_COLUMN in policy context; not scalar getter |
+| Migrate legacy manual value | [Guarded authority migration](../architecture/classifier-ownership-migration.md), verify fallback before UNSET and classify |
+
+The [dedicated activation pattern](../architecture/multi-tag-masking.md) is proposed; test exact composition. An absent activation or incompatible signature cannot be protected by a CASE fallback. No per-tag/per-column classification skip switch documented; exclusion skips discovery for the selected column/scope.
+
 ## Safe release checklist
 
 1. Restricted scope, no unexpected effective consumer grants.
