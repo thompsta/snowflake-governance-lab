@@ -40,3 +40,7 @@ Understand virtual warehouses, sizing, credit consumption, auto-suspend/resume, 
 ## Interactive workflow
 
 Use the Snowflake VS Code extension for interactive SQL; CLI is optional for interactive lessons and retained for automation and CI.
+
+## Optional dbt extension
+
+Track D1–D4 separately in [dbt extensions](dbt-extensions.md). All four are planned, not started; no live evidence yet.
