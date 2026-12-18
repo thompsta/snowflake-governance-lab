@@ -84,3 +84,7 @@ Four additional one-hour [D1–D4 sessions](docs/learning_plan/dbt-extensions.md
 ## Governance state and environment promotion
 
 Mandatory [Sessions 36–39](docs/learning_plan/governance-state-sessions.md) cover native state capture, reviewed multi-account CI/CD, controlled publication and replication/DR. Follow [ARCH-020–021 reference architecture](docs/architecture/governance-state-promotion.md): one authority per metadata field, portable approved intent, target reconciliation and fresh local evidence. The lab remains native-first and supports a single-account synthetic fallback; actual cross-account execution requires authorized isolated accounts.
+
+## Classification and masking lifecycle
+
+Session 19 expands native custom classifier accuracy, tag precedence, [guarded legacy-tag authority migration](docs/architecture/classifier-ownership-migration.md) and [dedicated activation with independent semantic/steward tags](docs/architecture/multi-tag-masking.md). The latter is a proposed reference pattern pending live validation; see [learning notes](docs/learning_notes/day_19_custom_classifier_accuracy.md) and [tagging cheat sheet](docs/reference/tagging-cheat-sheet.md). No raw access based solely on classifications or tags.
