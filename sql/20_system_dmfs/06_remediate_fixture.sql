@@ -1,0 +1,10 @@
+-- Synthetic corrections only; real data must use authoritative source fixes.
+USE SCHEMA LAB_MEMBER_DB.DQ_LAB;
+UPDATE MEMBER_ELIGIBILITY_DQ SET PLAN_ID = 'PLAN_A' WHERE RECORD_ID = 5;
+UPDATE MEMBER_ELIGIBILITY_DQ SET PLAN_ID = 'PLAN_B' WHERE RECORD_ID = 6;
+UPDATE MEMBER_ELIGIBILITY_DQ SET MEMBER_ID = 107 WHERE RECORD_ID = 4;
+UPDATE MEMBER_ELIGIBILITY_DQ SET MEMBER_ID = 108 WHERE RECORD_ID = 5;
+UPDATE MEMBER_ELIGIBILITY_DQ SET ELIGIBILITY_STATUS = 'ACTIVE'
+WHERE RECORD_ID IN (7, 8);
+-- Re-run 05 to obtain a NEW run ID; expected all four value controls PASS.
+-- No scheduled execution evidence or association assurance implied.
