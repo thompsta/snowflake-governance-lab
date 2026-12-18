@@ -60,6 +60,9 @@ Suggested record: run ID, test ID, account + asset name/type + column, tag FQN, 
 
 - [Classifier authority migration reference](../architecture/classifier-ownership-migration.md): proposed expand–migrate–contract approach for legacy manual tags under inherited protection, including policy-integrated restrictive steward override. Review only in Session 19; optional behavioral fixture and guarded promotion rehearsal are future work.
 
+- [16 dedicated activation and steward override](../../sql/19_custom_classifier_accuracy/16_dedicated_activation_and_override_optional.sql): proposed isolated behavioral test, single activating tag with distinct semantic/override tags, fresh per-type tests at each guarded handoff/reclassification. See [reference](../architecture/multi-tag-masking.md). Not learner-executed; keep restricted and record actual results before adoption.
+- [17 bulk evaluator](../../sql/19_custom_classifier_accuracy/17_bulk_gate_evaluator_fixture.sql): deterministic synthetic evidence fixture for known, violating, missing, stale, failed and duplicate outcomes. Not actual assurance.
+
 ## Closeout handoff
 
 Use existing three-question Session 19 assessment; no added core checkpoint. Capture actual observations, query IDs, cleanup and deferred evidence at closeout. Carry rule ordering, provenance, cross-scope and target behavior into 23, 27, 36–38 and capstone. Native scorecards/Trust Center and thin SQL over custom orchestration. No scripted removal of real manual or propagated protection.
