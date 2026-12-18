@@ -54,6 +54,10 @@ Avoid multiple competing policy-bearing tags for same column/type. Direct policy
 
 CI/CD: deploy ordered taxonomy, compatible signatures before tag assignments and profile mappings; preserve stable instances using supported setters. Review impact via native lineage/references, capture approved desired explicit state and before provenance. Never flatten inherited/derived to manual. Expand–migrate–contract; fresh account-local target evidence and role tests; no blind UNSET or presumed atomic DDL. Native scheduled reevaluation or targeted remediation for gaps. Replication separate from ordinary metadata promotion. Test clone/rebuild/move/view in Session 38 before consumer grants.
 
+## Dedicated policy activation and independent context writers
+
+The preceding single policy-bearing masking-profile pattern is one option. Evaluate the [dedicated activation reference](multi-tag-masking.md) to keep a stable inherited protection tag platform-owned while native classification owns semantic context and stewards own separate restrictive exceptions. One compatible policy reads those tags; none of the context tags needs its own policy attachment. Verify function/privilege support, actual fallback and behavior in [fixture 16](../../sql/19_custom_classifier_accuracy/16_dedicated_activation_and_override_optional.sql). Distinct tag values do not conflict for classification, but multiple policy attachments can still collide. Proposed—not established by P3–P5.
+
 ## References
 
 - [Inheritance](https://docs.snowflake.com/en/user-guide/object-tagging/inheritance)
