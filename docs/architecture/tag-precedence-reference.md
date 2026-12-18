@@ -1,6 +1,6 @@
 # Reference architecture — Inherited protective defaults, automatic semantic refinement and tag conflicts
 
-Proposed design under ARCH-010–013, ARCH-018–021; not production deployment. Use synthetic fixtures in the [Session 19 extension](../learning_plan/session-19-tag-precedence-lab.md). The [quick reference](../reference/tagging-cheat-sheet.md) distinguishes documented vs open behavior.
+Proposed design under ARCH-010–013, ARCH-018–021; not production deployment. Use synthetic fixtures in the [Session 19 extension](../learning_plan/session-19-tag-precedence-lab.md). The [quick reference](../reference/tagging-cheat-sheet.md) distinguishes documented vs observed fixture behavior.
 
 ## Decision
 
@@ -47,7 +47,8 @@ Avoid multiple competing policy-bearing tags for same column/type. Direct policy
 - Manual vs classification: native TAGGING_ERROR/MANUALLY_APPLIED_VALUE_PRESENT. Preserve value; determine approval and required protection; keep or approve controlled removal/reclassification only in restricted scope. No assumption of complete table tagging/rollback. Background failure reconciled per object, not schema transaction.
 - Inherited vs classification or propagation: documented override of inherited value. Verify signature and actual behavior; unmatched columns must retain baseline coverage.
 - Manual vs propagation: direct retained; inspect PROPAGATION_SKIPPED_MANUAL_TAG. Manual not synonymous with approved.
-- Classified vs propagated: no explicit universal precedence found in consulted docs; P3/P4 test; retain UNKNOWN until observed.
+- Classified vs propagated: in the learner's P3 CTAS-created propagated-column case, classification overwrote STEWARD_REVIEW; in P4, an INSERT from a source with a directly tagged column left EMAIL_ADDRESS as EMAIL_MASK / CLASSIFIED. P4 screenshot supports the final observed assignment; P3 is a learner report. This supports classified precedence for the tested data-movement operations, not a documented universal rule; dependency propagation, other object types, and policy-bearing behavior require separate validation.
+- Classified vs reclassified after map change: learner P5 screenshot shows REDACT / CLASSIFIED after SET_TAG_MAP and targeted reclassification, despite matching schema default. This is classified assignment migration, not fallback to inheritance. Do not infer bulk automatic migration from setter success alone.
 - Source-source conflicts: native CONFLICT telemetry/resolution; compare actual current state; historical errors are not always active failures.
 - Targeted approved exclusions only where justified by risk/authority, with expiry and independent controls. Pausing propagation does not remove existing values; skipped classification hides discovery scope.
 
@@ -64,4 +65,4 @@ CI/CD: deploy ordered taxonomy, compatible signatures before tag assignments and
 - [Tag-based masking](https://docs.snowflake.com/en/user-guide/tag-based-masking-policies)
 - [Native state promotion](governance-state-promotion.md)
 
-Pending actual lab evidence; verify availability, privileges, latency and supported scopes in account.
+Selected metadata-only fixture results observed by learner in Session 19; no independent execution or full behavioral assurance. Verify availability, privileges, latency, supported scopes and actual protection in target account. The P4/P5 screenshot contains metadata only; query IDs and complete pre-state evidence not supplied.
