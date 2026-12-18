@@ -28,7 +28,7 @@ Do not migrate every MANUAL tag. Business domain, ownership, contacts, deliberat
 | Legacy MANUAL EMAIL_MASK; classifier recommends EMAIL_MASK, protection and authority approved | Candidate for controlled authority migration |
 | Legacy MANUAL differs from recommendation; reason unknown | REVIEW; no mutation |
 | Manual tag intentionally requires stronger masking | Preserve protection; optionally migrate intent to separate restrictive override, then hand semantic tag to classifier |
-| Manual value is required by a rule not covered by the classifier | Retain manual authority; redesign map/scope or classify without auto-tagging that mapped field; do not broaden exclusion as a shortcut |
+| Manual value is required by a rule not covered by the classifier | Retain manual authority; redesign map/scope or use a discovery-only profile for that scope; no documented per-column/per-mapped-tag skip switch |
 | Classifier finds no category, wrong category, or output is incomplete | REVIEW; retain approved protection; tune and validate classifier/map |
 | Already CLASSIFIED with approved effective value | NOOP; verify behavior and current evidence |
 | INHERITED or PROPAGATED, legacy NULL/NONE provenance, or conflicting/unknown authority | Reconcile actual provenance and scope; never flatten derived values to manual or blindly unset |
