@@ -44,7 +44,7 @@ Avoid multiple competing policy-bearing tags for same column/type. Direct policy
 
 ## Conflict routing and deployment
 
-- Manual vs classification: native TAGGING_ERROR/MANUALLY_APPLIED_VALUE_PRESENT. Preserve value; determine approval and required protection; keep or approve controlled removal/reclassification only in restricted scope. No assumption of complete table tagging/rollback. Background failure reconciled per object, not schema transaction.
+- Manual vs classification: native TAGGING_ERROR/MANUALLY_APPLIED_VALUE_PRESENT. Preserve value; determine approval and required protection; keep or approve controlled removal/reclassification only in restricted scope. No assumption of complete table tagging/rollback. Background failure reconciled per object, not schema transaction. See [classifier authority migration](classifier-ownership-migration.md) for guarded manual-to-classified handoff and a separate steward override tag.
 - Inherited vs classification or propagation: documented override of inherited value. Verify signature and actual behavior; unmatched columns must retain baseline coverage.
 - Manual vs propagation: direct retained; inspect PROPAGATION_SKIPPED_MANUAL_TAG. Manual not synonymous with approved.
 - Classified vs propagated: in the learner's P3 CTAS-created propagated-column case, classification overwrote STEWARD_REVIEW; in P4, an INSERT from a source with a directly tagged column left EMAIL_ADDRESS as EMAIL_MASK / CLASSIFIED. P4 screenshot supports the final observed assignment; P3 is a learner report. This supports classified precedence for the tested data-movement operations, not a documented universal rule; dependency propagation, other object types, and policy-bearing behavior require separate validation.
