@@ -58,6 +58,8 @@ Suggested record: run ID, test ID, account + asset name/type + column, tag FQN, 
 - [14 scheduled conflict](../../sql/19_custom_classifier_accuracy/14_scheduled_conflict_optional.sql): two tables/two EMAIL columns; only one manual conflict. Associate isolated profile; DO NOT manually classify; inspect native background results later (initial delay and retry/telemetry latency expected). Compare clean table, conflict table, and sibling column. Disable association and auto_tag when finished or deferred; no result = UNKNOWN.
 - [15 multi-value MERGE](../../sql/19_custom_classifier_accuracy/15_multivalue_merge_optional.sql): separate descriptive tag, both source values on downstream view; verify feature status and functions; converting a single-value tag is irreversible.
 
+- [Classifier authority migration reference](../architecture/classifier-ownership-migration.md): proposed expand–migrate–contract approach for legacy manual tags under inherited protection, including policy-integrated restrictive steward override. Review only in Session 19; optional behavioral fixture and guarded promotion rehearsal are future work.
+
 ## Closeout handoff
 
 Use existing three-question Session 19 assessment; no added core checkpoint. Capture actual observations, query IDs, cleanup and deferred evidence at closeout. Carry rule ordering, provenance, cross-scope and target behavior into 23, 27, 36–38 and capstone. Native scorecards/Trust Center and thin SQL over custom orchestration. No scripted removal of real manual or propagated protection.
