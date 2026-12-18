@@ -1,6 +1,6 @@
 # Session 19 extension — Tag assignment precedence and propagation conflicts
 
-Status: optional SQL-first deep dive; reference fixtures, not live-executed evidence. This extends Session 19 without changing the 39 core lessons or assessment cadence. Allow 35–45 minutes for metadata tests; optional masking and scheduled tests are separate. Read the [reference architecture](../architecture/tag-precedence-reference.md) and [cheat sheet](../reference/tagging-cheat-sheet.md). Use VS Code with synthetic data and no general consumer access.
+Status: optional SQL-first deep dive; reference fixtures with selected learner-reported observations; implementation not independently executed. This extends Session 19 without changing the 39 core lessons or assessment cadence. Allow 35–45 minutes for metadata tests; optional masking and scheduled tests are separate. Read the [reference architecture](../architecture/tag-precedence-reference.md) and [cheat sheet](../reference/tagging-cheat-sheet.md). Use VS Code with synthetic data and no general consumer access.
 
 ## Why
 
@@ -40,11 +40,11 @@ Run [11 classification precedence](../../sql/19_custom_classifier_accuracy/11_cl
 |---|---|---|---|
 | P1 | REDACT / INHERITED | Classify EMAIL → EMAIL_MASK | Email classified; opaque attribute stays inherited |
 | P2 | STEWARD_REVIEW / MANUAL | Classify EMAIL → EMAIL_MASK | Manual retained; tagging error |
-| P3 | STEWARD_REVIEW / PROPAGATED | Classify EMAIL → EMAIL_MASK | OPEN: replace, conflict or retain? Capture error/value/APPLY_METHOD |
-| P4 | EMAIL_MASK / CLASSIFIED | INSERT from source with STEWARD_REVIEW directly on source column | OPEN: does propagation replace, retain or conflict? |
-| P5 | EMAIL_MASK / CLASSIFIED | Change same profile map to REDACT and reclassify | Observe updated assignment; distinguish application method even if inherited value equal |
+| P3 | STEWARD_REVIEW / PROPAGATED | Classify EMAIL → EMAIL_MASK | Observed: classification overwrote propagated value (learner report); revalidate in target environments |
+| P4 | EMAIL_MASK / CLASSIFIED | INSERT from source with STEWARD_REVIEW directly on source column | Observed: EMAIL_MASK / CLASSIFIED retained (learner result screenshot) |
+| P5 | EMAIL_MASK / CLASSIFIED | Change same profile map to REDACT and reclassify | Observed: REDACT / CLASSIFIED (learner result screenshot), not inherited fallback |
 
-No documented universal priority order for CLASSIFIED vs PROPAGATED was found in consulted docs. Do not invent a prediction or apply ON_CONFLICT as universal precedence. A successful classification recommendation is not proof all tags applied. On failure inspect sibling columns and actual state; no promise of atomic tagging. Return profile auto_tag false in separate statement regardless of failure.
+For this synthetic data-movement fixture, learner observations support classified precedence in both operation orders. P3 was reported in chat; P4 and P5 display EMAIL_ADDRESS with EMAIL_MASK / CLASSIFIED and REDACT / CLASSIFIED respectively in the learner's result screenshot. Query IDs, source/target pre-state screenshots, complete ON_CONFLICT test results, dependency propagation, scheduled runs, policy-bearing tests and independent execution are not confirmed. Do not extrapolate to a universal priority order or apply ON_CONFLICT as universal precedence. P5 confirms explicit classified state migration on reclassification; changing the map alone does not establish the same outcome. A successful classification recommendation is not proof all tags applied. On failure inspect sibling columns and actual state; no promise of atomic tagging. Return profile auto_tag false in separate statement regardless of failure.
 
 ## 19.13 — Native telemetry and evidence (5 min)
 
