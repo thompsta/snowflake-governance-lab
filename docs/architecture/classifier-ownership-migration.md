@@ -197,6 +197,10 @@ Verify attachment, provenance and restrictive behavior, then perform the guarded
 
 These are design expectations, not live test results. Retest both positive and negative behavior for each stage. Restrict APPLY privileges and override placement scope; never put this tag in the classification map or automatic propagation. Track the approval/expiry in an existing steward workflow, since a tag alone does not provide an expiry mechanism. Expiry triggers review rather than automatic removal that could weaken protection. Do not grant stewards unrestricted tag mutation or raw access.
 
+### Alternative: stable dedicated activation tag
+
+If the policy-bearing masking profile itself is being refactored, consider the [dedicated activation and multi-tag masking architecture](multi-tag-masking.md). Keep platform-owned inherited activation stable and hand only the scalar semantic context to classification; steward override remains independent. This is an alternative to the two-tag example above, not a direction to attach a second competing policy. Fixture 16 rehearses guarded manual-to-classified migration on a fresh synthetic target and tests fallback, reclassification and approved override removal; live results remain UNKNOWN. Existing production assets require separate impact review and containment before changing activation strategy.
+
 ## 6. Enterprise-scale migration and CI/CD
 
 Use scope-first inventory and bulk set-based evaluation to group legacy assignments by account, domain, schema, tag, provenance and intended protection. Account Usage supports historical inventory at its documented latency; immediate supported Information Schema functions verify approved targeted objects. Use bounded collectors for interfaces requiring per-object calls and record collection failures, duplicates and missing scope. Never infer eligibility from absent rows. Keep normal ongoing classifier associations at database/schema scope; targeted iteration is for reviewed exceptions/migrations only.
