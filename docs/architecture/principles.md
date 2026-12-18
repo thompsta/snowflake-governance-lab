@@ -41,3 +41,12 @@ At PR closeout identify applicable principle IDs, evidence and exceptions; no ex
 | ARCH-019 | Scope-first governance automation | Prefer native database/schema associations and set-based evidence; iterate only for targeted remediation or documented gaps. |
 
 Centralize reusable mechanisms per environment with distributed accountability and separated administration. Validate cross-database dependencies. Native classification is discovery, not authorization. Required security FAIL/UNKNOWN blocks publication.
+
+## Governance state and promotion
+
+| ID | Principle | Required practice |
+|---|---|---|
+| ARCH-020 | Explicit governance state authority | Designate one authoritative writer per field and asset scope; separate versioned mechanisms/code-owned intent, approved steward-native business state, derived runtime classifications/tags, effective evidence and environment bindings. Preserve provenance and approval; do not recreate a catalog or promote every effective assignment as direct. |
+| ARCH-021 | State-aware governance promotion | Resolve logical identity into verified target account/scope; reconcile last approved baseline, desired change and fresh actual state. Apply reviewed explicit deltas in dependency order; preserve local approved state and effective protections; verify destination behavior before controlled publication. Use replication only for authorized data/DR use cases, not as ordinary metadata CI/CD. |
+
+Follow [governance state promotion](governance-state-promotion.md) and [Sessions 36–39](../learning_plan/governance-state-sessions.md). No raw data, secrets or sensitive metadata in portable artifacts. Unknown provenance, stale plan, unresolved dependencies or unauthorized drift prevent automatic mutation; required security FAIL/UNKNOWN blocks publication. Source evidence never establishes current destination PASS. Prefer native capabilities; a thin export/reconciliation helper is permitted only for documented gaps. Separate account/role credentials and approvals; single-account fixtures do not prove multi-account behavior.

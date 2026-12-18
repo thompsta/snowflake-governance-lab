@@ -1,6 +1,6 @@
 # Reference architecture: AI-assisted governance for dbt and Snowflake
 
-Status: proposed educational reference architecture, not an employer-approved design. Use synthetic healthcare data only. Extends ARCH-001–019 and the existing compliance results contract.
+Status: proposed educational reference architecture, not an employer-approved design. Use synthetic healthcare data only. Extends ARCH-001–021 and the existing compliance results contract.
 
 ## Architecture and decision rights
 
@@ -26,14 +26,14 @@ Evaluate [DGAC](https://github.com/maketools-company/datagovernance-as-code) as 
 
 | State | Authority |
 |---|---|
-| Approved descriptions, model intent, contracts | Git/dbt or ODCS |
+| Code-owned descriptions, model intent, contracts | Git/dbt or ODCS (one writer per field/scope) |
 | Taxonomy, policies, classification profile definitions | Central versioned governance configuration |
-| Explicit approved tag assignments | Git, deployed by authorized identity |
+| Code-owned explicit approved tag assignments | Git, deployed by authorized identity; steward-owned overrides follow native approval and reconciliation |
 | Discovered classification, inheritance and propagation | Snowflake |
-| Business ontology, contacts, endorsement | Native workflows; export/version approved changes where supported |
-| Effective policies and evidence | Snowflake |
+| Steward-owned descriptions, business ontology, contacts, endorsement | Native workflows; capture approved changes where supported, map logical references and review conflicts |
+| Effective policies and evidence | Snowflake in each actual target account |
 
-Use native dbt persist_docs, groups, contracts, tests and grants where appropriate. Verify adapter/version support for table_tag and column tagging before adding macros. dbt selection tags are not Snowflake tags. Use manifest diffs for metadata-only changes; do not assume state:modified catches every change. Compare environments by logical asset identity, resolving fully qualified names at deployment. Version rules rather than exporting all derived assignments. Steward edits in native UI need an explicit ownership and promotion workflow; do not overwrite them blindly.
+Use native dbt persist_docs, groups, contracts, tests and grants where appropriate. Verify adapter/version support for table_tag and column tagging before adding macros. dbt selection tags are not Snowflake tags. Use manifest diffs for metadata-only changes; do not assume state:modified catches every change. Compare environments by logical asset identity, resolving fully qualified names at deployment. Version rules rather than exporting all derived assignments. Steward edits in native UI need explicit field ownership and approval; do not overwrite them blindly. Reuse [governance state promotion](governance-state-promotion.md) and reconcile baseline/desired/fresh actual for authorized fields; do not export derived tags as manual assignments. Target bindings and local security evidence are required; replication is not an ordinary dbt deployment.
 
 ## Local AI workflow
 
@@ -87,7 +87,7 @@ Resolve actual identifiers using adapter metadata; quote identifiers safely, all
 
 ## Reconciliation and publication
 
-Missing explicit managed tag -> SET; identical -> NOOP; different -> REVIEW (especially weaker protection); removed declaration -> REVIEW then authorized UNSET only if provenance confirms code ownership. Preserve inherited, propagated and automatically assigned tags. Unknown provenance -> UNKNOWN and no mutation. Avoid multiple writers to same security tag or define tested precedence. Expand–migrate–contract for changes; validate effective protection after every change.
+Missing explicit managed tag -> SET only with verified baseline/approval; identical -> NOOP; different -> REVIEW (especially weaker protection); removed declaration -> REVIEW then authorized UNSET only if provenance confirms code ownership. Preserve inherited, propagated and automatically assigned tags. Unknown provenance -> UNKNOWN and no mutation. Avoid multiple writers to same security tag or define tested precedence. Expand–migrate–contract for changes; validate effective protection after every change.
 
 CI: dbt parse -> deterministic intent validation -> approved diff -> restricted build -> apply approved metadata -> native classification -> reconcile -> evaluate -> publish only on PASS. Classification may be asynchronous. Protect staging from consumer roles, future grants, copy grants and replacement behavior. Keep previous approved version available until candidate passes; validate the actual published object again and prevent exposure during promotion. Failed hooks cannot roll back Snowflake DDL. Include positive/negative role and affiliation tests, missing evidence, policy collisions, metadata-only updates and rebuilds. Use SHOW/Information Schema for immediate evidence and Account Usage for historical evidence. No raw PHI in results.
 

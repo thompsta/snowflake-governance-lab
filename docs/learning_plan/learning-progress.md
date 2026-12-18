@@ -21,13 +21,17 @@ This tracker records the reference implementation, not every learner's progress.
 | 15 — Horizon Catalog, discovery, lineage and contacts | Learning and assessment complete; PR review pending | Session 15 branch | [Notes](../learning_notes/day_15_horizon_catalog_lineage.md); 9/10; no learner-reported exceptions; individual live evidence and committed scripts unverified. |
 | 16 — Metadata standards and AI descriptions | Learning and assessment complete; PR review pending | Session 16 branch | [Notes](../learning_notes/day_16_metadata_standards.md); 8.5/10; Cortex unavailable, AI generation/accuracy/cost UNKNOWN; learner corrected GET_CONTACTS EMAIL; live scripts unverified. |
 | 17 — Automated sensitive data classification | Learning and assessment complete; PR review pending | Session 17 branch | [Notes](../learning_notes/day_17_automated_sensitive_data_classification.md); 95/100; learner reported additive custom classification and auto-tagging, no exceptions; AI, cost, background evidence and committed SQL execution unverified. |
-| 18 — Automatic tagging and policy activation | Learning and assessment complete; PR review pending | Session 18 branch | [Notes](../learning_notes/day_18_automatic_tagging_policy_activation.md); 95/100; SHOW PARAMETERS corrected; background classification and committed SQL unverified. |
-| 19–30 | Not started | — | See [V11 roadmap](30-day-roadmap.md). | 
+| 18 — Automatic tagging and policy activation | Learning and assessment complete; PR merged | [#33](https://github.com/thompsta/snowflake-governance-lab/pull/33) | [Notes](../learning_notes/day_18_automatic_tagging_policy_activation.md); 95/100; SHOW PARAMETERS corrected; background classification and committed SQL unverified. |
+| 19–30 | Not started | — | See [V12 roadmap](30-day-roadmap.md). | 
 | 31 — Native ontology domains | Not started | — | After 19; domain hierarchy and RBAC. |
 | 32 — Business ontology lifecycle | Not started | — | After 31; concepts, bindings and steward review. |
 | 33 — Cortex Sense and ontology | Not started | — | After 26; context security and capstone handoff. |
 | 34 — Agent identity, RBAC and RSS | Not started | — | After 22; test-user session restrictions. |
-| 35 — Agent-aware protection and assurance | Not started | — | After 34; before publication gate. |
+| 35 — Agent-aware protection and assurance | Not started | — | After 34; before 36. |
+| 36 — Governance state capture and authority | Not started | — | After 35; approved manifest and provenance. |
+| 37 — Environment-aware promotion and CI/CD | Not started | — | After 36; three-way plan and guarded apply. |
+| 38 — Governed publication and metadata lifecycle | Not started | — | After 37; target-specific protection and publication tests. |
+| 39 — Multi-account architecture, replication and failover | Not started | — | After 38; before 23; topology/preflight and live evidence only if available. |
 
 ## Lesson 01 closeout
 

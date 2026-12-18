@@ -15,13 +15,13 @@ IDs are stable portfolio identifiers, not control IDs. Lesson references indicat
 | ID | Capability | Reference implementation / operating service | Lessons |
 |---|---|---|---|
 | META-01 | Technical inventory | Native catalog, SHOW, Information Schema, Account Usage | 3,15,24 |
-| META-02 | Business semantics | Approved definitions, glossary, ontology, canonical concepts | 16,26,30,32,33 |
+| META-02 | Business semantics | Approved definitions, glossary, ontology, canonical concepts | 16,26,30,32,33,36 |
 | META-03 | Domains and ownership | Domain assignment, native contacts and effective accountability | 15,16,25,31 |
 | META-04 | Classification | Profiles, scheduling, AI/conventional comparison, custom classifiers | 17,19 |
-| META-05 | Tag taxonomy | Allowed values, inheritance, propagation, reviewed mappings | 11,18 |
+| META-05 | Tag taxonomy | Allowed values, inheritance, propagation, reviewed mappings | 11,18,36,37 |
 | META-06 | Lineage | Native dependencies, impact analysis, targeted reevaluation | 15,29 |
 | META-07 | Metadata quality | Completeness, semantic review, AI candidates | 16,19 |
-| META-08 | Stewardship and discovery | Review routing, native endorsement, catalog search | 15,16,26,27 |
+| META-08 | Stewardship and discovery | Review routing, native endorsement, catalog search | 15,16,26,27,36,37 |
 | DQ-01 | Quality standards and profiling | Dimensions, thresholds, baseline and critical elements | 20–22 |
 | DQ-02 | Rule library | System DMFs first, custom metrics for gaps | 20,21 |
 | DQ-03 | Monitoring and observability | Scheduling, expectations, freshness and anomaly review | 22,25 |
@@ -32,8 +32,8 @@ IDs are stable portfolio identifiers, not control IDs. Lesson references indicat
 | SEC-02 | Entitlements | Functional and entitlement roles, contextual access | 8–10 |
 | SEC-03 | Column protection | Masking, semantic UDFs, unmask entitlements | 9,10,12 |
 | SEC-04 | Row protection | Direct and tag-driven policies, signatures | 8,13,14 |
-| SEC-05 | Policy lifecycle | Collision prevention, safe migrations, regression tests | 11–14,18 |
-| SEC-06 | Affiliation isolation and sharing | Trusted plan scope, partner access, negative tests | 23,28,29 |
+| SEC-05 | Policy lifecycle | Collision prevention, safe migrations, regression tests | 11–14,18,37,38 |
+| SEC-06 | Affiliation isolation and sharing | Trusted plan scope, partner access, negative tests | 23,28,29,38,39 |
 | SEC-07 | Access lifecycle | Approval, provisioning, recertification, revocation | 4–6,29; production IAM integration gap |
 | SEC-08 | Privacy engineering | PHI/PII handling, approved protection and de-identification patterns | 9,12,17–19; formal privacy assessment gap |
 | SEC-09 | Agent identity and access governance | Agent identity, RBAC, RSS, context-aware masking and row isolation, tool authorization, audit and assurance | 34,35,23,25,27,30,33 |
@@ -41,14 +41,14 @@ IDs are stable portfolio identifiers, not control IDs. Lesson references indicat
 | COMP-02 | Continuous monitoring | Drift, coverage, scope and freshness reconciliation | 24,25 |
 | COMP-03 | Evidence and audit | Native evidence, run IDs, historical results where justified | 24,25 |
 | COMP-04 | Exceptions and remediation | Approved, expiring exceptions; reviewed recommendations | 26,27,30 |
-| COMP-05 | Asset lifecycle | Publication, clone ownership/expiry, retirement | 23,24,30 |
+| COMP-05 | Asset lifecycle | Publication, clone ownership/expiry, retirement | 23,24,30,38 |
 | COMP-06 | Retention and regulatory alignment | Approved retention, legal holds, contractual requirements | Production policy/process gap; not a lab certification |
-| COMP-07 | Change assurance | Impact assessment, release validation, regression | 11–14,23,27 |
+| COMP-07 | Change assurance | Impact assessment, release validation, regression | 11–14,23,27,36–39 |
 | COMP-08 | Governance reporting | Scorecards, unknowns, risk and maturity | 25,30 |
-| ENG-01 | Delivery and automation | SQL-first CI/CD, native tasks, repeatable deployment | 23–27 |
+| ENG-01 | Delivery and automation | SQL-first CI/CD, native tasks, repeatable deployment | 23–27,37,39 |
 | ENG-02 | AI enablement | CoCo skills, reviewed proposals, SQL fallback | 7,16,26,27 |
 | ENG-03 | Shared architecture and testing | Evidence contract, reusable evaluators, security tests | 8–14,23–30 |
-| ENG-04 | Service operations | Runbooks, costs, failures, support and native-first evaluation | 2,17,25,27 |
+| ENG-04 | Service operations | Runbooks, costs, failures, support and native-first evaluation | 2,17,25,27,39 |
 
 ## Team topology
 
@@ -159,6 +159,10 @@ Example META-04: metadata lead owns classification, security lead backs up; nati
 
 Days 1–30: inventory services, map actual responsibilities, assess maturity and existing commitments. Days 31–60: agree decision rights, assign leads/backups, pilot clone lifecycle and prioritize gaps. Days 61–90: publish evidence-backed scorecard, establish cadence and quarterly objectives, demonstrate reusable controls.
 
-At lesson closeout, identify relevant capability IDs and operational implications in existing notes (no extra checkpoint). Session 25 maps MVP controls to capability owners and metrics; Session 30 demonstrates affiliation onboarding, protection, quality, evidence, stewardship and remediation handoffs with a capability scorecard. Mark each capability demonstrated, partially demonstrated, deferred or organizational-only, with evidence links; never claim live execution without evidence. Preserve the V11 35 core sessions and optional Python track. Sessions 31–33 extend META-02/META-03 and ENG-02 through domain, ontology and context governance; follow the V11 execution order.
+At lesson closeout, identify relevant capability IDs and operational implications in existing notes (no extra checkpoint). Session 25 maps MVP controls to capability owners and metrics; Session 30 demonstrates affiliation onboarding, protection, quality, evidence, stewardship and remediation handoffs with a capability scorecard. Mark each capability demonstrated, partially demonstrated, deferred or organizational-only, with evidence links; never claim live execution without evidence. Preserve the V12 39 core sessions and optional Python track. Sessions 31–33 extend META-02/META-03 and ENG-02 through domain, ontology and context governance; follow the V12 execution order.
 
 SEC-09 is owned by Security & Privacy with Governance Engineering implementing reusable native controls; IAM/platform and cybersecurity approve identity and execution boundaries. See [agent security](agent-security.md) for AGT-001–009 and evidence requirements.
+
+## Governance state decision rights (ARCH-020–021)
+
+Governance defines authority and required controls; domain stewards approve native business state; engineering owns designated code/model intent; platform owns scoped deployment, account bindings and replication/DR; security owns required policy/entitlement approval; authorized publisher gates access with fresh destination evidence. Conflicts route to the designated field authority and security where applicable, not automated overwrite. Use existing review/change management references. Replication is an explicit platform/security/data-owner decision. Measure approved change throughput and reconciliation time, drift/conflicts, fresh target evidence coverage, blocked publication attempts, and replica lag where applicable. Establish baseline and scope before targets. Sessions 36–39 extend the existing capability IDs, not a parallel portfolio.

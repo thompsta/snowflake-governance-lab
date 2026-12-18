@@ -1,6 +1,6 @@
 # Python extension track (P1–P4)
 
-Four optional, self-paced 60-minute sessions complement the 35 SQL-first core lessons. Recommended sequence: 12–19 → 31–32 → 20–22 → 34–35 → 23 → P1 → 24–25 → P2 → 26 → 33 → 27 → P3 → 28–29 → P4 → 30. Core completion never depends on extensions. Each extension gets its own branch (lab/p1-snowpark, etc.), implementation, validation and learning notes (docs/learning_notes/day_p1_snowpark.md, etc.), and PR. Track extension completion separately; never infer live success from a merge.
+Four optional, self-paced 60-minute sessions complement the 39 SQL-first core lessons. Recommended sequence: 12–19 → 31–32 → 20–22 → 34–35 → 36–39 → 23 → P1 → 24–25 → P2 → 26 → 33 → 27 → P3 → 28–29 → P4 → 30. Core completion never depends on extensions. Each extension gets its own branch (lab/p1-snowpark, etc.), implementation, validation and learning notes (docs/learning_notes/day_p1_snowpark.md, etc.), and PR. Track extension completion separately; never infer live success from a merge.
 
 Each session: 10 min concepts, 25 build, 10 validation, 5 assessment, 10 closeout. Use three final questions (conceptual MCQ, applied MCQ/select-all, architecture judgment) immediately above copyable submission. No routine intermediate reporting.
 
@@ -21,3 +21,5 @@ Native enforcement remains authoritative. SQL remains the preferred live evaluat
 - https://docs.snowflake.com/en/developer-guide/stored-procedure/python/procedure-python-overview
 - https://docs.snowflake.com/en/user-guide/tasks-intro
 - https://docs.snowflake.com/en/developer-guide/code-bundles/code-bundles
+
+Apply ARCH-020–021 when consuming state or deploying Python helpers. Use reviewed logical-to-target bindings, approved explicit changes and native evidence; do not copy effective tags or grants or build a competing catalog. Python remains optional; no additional prerequisites beyond the core sequence.

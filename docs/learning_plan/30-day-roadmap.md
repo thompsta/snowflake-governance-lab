@@ -1,4 +1,4 @@
-# Snowflake governance lab — 35-lesson roadmap (V11)
+# Snowflake governance lab — 39-lesson roadmap (V12)
 
 This is a self-paced curriculum, not a calendar commitment. Budget roughly 45–60 minutes per lesson, but take longer for deep dives or complete multiple lessons in one day. Request the next lesson when ready. Understanding and validated outcomes matter more than elapsed time.
 
@@ -16,9 +16,9 @@ Use a branch such as `lab/02-compute-governance`. Keep all lesson notes under `d
 
 Automated enterprise data governance is the primary focus. Healthcare affiliation is the business context: assume an established fictional canonical model into which engineering maps incoming partner data, regardless of source technology. Use synthetic data only.
 
-Preserve lessons 01–11 and their recorded evidence, including the deferred CoCo exercise. Target 60 minutes per lesson: 10 minutes concepts, 25 implementation, 10 validation, 5 assessment, 10 notes and PR. Use three final questions (conceptual multiple choice, applied multiple choice/select-all, architecture judgment); avoid routine intermediate reporting. Prefer pipe operators for immediate SHOW-result evaluation where applicable. One primary objective and deliverable per lesson. Optional deep dives do not expand the core curriculum. SQL-first; no Terraform. Use CoCo where available, with SQL-based alternatives and explicit evidence gaps when features or privileges are unavailable.
+Preserve completed lessons and their recorded evidence, including the deferred CoCo exercise. Target 60 minutes per lesson: 10 minutes concepts, 25 implementation, 10 validation, 5 assessment, 10 notes and PR. Use three final questions (conceptual multiple choice, applied multiple choice/select-all, architecture judgment); avoid routine intermediate reporting. Prefer pipe operators for immediate SHOW-result evaluation where applicable. One primary objective and deliverable per lesson. Optional deep dives do not expand the core curriculum. SQL-first; no Terraform. Use CoCo where available, with SQL-based alternatives and explicit evidence gaps when features or privileges are unavailable.
 
-## Native-first architecture (applies to lessons 08–35)
+## Native-first architecture (applies to lessons 08–39)
 
 Leverage native Snowflake capabilities wherever they adequately satisfy enterprise governance control objectives. Introduce custom infrastructure only when a demonstrated functional, scalability, operational, or regulatory gap justifies the additional complexity. Evaluate native coverage, latency, retention, privileges, cost and operational burden before extensions. Use SHOW and Information Schema for immediate checks; Account Usage for historical evidence. Custom history, SCD2, ledgers, procedures and persisted scorecards are conditional on documented gaps, not mandatory infrastructure. Keep deterministic evaluation of unmet control objectives lightweight; prefer native monitoring and reporting. Record evidence gaps as UNKNOWN.
 
@@ -58,14 +58,17 @@ From lesson 11, apply the [architecture principles](../architecture/principles.m
 | 28 | Capstone: onboard a new affiliation partner — Canonical conformance, contracts, roles, entitlements and automated discovery. |
 | 29 | Capstone: cross-plan isolation, sharing and security testing — Negative tests, masking, row access, lineage and sharing including non-Snowflake partner considerations. |
 | 30 | Capstone: enterprise architecture and executive readout — Consolidated evidence-backed scorecard, clone pilot, native reporting, agent skill workflow, operating model and remediation. |
-
 | 31 | Native ontology domains and delegated governance — Domain hierarchy, ownership, role grants, contacts and domain-tag reconciliation. |
 | 32 | Business ontology and glossary lifecycle — Governed concepts, relationships, representations, steward approval and semantic alignment. |
 | 33 | Cortex Sense and ontology-driven governance — Governed context, agent suggestions, authorization tests and integrated capstone extension. |
 | 34 | Agent identity, RBAC and Restricted Session Scope — native privilege ceilings and delegated identity tests. |
 | 35 | Agent-aware data protection and assurance — reusable masking, isolation and evidence. |
+| 36 | Governance state capture and authority — native inventory, provenance, approved intent and portable manifests. |
+| 37 | Environment-aware governance promotion and CI/CD — logical identity, account mappings, three-way reconciliation, dependency-ordered edits and compensation. |
+| 38 | Governed publication and metadata lifecycle — secure views, cloning, move/rename and rebuild; target effective protection and exposure-window tests. |
+| 39 | Multi-account architecture, replication and failover — account boundaries, native scope/dependency preflight, read-only replicas, refresh and independent target assurance. |
 
-**Execution order:** 1–19 → 31 → 32 → 20–22 → 34 → 35 → 23–26 → 33 → 27–30. Preserve existing IDs and optional Python insertion points. Sessions 31–33 are mandatory core lessons, not post-capstone electives.
+**Execution order:** 1–19 → 31 → 32 → 20–22 → 34 → 35 → 36 → 37 → 38 → 39 → 23–26 → 33 → 27–30. Preserve existing IDs and optional Python insertion points. Sessions 31–39 are mandatory core lessons, not post-capstone electives.
 
 ## Mandatory domain and ontology learning objectives
 
@@ -91,9 +94,9 @@ From lesson 11, apply the [architecture principles](../architecture/principles.m
 
 Each new lesson retains 10 min concepts / 25 build / 10 validation / 5 assessment / 10 closeout, one primary deliverable and three final questions. Use native SQL where supported and native UI where necessary. If preview features are unavailable, use a documented conceptual fixture and mark live evidence UNKNOWN; no custom catalog is required. Required security FAIL/UNKNOWN blocks publication. Keep deeper benchmarks optional.
 
-## Optional Python extension track (35+4)
+## Optional Python extension track (39+4)
 
-Follow [P1–P4](python-extensions.md) after sessions 23, 25, 27 and 29 respectively. Each adds one hour and a separate PR. Preserve the 35 core sessions and all mandatory capstone criteria; the expanded path totals 39 hours. Python supplements native SQL and enforcement, never replaces them.
+Follow [P1–P4](python-extensions.md) after sessions 23, 25, 27 and 29 respectively. Each adds one hour and a separate PR. Preserve the 39 core sessions and all mandatory capstone criteria; the expanded path totals 43 hours. Python supplements native SQL and enforcement, never replaces them.
 
 ## Mandatory tag enforcement architecture (lessons 11–13)
 
@@ -109,7 +112,7 @@ Follow [capstone acceptance criteria](../architecture/capstone.md). Reuse increm
 
 Use a synthetic newly affiliated claims dataset already mapped to a simplified canonical model. Discover assets, classify sensitive columns, apply approved tags, propose metadata, inspect protection controls, attach quality metrics, and generate an evidence-backed compliance scorecard and stewardship recommendations. AI-generated definitions and remediation require human review; deterministic controls determine compliance. Missing evidence remains UNKNOWN.
 
-Full ETL, production IAM, multi-account sharing deployments, clean rooms, autonomous remediation and custom applications are optional extensions, not core deliverables. Validate feature availability, cost and privileges before live execution.
+Full ETL, production IAM, live multi-account replication/sharing deployments, clean rooms, autonomous remediation and custom applications are optional extensions, not core deliverables. Validate feature availability, cost and privileges before live execution.
 
 The engineer builds, the architect evaluates scale/security, and the manager identifies ownership and metrics.
 
@@ -144,7 +147,7 @@ Primary deliverable: one reproducible, SQL-first comparative classification benc
 
 ## Native governance framework MVP milestone
 
-Follow the [prototype README](../../prototype/README.md) as the cumulative delivery and review contract. Session 23 implements the restricted publication gate; Session 24 consolidates evidence; Session 25 deploys and reviews the demonstrable SQL-first MVP with native tasks, shared results and reporting. Sessions 14–22 supply reusable controls; Sessions 26–30 extend and demonstrate the same framework. Preserve completed lessons, the 35-session core and optional Python track. Keep deeper deployment exercises optional rather than expanding mandatory session time. Record live evidence and limitations before claiming completion.
+Follow the [prototype README](../../prototype/README.md) as the cumulative delivery and review contract. Session 23 implements the restricted publication gate; Session 24 consolidates evidence; Session 25 deploys and reviews the demonstrable SQL-first MVP with native tasks, shared results and reporting. Sessions 14–22 supply reusable controls; Sessions 26–30 extend and demonstrate the same framework. Preserve completed lessons, the 39-session core and optional Python track. Keep deeper deployment exercises optional rather than expanding mandatory session time. Record live evidence and limitations before claiming completion.
 
 ## Session 15 extension — native contacts and discovery
 
@@ -153,9 +156,9 @@ Reuse ASSET_INVENTORY_V, native bidirectional lineage and policy references for 
 ## Session 16 extension
 Reuse deterministic metadata evaluators and approved domain definitions; metadata-only AI candidates optional, never infer nonsensitivity from missing policies. Route review by effective contacts and missing ownership to Governance Council. Prefer native asset endorsement, not custom metadata certification. Optional Session 16 preview extension: column comment propagation and provenance; Business Ontology fundamentals are now mandatory in Sessions 31–32. Session 25 evaluates approved concept coverage, representation validity and propagation evidence; Session 26 evaluates native certification skills and reuses ontology authoring/domain RBAC from Sessions 31–32; Session 27 reuses approved definitions and steward-reviewed suggestions; Session 30 demonstrates canonical concepts across affiliations. Verify preview availability, privileges, cost and limitations; unavailable evidence UNKNOWN. Dedicated Sessions 31–33 cover ontology and context without compressing the existing lessons.
 
-## Mandatory agent security sessions (V11)
+## Mandatory agent security sessions (V12)
 
-Follow [agent security architecture](../architecture/agent-security.md) for detailed fixtures, controls and acceptance criteria. Both sessions retain 10/25/10/5/10 minute core timing and three final assessment questions. Session 34 establishes identity and session restrictions; Session 35 establishes context-aware protection and assurance. Run after 22 and before 23. Session 23 gates applicable agent protections; 24 collects evidence; 25 integrates AGT controls; 33 tests context versus data permissions; 27 limits remediation tools; 30 demonstrates human/agent isolation. No additional checkpoints. Unsupported features or unavailable agent activation remain UNKNOWN, never simulated PASS.
+Follow [agent security architecture](../architecture/agent-security.md) for detailed fixtures, controls and acceptance criteria. Both sessions retain 10/25/10/5/10 minute core timing and three final assessment questions. Session 34 establishes identity and session restrictions; Session 35 establishes context-aware protection and assurance. Run after 22 and before 36–39. Session 23 gates applicable agent protections; 24 collects evidence; 25 integrates AGT controls; 33 tests context versus data permissions; 27 limits remediation tools; 30 demonstrates human/agent isolation. No additional checkpoints. Unsupported features or unavailable agent activation remain UNKNOWN, never simulated PASS.
 
 ## Mandatory Sessions 31–33 extension — ontology-first domain asset discovery
 
@@ -167,12 +170,16 @@ Treat Business Ontology as the preferred authority for business concepts and the
 - Session 33: compare CoCo discovery of approved ontology nodes versus tag-only assets, using the same authorized role. Test indexing freshness, draft/deprecated nodes, restricted domains and underlying data permissions. Reuse ontology inventory for evidence-backed stewardship and context selection; never grant access from ontology associations.
 - Session 25: reuse inventory for domain association coverage and conditional tag alignment under the existing results contract; UNKNOWN for incomplete evidence. Session 30: demonstrate cross-domain discovery and accountable ownership separately.
 
-Official reference: [Business Ontology search in a Cortex Agent](https://docs.snowflake.com/en/user-guide/snowflake-horizon/business-ontology-search-agents). Verify feature availability, signatures, privileges, response shape and limits at execution. Preserve 35 core lessons and 60-minute format; use small fixtures in core, optional scale benchmark separately. No custom ontology registry.
+Official reference: [Business Ontology search in a Cortex Agent](https://docs.snowflake.com/en/user-guide/snowflake-horizon/business-ontology-search-agents). Verify feature availability, signatures, privileges, response shape and limits at execution. Preserve 39 core lessons and 60-minute format; use small fixtures in core, optional scale benchmark separately. No custom ontology registry.
 
 ## Session 18 architecture extension (ARCH-018–019)
 
-Preserve V11 order and 35 core lessons. Session 19 tests classifier accuracy, manual conflict and reclassification after mapping changes. Session 23 gates cohort publication from restricted staging (no premature future grants). Session 24 collects effective profile associations, classification freshness, native errors and tag provenance with inventory reconciliation. Session 25 integrates AUTO controls and coverage scorecards. Session 26 assists steward conflict review without autonomous security changes. Session 27 performs provenance-aware expand–migrate–contract and rollback reconciliation. Session 28 demonstrates broad-scope affiliation onboarding and trusted plan entitlements. Session 30 demonstrates native discovery through approved publication, including numeric masking, conflict remediation and behavioral isolation. No additional mandatory checkpoints; live evidence missing remains UNKNOWN.
+Preserve V12 order and 39 core lessons. Session 19 tests classifier accuracy, manual conflict and reclassification after mapping changes. Session 23 gates cohort publication from restricted staging (no premature future grants). Session 24 collects effective profile associations, classification freshness, native errors and tag provenance with inventory reconciliation. Session 25 integrates AUTO controls and coverage scorecards. Session 26 assists steward conflict review without autonomous security changes. Session 27 performs provenance-aware expand–migrate–contract and rollback reconciliation. Session 28 demonstrates broad-scope affiliation onboarding and trusted plan entitlements. Session 30 demonstrates native discovery through approved publication, including numeric masking, conflict remediation and behavioral isolation. No additional mandatory checkpoints; live evidence missing remains UNKNOWN.
 
 ## Optional dbt and AI governance extension
 
-[D1–D4](dbt-extensions.md) adds four one-hour sessions covering dbt intent, local Cortex Code skills, thin deployment macros and secure publication. The 35 core lessons and Python extension order are unchanged. See the [reference architecture](../architecture/dbt-ai-governance.md).
+[D1–D4](dbt-extensions.md) adds four one-hour sessions covering dbt intent, local Cortex Code skills, thin deployment macros and secure publication. The V12 39 core lessons and Python insertion points are preserved (47 hours including all optional tracks). See the [reference architecture](../architecture/dbt-ai-governance.md).
+
+## Mandatory state, promotion and account architecture sessions (V12)
+
+Follow [Sessions 36–39](governance-state-sessions.md) and [reference architecture](../architecture/governance-state-promotion.md). Apply ARCH-020–021. Session 36 captures native state and distinguishes field-level authority; 37 uses a guarded reviewed release plan with environment bindings and baseline/desired/actual reconciliation; 38 tests destination-specific publication patterns; 39 evaluates multi-account/replication boundaries with authorized synthetic live execution only where available. Session 23 gates actual target identity/current evidence; 24 reconciles source and target scope; 25 incorporates these fixtures; 26 proposes reviewed steward changes; 27 reuses the release plan; 28–30 demonstrate affiliation onboarding, effective publication and account-topology decisions. Keep core timing and original IDs, and do not fabricate cross-account PASS from a single-account fixture. No additional mandatory checkpoints.

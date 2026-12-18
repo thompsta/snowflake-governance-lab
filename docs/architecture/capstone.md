@@ -21,3 +21,15 @@ Integrate the POLICIES, COMPLIANCE and REPORTING layers described in [native com
 Reuse mandatory Sessions 31–33 in the existing capstone: demonstrate native domain ownership and delegated grants, approved concepts and valid representations across canonical assets, domain-tag reconciliation and governed Cortex Sense context where available. Include independent negative tests for concept/context exposure and physical data access. Report preview limitations and UNKNOWN evidence explicitly; conceptual fallback does not prove live behavior. No additional capstone session or custom catalog is required.
 
 Demonstrate SEC-09 using recognized delegated agent and human contexts plus dedicated identity where available: positive and negative read/write, raw/masked values, cross-affiliation isolation, restricted tool execution and audit evidence. Required AGT FAIL/UNKNOWN blocks applicable agent-enabled publication; do not claim conceptual fixtures prove live behavior. Reuse Sessions 34–35.
+
+## Governance state, publication and multi-account assurance (ARCH-020–021)
+
+Reuse mandatory [Sessions 36–39](../learning_plan/governance-state-sessions.md) and [reference architecture](governance-state-promotion.md); do not rebuild their artifacts or add capstone time.
+
+| Lesson | Incremental acceptance |
+|---|---|
+| 28 | Map synthetic partner assets to logical identities; identify each field authority (mechanism, code intent, steward, derived, environment); capture approved sanitized metadata and resolve the versioned release to the target. Demonstrate guarded reconciliation including a target steward conflict, a NOOP rerun and restricted access pending resolution. |
+| 29 | Compare secure view with clone/move/rebuild alternatives; demonstrate fresh actual destination evidence for grants, policies, masking and plan isolation, with blocked missing/unknown controls and contained failed release. Show clone lifecycle/ownership; prove consumers cannot reach unapproved candidates. Record lessons learned on inherited state. |
+| 30 | Present account topology and separate metadata promotion from replication/failover/sharing; show approved dependency and edition matrix, replication refresh/lag assumptions and target-local evidence status. Demonstrate governance change lifecycle, release receipt and capability owners/metrics; disclose unavailable cross-account evidence as UNKNOWN. |
+
+Acceptance requires approved authority and target mapping, reviewed three-way plan, dependency-safe SQL and rollback/containment plan, no blind transfer of grants or derived assignments, and complete fresh target security PASS before candidate publication. Source evidence is historical only. Single-account synthetic fallback satisfies architecture design exercises, not live cross-account assurance. No operational DR exercise, real data transfer, custom metadata registry or optional track completion is required.

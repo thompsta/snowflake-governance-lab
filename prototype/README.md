@@ -1,6 +1,6 @@
 # Snowflake Native Governance Framework (NGF)
 
-**Proposal and demonstration plan — implementation and live validation scheduled for Sessions 23–25; not production-ready.**
+**Proposal and demonstration plan — state and publication fixtures scheduled for Sessions 36–39; integration and live validation scheduled for Sessions 23–25; not production-ready.**
 
 ## Business value
 
@@ -38,7 +38,7 @@ Use LAB_GOVERNANCE_DB and its existing governance architecture, not a parallel f
 | COMPLIANCE | Control definitions, scoped native evidence, set-based evaluators, SP_EVALUATE_ASSETS, SP_PUBLISH_ASSET and tasks |
 | REPORTING | Shared results contract, readiness, scorecard and remediation views |
 
-Prefer Information Schema and SHOW for immediate evidence; Account Usage for delayed historical reconciliation. Use native classification, automatic tagging, DMFs and policy enforcement where available. Persist only evaluation results and minimal run/expected-scope metadata justified by reproducibility and gating; use temporary working evidence. No external services, Terraform, duplicate catalog or custom UI. Git and SQL migrations manage definitions. Agents consume results read-only and propose reviewed remediation.
+Prefer Information Schema and SHOW for immediate evidence; Account Usage for delayed historical reconciliation. Use native classification, automatic tagging, DMFs and policy enforcement where available. Persist only evaluation results and minimal run/expected-scope metadata justified by reproducibility and gating; use temporary working evidence. No external services, Terraform, duplicate catalog or custom UI. Git and SQL migrations manage code-owned mechanisms and intent; steward-native state follows approved capture/reconciliation and derived state remains native (ARCH-020–021). Agents consume results read-only and propose reviewed remediation.
 
 ## Demonstration script (to be implemented)
 
@@ -53,6 +53,7 @@ Prefer Information Schema and SHOW for immediate evidence; Account Usage for del
 ## Implementation and review milestones
 
 - Sessions 14–22: reuse existing evaluators and add native inventory, metadata, classification, tagging and DMF evidence.
+- Sessions 36–39: define field authority, approved state artifacts, environment bindings, reviewed three-way diff and publication test fixtures; document replication dependencies and single-account fallback.
 - Session 23: implement the publication contract and a restricted publication procedure, with denied and allowed cases.
 - Session 24: consolidate native evidence collection and clone lifecycle checks.
 - Session 25: deliver a clean-install SQL prototype, coordinating evaluator, native scheduled task (initially suspended), reporting views, repeatable demo and teardown. Review architecture, privileges, cost and failure behavior. Keep 60-minute core; deeper deployment work is optional.
@@ -88,3 +89,7 @@ Reuse native column inventory and deterministic completeness checks. Target defi
 ## Classification lifecycle acceptance extension (Sessions 23–30)
 
 Demonstrate centrally managed profiles associated at database/schema scope, restricted onboarding, native classification and approved masking mappings. Reconcile expected inventory, actual tags, assignment provenance, native errors and effective policy coverage. Show a manual conflict reviewed by a steward, mapping change impact analysis, compatible numeric masking and trusted plan-level isolation. Required security FAIL/UNKNOWN blocks publication. Demonstrate positive/negative tests and evidence-backed cohort scorecard; no custom full-inventory classification loop. These are pending acceptance criteria, not completed evidence.
+
+## Governance state and multi-account publication extension (Sessions 36–39, 23–30)
+
+Reuse [state promotion architecture](../docs/architecture/governance-state-promotion.md); no second catalog or permanent manifest repository is required. Add approved change-set/release and resolved target identity to the existing run context (minimal evidence references). Extend publication gate to verify target bindings, complete fresh target-local controls and unresolved conflicts; block stale plans and changes to dependencies. Demonstrate a steward-owned comment and manual override, derived tags excluded from replay, guarded SET/NOOP and conflict review. Compare secure view and clone/move/rebuild patterns; enforce restricted future grants, ownership and effective behavior on the actual target. Source PASS does not authorize target release. Document account topology and native replication dependency/refresh checks separately from release workflow. Unsupported/unavailable cross-account execution remains UNKNOWN. These are planned acceptance criteria, not completed implementation.
