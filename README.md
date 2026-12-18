@@ -32,7 +32,7 @@ See [architecture principles](docs/architecture/principles.md), [compliance resu
 
 ## Learn at your own pace
 
-The V11 [35-lesson roadmap](docs/learning_plan/30-day-roadmap.md) is a suggested sequence, not a deadline. Four optional [Python extension sessions](docs/learning_plan/python-extensions.md) bring the expanded path to 39 hours without changing core completion. Complete several lessons in one day or spend extra time exploring a topic. Each lesson follows **Learn → Build → Validate → Reflect → Submit PR**.
+The V12 [39-lesson roadmap](docs/learning_plan/30-day-roadmap.md) is a suggested sequence, not a deadline. Four optional [Python extension sessions](docs/learning_plan/python-extensions.md) bring the expanded path to 43 hours without changing core completion. Complete several lessons in one day or spend extra time exploring a topic. Each lesson follows **Learn → Build → Validate → Reflect → Submit PR**.
 
 Fork the repository if you want your own learning record. Create a branch for each lesson, work through the concepts, execute only the relevant reviewed scripts, capture notes and validation evidence, and submit a pull request. Use the [progress tracker](docs/learning_plan/learning-progress.md) to follow the reference implementation's progress or maintain your own.
 
@@ -67,7 +67,7 @@ The CLI connection and offline scorecard are separate: running the Python exampl
 - `src/governance/` — deterministic PASS/FAIL/UNKNOWN evaluator.
 - `skills/` — agent skill for evidence-backed interpretation, not determination.
 - `tests/` — offline tests; `.github/workflows/` — CI.
-- `docs/` — [35-lesson roadmap](docs/learning_plan/30-day-roadmap.md), [architecture](docs/architecture/overview.md), and [SQL-first ADR](docs/decisions/ADR-001-sql-first.md).
+- `docs/` — [39-lesson roadmap](docs/learning_plan/30-day-roadmap.md), [architecture](docs/architecture/overview.md), and [SQL-first ADR](docs/decisions/ADR-001-sql-first.md).
 
 **Safety:** Synthetic data only. No credentials or employer data. A tag does not itself enforce access controls. Missing evidence is UNKNOWN, not compliant. Trial credits and serverless costs must be monitored. This project is educational, not a production-ready governance framework.
 
@@ -79,4 +79,8 @@ Agent security architecture: [Agent identity, session restrictions and data prot
 
 ## Optional dbt + AI governance track
 
-Four additional one-hour [D1–D4 sessions](docs/learning_plan/dbt-extensions.md) extend the 35 core lessons and four optional Python sessions (43 hours if all tracks are taken). See the [dbt + AI governance reference architecture](docs/architecture/dbt-ai-governance.md) for local Cortex Code skills, approved metadata, thin macros, native enforcement and secure publication.
+Four additional one-hour [D1–D4 sessions](docs/learning_plan/dbt-extensions.md) extend the 39 core lessons and four optional Python sessions (47 hours if all tracks are taken). See the [dbt + AI governance reference architecture](docs/architecture/dbt-ai-governance.md) for local Cortex Code skills, approved metadata, thin macros, native enforcement and secure publication.
+
+## Governance state and environment promotion
+
+Mandatory [Sessions 36–39](docs/learning_plan/governance-state-sessions.md) cover native state capture, reviewed multi-account CI/CD, controlled publication and replication/DR. Follow [ARCH-020–021 reference architecture](docs/architecture/governance-state-promotion.md): one authority per metadata field, portable approved intent, target reconciliation and fresh local evidence. The lab remains native-first and supports a single-account synthetic fallback; actual cross-account execution requires authorized isolated accounts.
