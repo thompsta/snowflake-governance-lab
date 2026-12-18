@@ -37,12 +37,14 @@ System tags and inherited tags do not propagate. Supported propagation includes 
 | MANUAL | CLASSIFIED | Manual preserved; tagging error |
 | MANUAL | PROPAGATED | Manual preserved; propagation skipped |
 | PROPAGATED | Competing PROPAGATED sources | ON_CONFLICT if source values differ |
-| PROPAGATED | CLASSIFIED | OPEN: validate P3 |
-| CLASSIFIED | PROPAGATED | OPEN: validate P4 |
-| CLASSIFIED | CLASSIFIED after new map | Observe targeted reconciliation; map change alone not proof |
+| PROPAGATED | CLASSIFIED | Session 19 P3 (learner report): classification overwrote STEWARD_REVIEW on CTAS-created propagated email column |
+| CLASSIFIED | PROPAGATED | Session 19 P4 (learner screenshot): INSERT retained EMAIL_MASK / CLASSIFIED |
+| CLASSIFIED | CLASSIFIED after new map | Session 19 P5 (learner screenshot): REDACT / CLASSIFIED after explicit reclassification; setter alone is not proof |
 | Any | Different tag FQN | Independent tag value; separate policy collision possible |
 | Direct masking policy | Tag-based mask | Direct precedence; verify behavior |
 | Multiple tag-based masking policies | Same column/type | Can error; authoritative enforcement profile needed |
+
+**Scope of evidence:** P3/P4 support classified precedence over data-movement propagation in the synthetic fixture. P5 confirms classifier-managed value migration with reclassification. These are learner-observed outcomes, not a universal Snowflake precedence guarantee or proof of masking. Dependency propagation, scheduled behavior and policy-bearing enforcement remain independently validated requirements.
 
 ## ON_CONFLICT — propagated sources A=CONFIDENTIAL, B=INTERNAL
 
