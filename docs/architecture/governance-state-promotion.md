@@ -137,3 +137,7 @@ Verify availability, privileges, syntax, limits and behavior change bundles when
 - [Replication group dangling references](https://docs.snowflake.com/en/sql-reference/functions/replication_group_dangling_references)
 - [Compliance results contract](compliance-results-contract.md)
 - [Sessions 36–39 learning plan](../learning_plan/governance-state-sessions.md)
+
+## DCM preferred deployment path (ARCH-022–023)
+
+Apply [native DCM governance](dcm-governance.md) to the release workflow above. Native PLAN/DEPLOY replaces hand-built diff/apply tooling for supported code-owned resources, not the three-way provenance/authority and target-approval guard. Preserve the explicit allowlisted supplement for classification profiles, classifiers, tag-policy bindings and unsupported operations. DCM definitions omitted from a previously managed project may cause drops/revokes/detachments; the explicit-removal guard applies to native changesets too. Verify exact target identity, plan freshness, supported properties, role/ownership and post-deploy effective behavior. Never let DCM, dbt and steward/classifier processes write the same property/association. Separate project by environment/ownership boundary, retain immutable deployment evidence references and fresh destination run evidence; no replication or export of derived tags as deployment intent.
