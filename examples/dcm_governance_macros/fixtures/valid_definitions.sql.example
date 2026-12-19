@@ -1,0 +1,19 @@
+{# Copy into an isolated Session 37 project as a definition file only after
+   creating the named synthetic tables, owner role and valid schedules.
+   Each association is distinct; avoid colliding with Session 22 assets. #}
+{{ completeness_check('LAB_MEMBER_DB.DQ_LAB.DCM_MACRO_REQUIRED', 'MEMBER_ID') }}
+
+{{ completeness_check(
+    target_table='LAB_MEMBER_DB.DQ_LAB.DCM_MACRO_REQUIRED',
+    column='OPTIONAL_EMAIL',
+    max_nulls=2,
+    expectation_name='EMAIL_TOLERANCE'
+) }}
+
+{{ required_plan_id('LAB_MEMBER_DB.DQ_LAB.DCM_MACRO_REQUIRED') }}
+
+{{ required_unique('LAB_MEMBER_DB.DQ_LAB.DCM_MACRO_REQUIRED', 'RECORD_ID') }}
+
+{# Environment-configured logical target (manifest defines member_db):
+   required_plan_id(member_db ~ '.DQ_LAB.DCM_MACRO_REQUIRED')
+#}
