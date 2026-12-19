@@ -1,0 +1,40 @@
+-- Create once; inspect existing definitions instead of replacing shared objects.
+CREATE DATA METRIC FUNCTION
+    LAB_GOVERNANCE_DB.DMFS.INVALID_ELIGIBILITY_PERIOD_COUNT_V1(
+        ELIGIBILITY TABLE (STATUS VARCHAR, START_DATE DATE, END_DATE DATE)
+    )
+RETURNS NUMBER
+LANGUAGE SQL
+COMMENT = 'Counts invalid member eligibility periods'
+AS
+$$
+    SELECT COUNT(*)
+    FROM ELIGIBILITY
+    WHERE START_DATE IS NULL
+       OR END_DATE < START_DATE
+       OR (STATUS = 'INACTIVE' AND END_DATE IS NULL)
+$$;
+
+-- Start-date validity only; not full interval containment or reference uniqueness.
+CREATE DATA METRIC FUNCTION
+    LAB_GOVERNANCE_DB.DMFS.INVALID_PLAN_EFFECTIVE_DATE_COUNT_V1(
+        MEMBERS TABLE (MEMBER_PLAN_ID VARCHAR, ELIGIBILITY_DATE DATE),
+        PLANS TABLE (
+            REFERENCE_PLAN_ID VARCHAR, PLAN_START_DATE DATE, PLAN_END_DATE DATE
+        )
+    )
+RETURNS NUMBER
+LANGUAGE SQL
+COMMENT = 'Counts eligibility rows without valid affiliation at effective date'
+AS
+$$
+    SELECT COUNT(*)
+    FROM MEMBERS M
+    WHERE NOT EXISTS (
+        SELECT 1
+        FROM PLANS P
+        WHERE P.REFERENCE_PLAN_ID = M.MEMBER_PLAN_ID
+          AND M.ELIGIBILITY_DATE >= P.PLAN_START_DATE
+          AND (P.PLAN_END_DATE IS NULL OR M.ELIGIBILITY_DATE <= P.PLAN_END_DATE)
+    )
+$$;
