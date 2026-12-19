@@ -54,3 +54,12 @@ Follow [governance state promotion](governance-state-promotion.md) and [Sessions
 ## Session 19 — Separation of activation, discovery and stewardship
 
 Extend ARCH-010–013 and ARCH-018–021 rather than create duplicate principles: validate labeled classifier precision/recall and evidence coverage by version; treat detection as probabilistic, not authorization. Protect by verified restrictive inheritance, refine through reviewed native classification, and preserve steward intent under one authoritative writer per field/scope. Prefer evaluating one stable activating tag with independently owned semantic and restrictive exception context tags, and one compatible masking policy per type; no competing policy attachments. See [multi-tag masking](multi-tag-masking.md), [tag precedence](tag-precedence-reference.md) and [guarded classifier authority migration](classifier-ownership-migration.md). Missing activation/signature, unresolved conflict/unknown evidence or failed authorization blocks publication. The dedicated activation composition is a proposed pattern pending actual behavioral tests; use validated baseline alternatives when unsupported. Do not change protected assets simply to clear classifier errors.
+
+## Native declarative deployment
+
+| ID | Principle | Required practice |
+|---|---|---|
+| ARCH-022 | Native declarative governance deployment | Prefer Snowflake DCM Projects for supported code-owned desired state; version SQL definitions, grants and attachments with environment-scoped targets; use guarded supplemental native SQL for unsupported class objects, properties or associations; keep dbt, stewards and classification as their designated authorities. Preview requires explicit validation and approval. |
+| ARCH-023 | Plan-reviewed, evidence-backed deployment | Review native PLAN plus expected-before target checks, ownership and destructive/security effects; pin approved release and target, replan on drift, use least privilege and verify actual post-deploy behavior. A removed managed declaration is potentially destructive; use supported unmanage/handoff or reviewed migration rather than omission. No PLAN/DEPLOY success or stale source evidence substitutes for current destination PASS. |
+
+See [DCM governance reference](dcm-governance.md) and mandatory Sessions 36–39. These extend ARCH-020–021, not a new custom state engine. Protect restricted candidates through partial failures; preserve provenance and unrelated writers.
