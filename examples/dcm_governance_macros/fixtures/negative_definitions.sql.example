@@ -1,0 +1,32 @@
+{# PLAN ONLY: copy one case at a time to a temporary isolated project.
+   Never place this fixture in an active project's definitions directory. #}
+
+{# A: omission #}
+{{ attach_dmf('SNOWFLAKE.CORE.NULL_COUNT',
+              'LAB_MEMBER_DB.DQ_LAB.DCM_MACRO_REQUIRED', ['PLAN_ID']) }}
+
+{# B: blank expectation (test separately) #}
+{# {{ attach_dmf('SNOWFLAKE.CORE.NULL_COUNT',
+    'LAB_MEMBER_DB.DQ_LAB.DCM_MACRO_REQUIRED', ['PLAN_ID'], ' ', 'VALUE = 0') }} #}
+
+{# C: invalid threshold (test separately) #}
+{# {{ completeness_check('LAB_MEMBER_DB.DQ_LAB.DCM_MACRO_REQUIRED',
+    'MEMBER_ID', max_nulls=-1) }} #}
+
+{# D: attempted override of fixed mandatory macro (test separately) #}
+{# {{ required_plan_id('LAB_MEMBER_DB.DQ_LAB.DCM_MACRO_REQUIRED',
+    max_nulls=5) }} #}
+
+{# E: raw bypass: Snowflake permits this, so native PLAN alone may accept it.
+   Standalone test; rendered-file policy check should reject it.
+ATTACH DATA METRIC FUNCTION SNOWFLAKE.CORE.NULL_COUNT
+    TO TABLE LAB_MEMBER_DB.DQ_LAB.DCM_MACRO_REQUIRED
+    ON (PLAN_ID);
+#}
+
+{# F: plausible-looking but unapproved threshold (separate semantic test):
+{{ attach_dmf('SNOWFLAKE.CORE.NULL_COUNT',
+    'LAB_MEMBER_DB.DQ_LAB.DCM_MACRO_REQUIRED', ['PLAN_ID'],
+    'PLAN_ID_REQUIRED', 'VALUE <= 5') }}
+   Presence check may pass; mandatory policy matching must FAIL.
+#}
