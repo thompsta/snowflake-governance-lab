@@ -63,3 +63,7 @@ Extend ARCH-010–013 and ARCH-018–021 rather than create duplicate principles
 | ARCH-023 | Plan-reviewed, evidence-backed deployment | Review native PLAN plus expected-before target checks, ownership and destructive/security effects; pin approved release and target, replan on drift, use least privilege and verify actual post-deploy behavior. A removed managed declaration is potentially destructive; use supported unmanage/handoff or reviewed migration rather than omission. No PLAN/DEPLOY success or stale source evidence substitutes for current destination PASS. |
 
 See [DCM governance reference](dcm-governance.md) and mandatory Sessions 36–39. These extend ARCH-020–021, not a new custom state engine. Protect restricted candidates through partial failures; preserve provenance and unrelated writers.
+
+## Governance developer enablement — ARCH-005, ARCH-022–023
+
+Prefer thin, centrally reviewed native Jinja macros that make compliant deployment easy. Distinguish recommended defaults, delegated override scope, fixed mandatory requirements and approved scoped exceptions (expiry and provenance). Version macro and policy independently; no hidden override of mandatory values via deployment variables. Macro use is not itself compliance; check rendered intent for bypass/semantic weakening and reconcile actual native state regardless of writer. Invalid input stops the plan rather than silently omitting a managed definition. See [macro reference](dcm-governance-macros.md).
